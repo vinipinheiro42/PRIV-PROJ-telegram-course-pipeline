@@ -17,7 +17,8 @@ from telethon import TelegramClient
 
 load_dotenv()
 from pathlib import Path
-SESSIONS_DIR = Path(__file__).resolve().parents[2] / "sessions"
+SCRIPTS_DIR = Path(__file__).resolve().parents[2]
+SESSIONS_DIR = SCRIPTS_DIR / "sessions"
 API_ID   = int(os.getenv("TELEGRAM_API_ID"))
 API_HASH = os.getenv("TELEGRAM_API_HASH")
 
@@ -34,7 +35,7 @@ if "--min-conf" in sys.argv:
 # nunca remover, independente de classificacao
 PROTEGIDOS = {2855685984}
 
-regs = json.load(open("data/canais_classificados.json", encoding="utf-8"))
+regs = json.load(open(SCRIPTS_DIR / "data" / "canais_classificados.json", encoding="utf-8"))
 alvos = [r for r in regs
          if r["categoria_primaria"] == CAT and r["canal_id"] not in PROTEGIDOS]
 

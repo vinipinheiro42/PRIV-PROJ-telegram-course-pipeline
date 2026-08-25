@@ -5,7 +5,10 @@ Le classificacao.txt + canais.txt e gera:
 """
 import sys, json
 sys.stdout.reconfigure(encoding="utf-8")
+from pathlib import Path
 from collections import Counter, defaultdict
+
+SCRIPTS_DIR = Path(__file__).resolve().parents[2]
 
 CAT = {
     "00": "Proprio (excluido)",
@@ -73,7 +76,7 @@ for l in open("classificacao.txt", encoding="utf-8"):
         "origem": "proprio" if pri == "00" else "corpus",
     })
 
-with open("data/canais_classificados.json", "w", encoding="utf-8") as f:
+with open(SCRIPTS_DIR / "data" / "canais_classificados.json", "w", encoding="utf-8") as f:
     json.dump(regs, f, ensure_ascii=False, indent=1)
 
 # ─── relatorio ────────────────────────────────────────────────────────────────
