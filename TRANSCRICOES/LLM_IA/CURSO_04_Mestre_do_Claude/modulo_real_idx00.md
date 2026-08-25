@@ -1,0 +1,14 @@
+# #F01 Introdução e Cronômetro  - By @xEistibus ❤️‍🔥
+
+01 - Mestre do Claude - do Z — Primeiro video com conteudo real (indice 0)
+
+**Canal:** Mestre do Claude - Vinicius Guimaraes
+**Canal ID:** 3911198720
+**Titulo:** #F01 Introdução e Cronômetro  - By @xEistibus ❤️‍🔥
+
+01 - Mestre do Claude - do Z
+**Transcrito em:** 2026-08-25 09:40
+
+---
+
+Fala galera, sejam muito bem-vindos ao nosso curso do básico ao avançado aqui de Cloud, de Cloud, de Cloud, de Cloud, de Cloud Work, aqui você vai entender exatamente o que é esse hype todo que a galera está falando, né? Você abre o Instagram hoje, você vê lá Cloud, Cloud, Cloud, Cloud. A galera está falando muito sobre isso e não é atoa, vocês vão entender todo o poder do Cloud, e como você vai usar, porque muitas vezes a galera usa os termos bem técnicos e fica complicado você acompanhar o tanto de coisas que acontece no mundo da AI e cara, realmente sim tem muita coisa que é inútil que você não vai usar, mas tem muita coisa que você consegue aproveitar na sua vida para resolver problemas reais, para você realmente alcançar seus objetivos. Vocês vão ver que muito do que eu vou falar aqui hoje é sobre alcançar os seus objetivos. É para isso que é a serve cara, é para encurtar o caminho, é para acelerar o processo, AIA por si só não é o fim, elas são um meio de você chegar a onde você quer chegar mais rápido, mais barato, com mais eficiência. Beleza galera, então nosso objetivo vai ser esse, nessas aulas aqui de básico ao avançado, a ideia é distrinchar todos os fundamentos tanto sobre o Cloud, quanto sobre AIA no geral, para você colocar para trás alguns mitos, entender como o negócio realmente funciona, como você realmente consegue construir resultado, e aí a gente vai entrar na parte prática depois que a gente vai abrir aqui e você vai ter acesso a como construir um skill, como que você faz a chamada de API, e como que você faz uma hierarquia de pasta, mas isso é papo para as próximas aulas. Nessa aula aqui, como você já estão vendo aqui na tela, a gente vai aprender. A como usar, na vida real, eu vou mostrar para vocês para que eu estou usando AIA hoje, o que eu uso, para que eu não uso. Eu vou mostrar como que você pode aumentar a sua produtividade, em até 20 vezes usando o Cloud. Eu vou te mostrar todo o poder do Cloud, como você consegue desbloquear isso, da melhor maneira possível. Eu vou te explicar como que uma inteligência artificial realmente funciona, porque tem muito mito por aí no mercado, e a gente vai passar ali pelo processo de você criar um skill, fica tranquilo que se você não sabe o que é um skill, eu vou te explicar também, porque agora a galera só está falando. Você precisa ter skill no Cloud, você precisa ter skill no Cloud, você acha que é um bicho de sete cabeças, você vai ver que é muito mais simples do que parece. E a gente vai passar aqui também, como criar um sistema de A, avançado com o Cloud.

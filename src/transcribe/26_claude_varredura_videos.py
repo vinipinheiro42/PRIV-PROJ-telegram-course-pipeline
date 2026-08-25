@@ -15,11 +15,6 @@ from faster_whisper import WhisperModel
 import mimetypes
 
 CANAIS = [
-    (4302612007, "Claudepro - Rafavoss", 2),       # ja tem idx0,1 -> pega a partir do idx2
-    (3911198720, "Mestre do Claude - Vinicius Guimaraes", 1),
-    (3989579462, "Claude Academy - Avora AI", 1),
-    (4375620164, "Claude Impressionador", 1),
-    (3489711278, "Elite da IA - Claude - Nathan Lopes", 1),
     (3555938361, "The Claude Master Class - From First Prompt to Power User", 1),
 ]
 QTD_POR_CANAL = 3  # quantos videos extras buscar a partir do indice inicial

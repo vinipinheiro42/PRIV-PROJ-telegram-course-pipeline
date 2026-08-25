@@ -8,8 +8,8 @@ _progresso.json
 # outputs/scratch gerados em runtime, nao sao codigo do projeto
 *.txt
 !requirements.txt
+!TRANSCRICOES/**/*.txt
 log_*.txt
-TRANSCRICOES/
 canais_2026-*.bak
 
-# transcricoes finais moram em PESSOAL/TRANSCRICAO fora deste repo
+# TRANSCRICOES/ e versionado propositalmente (pedido do usuario) - nao ignorar

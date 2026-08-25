@@ -154,3 +154,21 @@ download em massa. Só 16 livros completos, cobertura concentrada em Ciência de
 
 Sem cobertura: **Linguagens (Python/SQL), Análise de Dados, Engenharia de Dados, Cloud** — esqueleto
 desses continua vindo só dos relatórios O'Reilly gratuitos (rasos) + cursos transcritos.
+
+### Estrutura de diretórios das transcrições (versionada no repo)
+
+```
+TRANSCRICOES/
+  LLM_IA/
+    CURSO_01_Claude_Academy/ ... CURSO_07_PyTorch_Deep_Learning_Bootcamp/
+    UNIFICADO/modulo_01.md
+  ANALISE_DE_DADOS/
+    CURSO_01_Introducao_Estatistica_Aplicada/
+    UNIFICADO/            (vazio ate ter 2+ cursos no mesmo assunto pra unificar)
+  LINGUAGENS/ CIENCIA_DE_DADOS/ ENGENHARIA_DE_DADOS/ COMPUTACAO/
+    UNIFICADO/            (pendente — nenhum curso transcrito ainda)
+```
+
+Migrado de `PESSOAL/TRANSCRICAO/` (fora do repo) para `TRANSCRICOES/` dentro deste repo em
+2026-08-25, por pedido explícito — as transcrições passam a ser versionadas no GitHub junto
+com o código do pipeline.

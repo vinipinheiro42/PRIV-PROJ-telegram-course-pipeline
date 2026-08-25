@@ -1,0 +1,12 @@
+# Candidato idx08 — Claudepro - Rafavoss
+
+**Canal ID:** 4302612007
+**Titulo:** #F09 4. Aula‍
+
+1. Claude Chat
+=4. Conectores
+**Transcrito em:** 2026-08-25 11:23
+
+---
+
+Bom, então, a gente já conseguiu entender bem sobre todas essas principais funcionalidades, que na verdade são a funcionalidade mais básicas que você pode obter utilizando o Cloud nessa versão web. E com o prometido na aula passada, a gente tem que vir aqui em personalizar agora e identificar esses dois campos que vão permitir com que a gente vá para um outro nível utilizando o Cloud. A primeira parte é esse conecte seus aplicativos, que nada mais é do que a segunda opção aqui, chamado o Conector. Então, se eu clicar aqui, você vai se deparar com vários aplicativos que eu já tenho de forma nativa aqui no Cloud, a opção de conectar. Então, posso conectar meu GME, meu Google Calendar, meu canva, meu gama, versel, miro, azana e vários outros tipos de plataformas diferentes. A gente consegue, inclusive, conectar com o SuperBase, o que é muito interessante, principalmente para você, que já utilizou a plataforma do Love, o que é o outro curso que você também ganha acesso por aqui. A gente pode conectar com o N8N, tudo isso a gente vai ver um pouco mais para frente no curso. Mas o que é mais interessante é você saber que tem essa possibilidade da gente integrar com uma plataforma como o GME, que faria todo o sentido, inclusive, para aquele exemplo que a gente deu lá nas primeiras aulas desse modo, onde a gente estava criando um e meio, você lembra? E aí, se a gente tivesse com essa aplicação conectada, enquanto a gente estava criando aquele e meio, a gente poderia simplesmente pedir pra ele, ó, eu quero que você crie o e meio pra mim e já envia pra pessoa. Ou então você pode pedir pra ele resumir a sua inbox, resumir os seus últimos e-mails, que você recebeu nas últimas vinte e quatro horas, vamos supor. São esses tipos de liberdades que a gente vai ter em outras aplicações, simplesmente porque a gente vai ter conectores aqui dentro da nossa conta do Cloud. A gente já fala bastante sobre isso daqui, inclusive, quando a gente já falando sobre MCP, um pouquinho mais para frente, inclusive dentro desse modo ainda. Mas uma vez que você entendeu já, que como não já diz, os conectores são pra conectar a nossa conta com aplicações externas. Na próxima aula, a gente vai ver sobre as habilidades e na minha opinião, isso daqui é o futuro de todo esse mundo de inteligência artificial, então presta muita atenção no conteúdo que a gente tem por ver.
