@@ -7,6 +7,8 @@ from telethon import TelegramClient
 from telethon.tl.types import MessageMediaDocument
 
 load_dotenv()
+from pathlib import Path
+SESSIONS_DIR = Path(__file__).resolve().parents[2] / "sessions"
 API_ID   = int(os.getenv("TELEGRAM_API_ID"))
 API_HASH = os.getenv("TELEGRAM_API_HASH")
 
@@ -14,7 +16,7 @@ CANAL_ID   = 2541308986
 CANAL_NOME = "Low Level Academy - ARM Assembly"
 
 async def main():
-    async with TelegramClient("bit42", API_ID, API_HASH) as client:
+    async with TelegramClient(str(SESSIONS_DIR / "bit42"), API_ID, API_HASH) as client:
         print(f"\n📋 Índice completo: {CANAL_NOME}\n")
         videos = []
 

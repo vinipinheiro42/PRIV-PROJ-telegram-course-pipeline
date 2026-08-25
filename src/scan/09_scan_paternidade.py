@@ -15,6 +15,8 @@ from dotenv import load_dotenv
 from telethon import TelegramClient
 
 load_dotenv()
+from pathlib import Path
+SESSIONS_DIR = Path(__file__).resolve().parents[2] / "sessions"
 API_ID   = int(os.getenv("TELEGRAM_API_ID"))
 API_HASH = os.getenv("TELEGRAM_API_HASH")
 
@@ -111,7 +113,7 @@ async def scan_canal(client, canal_id, canal_nome, limite=300):
 async def main():
     output = "scan_paternidade_resultado.txt"
 
-    async with TelegramClient("bit42", API_ID, API_HASH) as client:
+    async with TelegramClient(str(SESSIONS_DIR / "bit42"), API_ID, API_HASH) as client:
         print(f"\n{'='*70}")
         print("  SCAN: Paternidade / Puerperio / Pai Presente")
         print(f"  Canais: {len(CANAIS_P1)} | Limite por canal: 300 mensagens")

@@ -22,6 +22,7 @@ from datetime import datetime
 from dotenv import load_dotenv
 
 load_dotenv()
+SESSIONS_DIR = Path(__file__).resolve().parents[2] / "sessions"
 
 API_ID   = int(os.getenv("TELEGRAM_API_ID"))
 API_HASH = os.getenv("TELEGRAM_API_HASH")
@@ -344,7 +345,7 @@ async def main():
     aulas_existentes = len(list(pasta_saida.glob("aula_*.ipynb")))
     contador_aula = aulas_existentes + 1
 
-    async with TelegramClient("bit42", API_ID, API_HASH) as client:
+    async with TelegramClient(str(SESSIONS_DIR / "bit42"), API_ID, API_HASH) as client:
         pasta_temp = Path(tempfile.mkdtemp(prefix="bit42_"))
         print(f"\n📁 Pasta temporária: {pasta_temp}")
 

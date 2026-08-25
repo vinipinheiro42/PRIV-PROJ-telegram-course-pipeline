@@ -37,7 +37,7 @@ QTD = 4
 
 async def main():
     model = WhisperModel('base', device='cpu', compute_type='int8')
-    async with TelegramClient(str(Path(__file__).parent.parent.parent / 'bit42_grupo2'), g22.API_ID, g22.API_HASH) as client:
+    async with TelegramClient(str(Path(__file__).resolve().parents[2] / 'sessions' / 'bit42_grupo2'), g22.API_ID, g22.API_HASH) as client:
         pasta_saida = g22.SAIDA_BASE / (g22.slug(NOME) + '_' + str(CANAL_ID))
         pasta_saida.mkdir(parents=True, exist_ok=True)
         msgs = await videos_ordenados(client, CANAL_ID)

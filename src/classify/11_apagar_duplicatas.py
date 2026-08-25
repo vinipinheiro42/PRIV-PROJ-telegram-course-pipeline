@@ -18,6 +18,8 @@ from dotenv import load_dotenv
 from telethon import TelegramClient
 
 load_dotenv()
+from pathlib import Path
+SESSIONS_DIR = Path(__file__).resolve().parents[2] / "sessions"
 API_ID   = int(os.getenv("TELEGRAM_API_ID"))
 API_HASH = os.getenv("TELEGRAM_API_HASH")
 
@@ -61,7 +63,7 @@ assert not (set(ALVOS) & set(PROTEGIDOS)), "alvo colide com protegido"
 
 
 async def main():
-    async with TelegramClient("bit42", API_ID, API_HASH) as client:
+    async with TelegramClient(str(SESSIONS_DIR / "bit42"), API_ID, API_HASH) as client:
         print(f"{'DRY-RUN — nada sera apagado' if not APPLY else 'MODO APPLY — apagando'}")
         print("=" * 74)
 

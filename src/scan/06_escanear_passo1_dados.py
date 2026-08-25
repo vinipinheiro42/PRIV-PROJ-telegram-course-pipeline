@@ -8,6 +8,8 @@ from telethon import TelegramClient
 from telethon.tl.types import MessageMediaDocument
 
 load_dotenv()
+from pathlib import Path
+SESSIONS_DIR = Path(__file__).resolve().parents[2] / "sessions"
 API_ID   = int(os.getenv("TELEGRAM_API_ID"))
 API_HASH = os.getenv("TELEGRAM_API_HASH")
 
@@ -61,7 +63,7 @@ async def escanear(client, canal, limite=60):
         print(f"  ❌ Erro: {e}")
 
 async def main():
-    async with TelegramClient("bit42", API_ID, API_HASH) as client:
+    async with TelegramClient(str(SESSIONS_DIR / "bit42"), API_ID, API_HASH) as client:
         print("\n🔍 Escaneando canais — Passo 1: Analista de Dados\n")
         for canal in CANAIS:
             await escanear(client, canal)

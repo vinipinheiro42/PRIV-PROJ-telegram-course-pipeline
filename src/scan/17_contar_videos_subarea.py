@@ -70,7 +70,7 @@ async def contar(client, canal_id, limite=2000):
 
 
 async def main():
-    session_path = str(Path(__file__).parent / "bit42_scan")
+    session_path = str(Path(__file__).resolve().parents[2] / "sessions" / "bit42_scan")
     out = []
     async with TelegramClient(session_path, API_ID, API_HASH) as client:
         for subarea, canais in CANAIS.items():

@@ -45,7 +45,7 @@ async def baixar_transcrever(client, msg, pasta_temp, model):
 
 async def main():
     model = WhisperModel('base', device='cpu', compute_type='int8')
-    async with TelegramClient(str(Path('bit42_grupo')), g22.API_ID, g22.API_HASH) as client:
+    async with TelegramClient(str((Path(__file__).resolve().parents[2] / 'sessions' / 'bit42_grupo')), g22.API_ID, g22.API_HASH) as client:
         for canal_id, nome_curso, idx_inicio in CANAIS:
             print(f"\n{'='*70}\n{nome_curso} (a partir do indice {idx_inicio})\n{'='*70}")
             pasta_saida = g22.SAIDA_BASE / (g22.slug(nome_curso) + '_' + str(canal_id))

@@ -18,6 +18,8 @@ from telethon import TelegramClient
 from telethon.tl.types import InputMessagesFilterVideo, MessageMediaDocument
 
 load_dotenv()
+from pathlib import Path
+SESSIONS_DIR = Path(__file__).resolve().parents[2] / "sessions"
 API_ID   = int(os.getenv("TELEGRAM_API_ID"))
 API_HASH = os.getenv("TELEGRAM_API_HASH")
 
@@ -144,7 +146,7 @@ async def main():
         print(s)
         linhas.append(s)
 
-    async with TelegramClient("bit42", API_ID, API_HASH) as client:
+    async with TelegramClient(str(SESSIONS_DIR / "bit42"), API_ID, API_HASH) as client:
         out("COMPARACAO DE CANAIS DUPLICADOS")
         out("=" * 78)
 

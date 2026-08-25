@@ -31,7 +31,9 @@ cp .env.example .env   # preencher TELEGRAM_API_ID e TELEGRAM_API_HASH
 ```
 
 Primeira execução de qualquer script Telethon pede login interativo (código SMS) e gera um
-arquivo `.session` na raiz — nunca commitar (`.gitignore` já cobre `*.session`).
+arquivo `.session` em `sessions/` — nunca commitar (`.gitignore` já cobre a pasta inteira).
+Vários scripts usam sessões separadas (`bit42_grupo`, `bit42_scan`, etc.) só para permitir
+rodar processos em paralelo sem conflito de lock do SQLite — todas são a mesma conta.
 
 **Sempre rodar os scripts a partir da raiz do repo**, mesmo estando em `src/transcribe/`:
 

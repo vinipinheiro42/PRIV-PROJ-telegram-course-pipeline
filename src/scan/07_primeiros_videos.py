@@ -7,6 +7,8 @@ from telethon import TelegramClient
 from telethon.tl.types import MessageMediaDocument
 
 load_dotenv()
+from pathlib import Path
+SESSIONS_DIR = Path(__file__).resolve().parents[2] / "sessions"
 API_ID   = int(os.getenv("TELEGRAM_API_ID"))
 API_HASH = os.getenv("TELEGRAM_API_HASH")
 
@@ -44,7 +46,7 @@ async def primeiros_videos(client, canal, n=10):
         print(f"  {i:>2}. [{mb:>5.0f}MB] {titulo[:65]}")
 
 async def main():
-    async with TelegramClient("bit42", API_ID, API_HASH) as client:
+    async with TelegramClient(str(SESSIONS_DIR / "bit42"), API_ID, API_HASH) as client:
         print("\n🔍 Primeiros vídeos de cada canal (do início)\n")
         for c in CANAIS:
             await primeiros_videos(client, c)

@@ -22,7 +22,7 @@ CANAIS = [
 ]
 
 async def main():
-    async with TelegramClient(str(Path("bit42_scan")), API_ID, API_HASH) as client:
+    async with TelegramClient(str(Path(__file__).resolve().parents[2] / "sessions" / "bit42_scan"), API_ID, API_HASH) as client:
         for cid, nome in CANAIS:
             v=0
             async for msg in client.iter_messages(cid, limit=3000):

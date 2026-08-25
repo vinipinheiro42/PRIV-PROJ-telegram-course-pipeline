@@ -10,6 +10,8 @@ from telethon import TelegramClient
 from telethon.tl.types import MessageMediaDocument, MessageMediaWebPage
 
 load_dotenv()
+from pathlib import Path
+SESSIONS_DIR = Path(__file__).resolve().parents[2] / "sessions"
 API_ID   = int(os.getenv("TELEGRAM_API_ID"))
 API_HASH = os.getenv("TELEGRAM_API_HASH")
 
@@ -67,7 +69,7 @@ async def escanear(client, canal_id, canal_nome, limite=30):
         print(f"  ❌ Erro ao acessar canal: {e}")
 
 async def main():
-    async with TelegramClient("bit42", API_ID, API_HASH) as client:
+    async with TelegramClient(str(SESSIONS_DIR / "bit42"), API_ID, API_HASH) as client:
         print("\n🔍 Escaneando canais do Passo 1 — Como o Computador Funciona\n")
         for canal in CANAIS_PASSO1:
             await escanear(client, canal["id"], canal["nome"])

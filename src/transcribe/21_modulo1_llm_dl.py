@@ -28,7 +28,7 @@ if __name__ == "__main__":
     async def _main():
         print(f"Carregando modelo Whisper '{base.MODELO_WHISPER}'...")
         model = WhisperModel(base.MODELO_WHISPER, device="cpu", compute_type="int8")
-        session_path = str(Path(__file__).parent / "bit42_mod1_llmdl")
+        session_path = str(Path(__file__).resolve().parents[2] / "sessions" / "bit42_mod1_llmdl")
         async with TelegramClient(session_path, base.API_ID, base.API_HASH) as client:
             for canal_id, nome_curso in base.CANAIS:
                 print(f"\n{'='*70}\n{nome_curso}\n{'='*70}")
