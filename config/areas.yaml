@@ -1,0 +1,167 @@
+# Estrutura AREA > SUBAREA > CURSO do corpus de canais do Telegram.
+# Fonte de verdade do escopo de estudo/transcricao. Ver docs/prioridade.md para o raciocinio completo.
+
+whisper:
+  modelo: base
+  device: cpu
+  compute_type: int8
+  beam_size: 5
+
+regras:
+  pular_saudacao: true
+  # video de abertura/boas-vindas sem conteudo tecnico nao e transcrito nem entra no unificado
+  marcadores_saudacao:
+    - "seja muito bem-vindo"
+    - "seja bem-vindo"
+    - "welcome to the course"
+    - "welcome to a complet"
+    - "muito bem-vindo"
+    - "sejam muito bem-vindos"
+
+prioridade_areas:
+  1: llm_ia
+  2: analise_dados_e_linguagens
+  3: ciencia_dados
+  4: engenharia_dados_e_conteudo
+  5: computacao
+
+areas:
+
+  llm_ia:
+    prioridade: 1
+    motivo: "Ganho imediato no trabalho atual (Analytics Engineer + Data Scientist na Permaneo)"
+    subareas:
+      claude_especifico:
+        descricao: "Uso pratico do produto Claude - unifica sem filtro de pureza tecnica"
+        canais:
+          - {id: 4302612007, nome: "Claudepro - Rafavoss"}
+          - {id: 3911198720, nome: "Mestre do Claude - Vinicius Guimaraes"}
+          - {id: 3989579462, nome: "Claude Academy - Avora AI"}
+          - {id: 4375620164, nome: "Claude Impressionador"}
+          - {id: 3489711278, nome: "Elite da IA - Claude - Nathan Lopes"}
+          - {id: 3555938361, nome: "The Claude Master Class - From First Prompt to Power User"}
+        descartados:
+          - {id: 3931282956, nome: "ClaudePRO - RafaVoss (2)", motivo: "duplicado de Claudepro-Rafavoss"}
+      llm_fundamentos:
+        descricao: "Tecnica real de LLM (fundamentos/seguranca) - separado de conteudo de uso"
+        canais:
+          - {id: 3465984959, nome: "Intro to LLM Security - OWASP Top 10 for LLM"}
+      deep_learning:
+        descricao: "Indexado, retomar quando Data Science/Deep Learning amadurecer"
+        canais:
+          - {id: 2218696119, nome: "PyTorch for Deep Learning Bootcamp - Daniel Bourke", videos: 351, status: "so indexado"}
+
+  analise_dados_e_linguagens:
+    prioridade: 2
+    motivo: "Pre-requisito para criar conteudo de dados: linguagem primeiro, depois tecnica de analise"
+    subareas:
+      linguagem_programacao_sql:
+        canais:
+          - {id: 3601747280, nome: "The Complete SQL and Power BI Bootcamp"}
+          - {id: 3545157609, nome: "Real-World SQL Projects - 5 Case Studies"}
+          - {id: 3612618267, nome: "Master Modern SQL and PostgreSQL with Vibe Coding and AI"}
+          - {id: 3281734446, nome: "Python and SQL Essentials for Data, AI - ML"}
+          - {id: 2773308970, nome: "Query GA4 Data In Google BigQuery"}
+          - {id: 2144844308, nome: "SQL Impressionador-Hashtag-2023"}
+          - {id: 1871064487, nome: "Banco de Dados Relacional SQL-IFPB-2020"}
+      analise_dados:
+        canais:
+          - {id: 3865689992, nome: "Python para Analise de Dados - Comunidade Bruce Fonseca"}
+          - {id: 3810612695, nome: "Formacao Analista de Dados - Asimov"}
+          - {id: 3848979781, nome: "Preditiva Analytics - Escola de Analise de Dados"}
+          - {id: 2047610736, nome: "Alura - Python, Data Science no OCI e Oracle Analytics"}
+      analise_dados_conteudo_mercado_financeiro:
+        descricao: "ferramenta de analise aplicada a nicho especifico - baixa prioridade, mapeado para o futuro"
+        canais:
+          - {id: 1724801124, nome: "Python para Financas Investimentos e Analise de Dados"}
+      estatistica_pura:
+        descricao: "unica prioritaria agora - ferramenta pura, nao deprecia"
+        canais:
+          - {id: 1679479284, nome: "Introducao a Estatistica Aplicada"}
+
+  ciencia_dados:
+    prioridade: 3
+    motivo: "Depois de dominar analise ponta a ponta, intensifica com tecnicas mais avancadas"
+    subareas:
+      data_science:
+        canais:
+          - {id: 2173671489, nome: "Asimov Academy-2024"}
+          - {id: 1828826123, nome: "Profissao Cientista de Dados"}
+          - {id: 2225409706, nome: "data-science-Alura-2024"}
+          - {id: 3766160197, nome: "#10 [TRILHA] Data Science & Machine Learning"}
+          - {id: 2100347755, nome: "Master of Data Science 2023 Friedman"}
+          - {id: 2689665507, nome: "#A03 Engenheiro Machine Learning - Data Science Academy [2022]"}
+          - {id: 3290825750, nome: "Complete Ultimate Job Ready Data Science Course"}
+          - {id: 1944140146, nome: "Formacao em Ciencia de Dados"}
+          - {id: 1665985581, nome: "Formacao em Ciencia de Dados - Comunidade D"}
+          - {id: 1850299859, nome: "Machine Learning com PyCaret - ia expert academy"}
+          - {id: 1771511977, nome: "Bootcamp Analista de Machine Learning - IGTI"}
+          - {id: 1794854996, nome: "Como Criar uma Solucao Completa de Data Science"}
+          - {id: 1869127287, nome: "Formacao Data Science Machine Learning-Asimov Academy-2022"}
+          - {id: 1679986766, nome: "MBA em Data Science e Analytics - USPESALQ"}
+          - {id: 1669277097, nome: "Engenheiro de machine learning-DSA"}
+        descartados:
+          - {id: 1660295583, nome: "Data Science", motivo: "so 3 videos em quase 1000 msgs - provavel canal morto/texto"}
+
+  engenharia_dados_e_conteudo:
+    prioridade: 4
+    motivo: "Bagagem extra, nao prioritario - roda em paralelo aplicando analise/DS em nichos variados"
+    subareas:
+      data_engineering:
+        canais:
+          - {id: 3965052471, nome: "Jornada de Dados", destaque: true, motivo: "melhor conteudo do lote - ETL, Airflow, dbt, BigQuery, Kafka, Docker, Terraform"}
+          - {id: 4316984817, nome: "Bootcamp AI Data Engineer - Engenharia de Dados Academy"}
+          - {id: 3599275226, nome: "ZerotoMastery - Fundamentals of Apache Spark and PySpark"}
+          - {id: 2710913879, nome: "Formacao Apache Spark com Python"}
+          - {id: 1809750611, nome: "Bootcamp Engenharia de Dados Andre Sioneck"}
+        descartados:
+          - {id: 1624813640, nome: "Engenharia de dados", motivo: "0 videos - canal morto"}
+      conteudo_pericia_judicial:
+        canais:
+          - {id: 3121653814, nome: "Formacao Engenharia_etc_Estatistica Aplicada Pericia Judicial - Murilo Reis [2025]"}
+      conteudo_macroeconomia:
+        canais:
+          - {id: 1798156881, nome: "Formacao em Pesquisa Macroeconomica - Analise Macro"}
+      conteudo_mercado_financeiro:
+        canais:
+          - {id: 3364651176, nome: "Excel para o Mercado Financeiro - Gabriel Ramos"}
+          - {id: 1669345286, nome: "TopInvest - Excel Para o Mercado Financeiro - Gabriel Ramos"}
+          - {id: 1604856080, nome: "VBA Expert - O VBA para o Mercado Financeiro"}
+          - {id: 2572218699, nome: "Excel para investidores - Karine Lago"}
+          - {id: 2184222327, nome: "Excel Pro Financeiro_ Next Level - Thiago Terra"}
+      conteudo_produtividade_ia:
+        descricao: "uso/integracao de LLM que nao ensina tecnica de IA - marketing/produtividade"
+        canais:
+          - {id: 2104191689, nome: "Do Zero ao Whatsapp - Integracao com ChatGPT - Reginaldo Santos"}
+
+  computacao:
+    prioridade: 5
+    motivo: "Conquista pessoal (formado em Ciencia da Computacao, nunca atuou na area) - so quando houver maturidade em Dados/IA"
+    subareas:
+      geral:
+        canais: []
+        observacao: "nenhum curso mapeado ainda no corpus do Telegram"
+
+# Livros O'Reilly completos (nao os relatorios curtos gratuitos) usados como esqueleto teorico.
+# Fonte: github.com/DanielRizvi/oreilly-books-collection- (colecao nao oficial/pirata - usar com consciencia)
+oreilly_livros_completos:
+  llm_ia:
+    - "Hands-On Large Language Models"
+    - "AI Engineering"
+    - "NLP with Transformer Models"
+    - "Generative Deep Learning"
+  ciencia_dados:
+    - "Reinforcement Learning Industrial Applications"
+    - "Building Machine Learning Powered Applications"
+    - "Practical Machine Learning for Computer Vision"
+    - "Low-Code AI"
+    - "Practical MLOps"
+    - "Explainable AI for Practitioners"
+  computacao:
+    - "Mastering API Architecture"
+    - "Communication Patterns"
+  sem_cobertura:
+    - "Linguagens (Python/SQL)"
+    - "Analise de Dados"
+    - "Engenharia de Dados"
+    - "Cloud"

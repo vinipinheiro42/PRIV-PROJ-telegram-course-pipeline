@@ -1,0 +1,15 @@
+.env
+*.session
+*.session-journal
+__pycache__/
+*.pyc
+_progresso.json
+
+# outputs/scratch gerados em runtime, nao sao codigo do projeto
+*.txt
+!requirements.txt
+log_*.txt
+TRANSCRICOES/
+canais_2026-*.bak
+
+# transcricoes finais moram em PESSOAL/TRANSCRICAO fora deste repo

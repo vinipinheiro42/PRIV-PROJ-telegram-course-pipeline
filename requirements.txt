@@ -1,0 +1,4 @@
+telethon
+faster-whisper
+python-dotenv
+PyYAML
