@@ -6,6 +6,7 @@ __pycache__/
 _progresso.json
 
 # outputs/scratch gerados em runtime, nao sao codigo do projeto
+scratch/
 *.txt
 !requirements.txt
 !TRANSCRICOES/**/*.txt
