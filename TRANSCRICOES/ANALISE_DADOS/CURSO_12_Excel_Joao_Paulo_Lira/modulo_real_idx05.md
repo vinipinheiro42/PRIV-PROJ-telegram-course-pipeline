@@ -1,0 +1,9 @@
+# #Block015  14. Encerramento 00:00:00 1. Encerramento e Próximos Passos  be @Brasil_Cursos — video com conteudo real (indice 5)
+
+**Canal:** O Curso Completo Microsoft Excel - Joao Paulo de Lira
+**Canal ID:** 1399686813
+**Transcrito em:** 2026-08-28 12:57
+
+---
+
+Então, pessoal, queria parabénizá-los por terminar o curso e agarressia vocês por depois de ter essa confiança na gente. Se vocês ainda tiveram alguma dúvida, só falar com a gente, a sua envião e meio, a só deixar em algum comentário de alguma aula. Eu espero que vocês tenham conseguido realmente aprender a excel, que agora vocês consigam trabalhar com ele de uma forma completa, de uma forma fácil e rápida. E adoraria ouvir o período de vocês sobre o curso. Então, se vocês acharam alguma coisa, não ficou muito bem explicada, se vocês acharam que faltou algum conteúdo, serem interessantes de acrescentar alguma aula sobre alguma coisa. Ou, então, se vocês gostaram bastante, mandar um testemunho para a gente. É só enviar qualquer tipo de informação, qualquer tipo de dúvida, qualquer uma dessas coisas. É só enviar para esse meio aqui para a gente excel para universitários, a Robogamei.com, que a gente responde e a gente se for alguma coisa que a gente ainda tem que desenvolver, que a gente tem que correr atrás, não se preocupe, a gente vai correr atrás, só entrar em contato com a gente. Esse meio aqui está disponível especificamente para isso. Para as pessoas interessadas, a gente vai lançar um curso de VBA, que é um curso especificamente para os macros do Excel, só contando com a parte de programação de macros, que já haver uma infinidade de outras possibilidades para a gente fazer dentro do Excel, e a automatizar diversas coisas, diversas tarefas. É algo muito importante e muito interessante. Então, para as interessadas, a gente vai lançar esse curso, e um grande abraço a todos e até a próxima.

@@ -1,5 +1,10 @@
 # Estrutura AREA > SUBAREA > CURSO do corpus de canais do Telegram.
 # Fonte de verdade do escopo de estudo/transcricao. Ver docs/prioridade.md para o raciocinio completo.
+#
+# FASE 0 (2026-09-02): triagem dos 137 canais tecnicos (cat 01-06) que estavam no corpus
+# sem subarea atribuida. Antes: 72 IDs mapeados de 207 canais tecnicos. Depois: cobertura total
+# da cat 01-06, com 3 areas novas (engenharia_software, seguranca, cloud povoada) e blocos
+# explicitos de `descartados_triagem` e `_a_escanear`. Ver docs/prioridade.md.
 
 whisper:
   modelo: base
@@ -18,18 +23,178 @@ regras:
     - "muito bem-vindo"
     - "sejam muito bem-vindos"
 
+# ==========================================================================================
+# TIERS DE RIGOR DO CORPUS INTEIRO (definido pelo Luiz em 2026-09-02)
+# Vale para os 921 canais, nao so para os tecnicos. Define QUANTO rigor cada bloco recebe.
+# ==========================================================================================
+tiers_do_corpus:
+  tier_1_rigor_total:
+    escopo: "Dados / IA / Computacao / TI"
+    categorias: ["01", "02", "03", "04", "05", "06"]
+    canais: 207
+    tratamento: "processo completo - ementa > grade > transcricao > unificacao > janela deslizante"
+    ordem: "primeiro. So passa para o tier 2 quando 'matar todos os cursos de Dados/IA/Computacao/TI'."
+
+  tier_2_projeto_paralelo:
+    escopo: "Mercado Livre / Shopee / Shein, ecommerce / importacao, marketing digital, vendas, gestao"
+    categorias: ["08", "09", "10", "11", "13"]
+    canais: 401
+    tratamento: "MESMO processo do tier 1, rigor igual - so vem depois na fila"
+    nota_cat_13: >
+      Producao de Midia/Ferramentas (69 canais: CapCut, Premiere, Canva, OBS/live, no-code)
+      colocada aqui e nao no tier 4 porque e instrumental ao BIT42 (canal de conteudo + lives).
+      Editar video e fazer live nao e hobby no caso dele, e producao do projeto. CONFIRMAR.
+
+  tier_3_desenvolvimento_pessoal:
+    escopo: "Desenvolvimento pessoal e produtividade - MENOS RIGOR"
+    categorias: ["16", "12", "14", "18"]
+    canais: 123
+    tratamento: >
+      Mesmo fluxo, rigor reduzido. Palavras do Luiz: "aqui com menos rigor, pois tenho tempo
+      pra consumir pouca coisa daqui". Interpretacao operacional: grade mais rasa (topico, nao
+      subtopico), sem os 15 exemplos de codigo do PADRAO_AULA_DOCUMENTACAO, sem mini projeto.
+    categorias_propostas_confirmar:
+      - {cat: "12", nome: "Financas & Investimentos", n: 56, motivo: "financas pessoais e vida pessoal, nao projeto de monetizacao dele (os projetos sao loja ML/ecommerce/conteudo). Excecao: a subarea `matematica_financeira` poderia ir para ia_maths."}
+      - {cat: "14", nome: "Carreira & Concursos", n: 15, motivo: "LinkedIn/curriculo/entrevista/nomade digital servem a meta 'vaga no exterior' - por isso tier 3 e nao tier 4. Se a meta apertar, sobe."}
+      - {cat: "18", nome: "Comportamento/Psicologia", n: 27, motivo: "neurociencia/inteligencia emocional/comunicacao. Nao e hobby: 'comunicacao objetiva' e um dos 4 pontos de senioridade do feedback do Guilherme."}
+
+  tier_4_hobby_fora_do_processo:
+    escopo: "Hobby total - escape, relaxado, NAO entra no processo"
+    categorias: ["19", "17", "20"]
+    canais: 85
+    tratamento: "NENHUM. Nao mapear, nao gerar ementa, nao transcrever, nao unificar."
+    exemplos_do_luiz: "astronomia, churrasco, cerveja artesanal"
+    categorias_propostas_confirmar:
+      - {cat: "17", nome: "Saude/Fitness/Nutricao", n: 25, motivo: "ele tem meta fisica (bike/core/treino) mas isso e rotina, nao estudo - nao precisa de curso transcrito para fazer core. CONFIRMAR se concorda."}
+      - {cat: "20", nome: "Espiritualidade/Esoterico", n: 9, motivo: "fora de qualquer objetivo declarado."}
+
+  excluidos:
+    - cat: "15"
+      nome: "Idiomas"
+      canais: 29
+      decisao: "EXCLUIR TODOS (Luiz, 2026-09-02)"
+      motivo: >
+        "pode excluir todos, pois faremos diferente (livros em pdfs e artigos em ingles)".
+        O compromisso de ingles (45min/dia) continua ativo, mas a fonte passa a ser PDF de
+        livro + artigo tecnico em ingles - nao curso de idioma transcrito do Telegram.
+        Isso RESOLVE a decisao pendente D5.
+    - cat: "99"
+      nome: "Agregador / Ruido / Vazio"
+      canais: 76
+      decisao: "ja era descarte (nao e curso: repositorio de links, canal de teste, vazio)"
+
+  totais:
+    tier_1: 207
+    tier_2: 401
+    tier_3: 123
+    tier_4: 85
+    excluidos: 105
+    corpus: 921
+
+# Contrato de trabalho (realinhado 2026-09-02, pedido explicito do Luiz).
+# Unidade de trabalho = SUBAREA x MODULO. NAO existe mais lote de "top 10" cursos.
+# Ver io_schemas/telegram_transcricao_unificacao.yaml para o fluxo executavel.
+contrato_unificacao:
+  unidade: "subarea x modulo"
+
+  janela_deslizante:
+    # Definido pelo Luiz em 2026-09-02. SUBSTITUI a antiga "trava de estudo" (que era: unifica
+    # modulo 1, espera ele estudar, so ai libera o modulo 2 - ele ficava bloqueado esperando).
+    regra: "manter sempre 3 modulos unificados a frente do que o Luiz esta estudando"
+    bootstrap: "unificar modulos 1, 2 e 3 de uma vez"
+    avanco:
+      - "Luiz termina o modulo 1  -> unificar o modulo 4  (buffer: 2, 3, 4)"
+      - "Luiz termina o modulo 2  -> unificar o modulo 5  (buffer: 3, 4, 5)"
+      - "e assim por diante, sempre +1 no fim quando ele fecha um no comeco"
+    beneficio: "ele nunca fica esperando unificacao, e nunca ha 20 modulos unificados sem uso"
+    pre_requisito: >
+      "mapeie os cursos COMPLETOS, deixe salvo" (palavras do Luiz) - a ementa e a GRADE cobrem
+      TODOS os modulos do curso de uma vez, salvas em disco. So a TRANSCRICAO+UNIFICACAO e que
+      anda em janela de 3. Mapear tudo e barato; transcrever tudo de uma vez e que nao serve.
+    o_que_e_um_modulo: >
+      Modulo = TOPICO da GRADE unificada, nao capitulo de um curso especifico. A grade funde as
+      estruturas dos N cursos numa sequencia propria; e essa numeracao que define modulo 1, 2,
+      3... Nao usar a numeracao de capitulo de nenhum curso individual.
+  top_n_cursos: null  # removido em 2026-09-02 - era fronteira arbitraria, impedia avaliar duplicidade
+  ordem:
+    - "1.1 ementa de todos os cursos da subarea (titulos dos videos, sem Whisper)"
+    - "1.2 duplicidade + qualidade: descarta republicacao, ranqueia"
+    - "1.3 grade unificada de TOPICO/SUBTOPICO montada a partir das ementas"
+    - "1.4 transcreve modulo N de TODOS os cursos da subarea (sem cap)"
+    - "1.5 unifica no .ipynb: explicacao unica + N exemplos aplicados"
+    - "1.6 Luiz estuda -> libera modulo N+1 -> volta ao 1.4"
+  entregavel: "um .ipynb por subarea/linguagem, que cresce por modulo - nunca misturar linguagens diferentes no mesmo arquivo"
+  documento_vivo: true
+  # 1.5 nunca fecha: recebe conteudo de curso transcrito, repo GitHub, artigo, doc oficial e gap-fill.
+  fontes_permitidas:
+    - curso_transcrito     # origem primaria
+    - repo_github          # Luiz manda a lista depois da transcricao completa
+    - artigo               # Luiz manda ao longo do tempo
+    - doc_oficial          # usada quando o repo tem algo que nenhum curso cobre
+    - gap_fill             # escrito pelo Claude quando a sequencia pedagogica tem salto
+  gap_fill:
+    autorizado: true
+    # Autorizacao explicita do Luiz (2026-09-02): se a sequencia pular conteudo
+    # (ex: TIPAGEM > ESTRUTURA DE REPETICAO > PARALELISMO, faltando o meio), acrescentar.
+    exige_marcador: true
+    marcador: "⚠️ gap-fill"
+    exige_origem: true
+    # Confirmado pelo Luiz (2026-09-02): marcador E origem, sempre juntos.
+    # "gap-fill" sozinho nao serve - sem dizer de onde veio, ele nao consegue validar.
+    # A origem tem que ser verificavel: URL de doc oficial, nome+capitulo de livro, ou repo+arquivo.
+    origens_validas:
+      - {tipo: "doc_oficial", formato: "<nome da doc> — <URL exata da secao>", exemplo: "docs.python.org — https://docs.python.org/3/reference/compound_stmts.html#the-while-statement"}
+      - {tipo: "livro", formato: "<titulo> — cap. N, secao", exemplo: "Fluent Python — cap. 17, Concurrency Models"}
+      - {tipo: "repo_github", formato: "<owner/repo> — <caminho do arquivo>", exemplo: "pandas-dev/pandas — doc/source/user_guide/merging.rst"}
+      - {tipo: "artigo", formato: "<titulo> — <URL> (<autor/veiculo>)"}
+    proibido: "escrever de memoria sem origem verificavel. Se nao houver fonte para citar, o subtopico fica com TODO e vai para a lista de perguntas ao Luiz - nao inventar."
+    ciclo_de_validacao: "Claude escreve marcado -> Luiz le e valida -> remove o marcador (a linha de origem PERMANECE, vira fonte permanente do subtopico)."
+  procedencia_obrigatoria: true
+  formato_procedencia: |
+    ### N.M — <SUBTOPICO>
+    > fontes: CURSO_09 · CURSO_12 · CURSO_13
+    > exemplos: CURSO_09 (contador), CURSO_12 (validacao de input)
+    > ⚠️ gap-fill: <o que foi acrescentado>
+    >   origem: docs.python.org — https://docs.python.org/3/reference/compound_stmts.html#the-while-statement
+    # As duas primeiras linhas sempre existem. O bloco gap-fill so aparece quando houve
+    # acrescimo fora dos cursos - e nunca sem a linha `origem`.
+
+# Atualizado 2026-09-02 com as decisoes do Luiz apos a Fase 0.
 prioridade_areas:
-  1: llm_ia
-  2: analise_dados_e_linguagens
-  3: ciencia_dados
-  4: engenharia_dados_e_conteudo
-  5: computacao
+  1: claude
+  2: linguagens          # em execucao AGORA - Fase 1 na ordem Excel > SQL > Python > Golang
+  3: llm_ia              # SUBIU de 8 para 3 (decisao do Luiz): a deprioritizacao era artefato de
+                         # classificacao incompleta - ha 47 canais de IA/LLM no corpus, incluindo
+                         # o End-to-End AI Engineering Bootcamp e a Formacao Engenheiro de Agentes
+                         # (Asimov), que casam com a formacao AI Engineer proposta pelo gestor.
+  4: analise_dados
+  5: ciencia_dados
+  6: engenharia_dados
+  7: computacao
+  8: engenharia_software # area nova (Fase 0). Luiz definiu "prioridade baixa (7+)".
+  9: cloud               # povoada na Fase 0 (29 canais). Valor concentrado em containers/IaC.
+  10: seguranca          # area nova, sobrou com 4 canais irrelevantes ao objetivo.
+
+# FORA DA FILA NUMERADA:
+#   ia_maths - EM STANDBY por decisao do Luiz (2026-09-02). Era prioridade 2, mas a Fase 0
+#              confirmou que o corpus do Telegram nao alimenta a area (calculo/algebra_linear/
+#              matematica_discreta com ZERO canais). Luiz vai orientar o formato futuramente.
+#              NAO propor trabalho nesta area nem sugerir fonte por conta propria - esperar ele.
+
+ordem_execucao_fase1:
+  # Decisao do Luiz 2026-09-02: a Fase 1 roda a area `linguagens` na ordem pedagogica do canal,
+  # nao subarea isolada. Cada etapa completa o ciclo 1.1->1.5 antes de passar para a proxima.
+  1: linguagens/excel
+  2: linguagens/sql
+  3: linguagens/python
+  4: linguagens/go
+  # `outras_linguagens` (ordem 5) fica fora deste ciclo - prioridade minima, nao entra no canal.
 
 areas:
 
-  llm_ia:
+  claude:
     prioridade: 1
-    motivo: "Ganho imediato no trabalho atual (Analytics Engineer + Data Scientist na Permaneo)"
+    motivo: "Ganho imediato no trabalho atual (Analytics Engineer + Data Scientist na Permaneo). Renomeada de 'llm_ia' para 'claude' em 2026-09-01: esta area e so uso pratico da ferramenta Claude (produtividade/prompting/recursos do produto), nao engenharia de IA de verdade - ver area llm_ia abaixo para essa distincao."
     subareas:
       claude_especifico:
         descricao: "Uso pratico do produto Claude - unifica sem filtro de pureza tecnica"
@@ -42,20 +207,167 @@ areas:
           - {id: 3555938361, nome: "The Claude Master Class - From First Prompt to Power User"}
         descartados:
           - {id: 3931282956, nome: "ClaudePRO - RafaVoss (2)", motivo: "duplicado de Claudepro-Rafavoss"}
+
+  llm_ia:
+    prioridade: 8
+    motivo: "Redefinida em 2026-09-01 (split de 'llm_ia' original): reservada para Engenharia de IA de verdade - Engenharia de ML/DL, IAOps, MLOps, Agent Engineering, fundamentos/seguranca de LLM. NAO inclui uso pratico de ferramenta (isso fica em 'claude'). ATENCAO (Fase 0, 2026-09-02): a justificativa antiga de manter em prioridade 8 era 'nao ha conteudo real transcrito, so indexado' - isso era artefato de classificacao incompleta. A Fase 0 encontrou 8 canais de engenharia de IA real no corpus, incluindo um 'End-to-End AI Engineering Bootcamp' que casa direto com a formacao AI Engineer. Reavaliar prioridade com o Luiz."
+    subareas:
+      ai_engineering:
+        descricao: "Adicionada na Fase 0 (2026-09-02). Engenharia de IA ponta a ponta - casa com a formacao AI Engineer (proposta do gestor)."
+        canais:
+          - {id: 3812376804, nome: "##1 End-to-End AI Engineering Bootcamp", destaque: true, motivo: "unico curso do corpus que cobre AI Engineering ponta a ponta - alinhado a formacao AI Engineer"}
+      agentes_engenharia:
+        descricao: "Adicionada na Fase 0 (2026-09-02). Agent Engineering em CODIGO (LangChain/OpenAI/HuggingFace) - distinto de 'agentes_nocode' abaixo, que e ferramenta no-code."
+        canais:
+          - {id: 2684089463, nome: "#A01 Agentes de IA com Python OpenAI, Hugging Face e Langchain"}
+          - {id: 3772027173, nome: "#10 Formacao Engenheiro de Agentes de IA - Asimov"}
+          - {id: 3217725266, nome: "Matt Pocock (AIhero) - Build DeepSearch in TypeScript", observacao: "engenharia real, mas em TypeScript - Luiz e Python; prioridade baixa dentro da subarea"}
+      rag:
+        descricao: "Adicionada na Fase 0 (2026-09-02)."
+        canais:
+          - {id: 2211162849, nome: "#n3 RAG, AI Agents and Generative AI with Python and OpenAI 2025"}
+      prompt:
+        descricao: "Adicionada na Fase 0 (2026-09-02). Engenharia de prompt GENERICA (nao especifica de Claude - isso fica na area 'claude')."
+        canais:
+          - {id: 2840317272, nome: "#A00 Mestre da IA Curso Avancado em Engenharia de Prompts"}
+          - {id: 4405416013, nome: "Engenharia de Prompts com IA Completo - Andre Lacono"}
+        descartados:
+          - {id: 3883543912, nome: "Mestre Da IA Curso Avancado Em Engenharia De Prompts", motivo: "DUPLICATA de 2840317272 - mesmo nome, id diferente (republicacao)"}
+      agentes_nocode:
+        descricao: "Adicionada na Fase 0 (2026-09-02). n8n / no-code agent building. Separada de 'agentes_engenharia' de proposito: pelo criterio do Luiz (uso pratico de ferramenta != engenharia de IA), isso e mais proximo de ferramenta que de engenharia. Prioridade baixa dentro da area."
+        canais:
+          - {id: 3403908215, nome: "##A00 N8N LABZ - FERNANDO RIOLO"}
+          - {id: 3402822778, nome: "##A00 Hashtag Treinamentos - Agentes de IA com N8N"}
+          - {id: 2966726218, nome: "#A00 N8N - Build intelligent AI 2"}
+          - {id: 4350284542, nome: "Formacao Agentic Builder - NoCode StartUp"}
+          - {id: 2530526801, nome: "#A02 AI Agents Exposed F"}
+          - {id: 2527589294, nome: "#A02 AI Automation Society Plus"}
+          - {id: 2597603514, nome: "#A02 Formacao Gestor Agentes de IA 2"}
+          - {id: 2819329730, nome: "#A01 Fabian Markl - AI Automations & Agent Templates"}
+          - {id: 3321724032, nome: "##A00 BACKROOM AGENTEGPT - DougDmarco"}
+        descartados:
+          - {id: 3046418555, nome: "Agentes de IA com N8N - Hashtag Treinamentos", motivo: "provavel DUPLICATA de 3402822778 (mesmo produtor Hashtag, mesmo tema N8N) - confirmar na ementa antes de descartar em definitivo"}
+          - {id: 2834753233, nome: "AGENTE GPT 2025 - DOUG", motivo: "provavel DUPLICATA de 3321724032 (mesmo autor DougDmarco) - confirmar na ementa"}
+          - {id: 2806580846, nome: "Outreach AI Automation Agents by Magdalena", motivo: "secundaria 10 (vendas/prospeccao) - agente aplicado a outreach comercial, nao formacao tecnica"}
       llm_fundamentos:
-        descricao: "Tecnica real de LLM (fundamentos/seguranca) - separado de conteudo de uso"
+        descricao: "Tecnica real de LLM (fundamentos/seguranca)"
         canais:
           - {id: 3465984959, nome: "Intro to LLM Security - OWASP Top 10 for LLM"}
+          - {id: 2595663969, nome: "Generative AI for Cybersecurity Experts", adicionado_em: "2026-09-02", motivo: "estava na cat 06 (Seguranca) com secundaria 02 - e IA aplicada a seguranca, tecnica real de LLM"}
       deep_learning:
         descricao: "Indexado, retomar quando Data Science/Deep Learning amadurecer"
         canais:
           - {id: 2218696119, nome: "PyTorch for Deep Learning Bootcamp - Daniel Bourke", videos: 351, status: "so indexado"}
 
-  analise_dados_e_linguagens:
+  ia_maths:
     prioridade: 2
-    motivo: "Pre-requisito para criar conteudo de dados: linguagem primeiro, depois tecnica de analise"
+    motivo: "Pre-requisito para criar conteudo de dados: ferramenta pura, nao deprecia. Vem antes de linguagem/analise. Renomeada de 'estatistica' para 'ia_maths' para abranger tambem calculo, algebra linear e matematica discreta aplicados a IA - cada subarea com seu proprio diretorio dentro de TRANSCRICOES/IA_MATHS."
+    alerta_fase0: "PROBLEMA ESTRUTURAL (2026-09-02): esta e a area de prioridade 2 e continua praticamente vazia depois da triagem completa dos 137. O corpus do Telegram simplesmente nao tem cursos de calculo/algebra linear/matematica discreta - o unico achado foi 'A Escola de Exatas' (matematica de concurso, nao matematica para IA). Conclusao: ia_maths NAO pode ser alimentada pelo Telegram; depende de fonte externa (livros O'Reilly ja listados em oreilly_livros_completos.sem_cobertura). Decidir com o Luiz se mantem prioridade 2 sabendo que a fonte e outra."
     subareas:
-      linguagem_programacao_sql:
+      estatistica:
+        canais:
+          - {id: 1679479284, nome: "Introducao a Estatistica Aplicada"}
+      calculo:
+        descricao: "Sem canais mapeados - confirmado na Fase 0 que o corpus nao tem"
+        canais: []
+      algebra_linear:
+        descricao: "Sem canais mapeados - confirmado na Fase 0 que o corpus nao tem"
+        canais: []
+      matematica_discreta:
+        descricao: "Sem canais mapeados - confirmado na Fase 0 que o corpus nao tem"
+        canais: []
+      matematica_geral:
+        descricao: "Adicionada na Fase 0 (2026-09-02). Matematica de base, nao especifica de IA."
+        canais:
+          - {id: 3756469780, nome: "A Escola de Exatas 2026 - PROF. GUILHERME NEVES", observacao: "professor de matematica para concurso publico - escanear ementa antes de decidir se cobre calculo/algebra util para IA ou se e so matematica basica de prova"}
+
+  linguagens:
+    prioridade: 3
+    motivo: "Pre-requisito para criar conteudo de dados: linguagem antes da tecnica de analise. Excel entra aqui tambem (nao e linguagem de programacao, mas fica classificado junto de linguagens por decisao do Luiz)."
+    scopo_visualizacao: "Nao trabalhar com Power BI, Qlik, Metabase nem qualquer ferramenta de visualizacao produtizada/BI - qualquer grafico/visualizacao usa apenas matplotlib, seaborn e visualizacoes feitas em codigo. Cursos que mencionam essas ferramentas (ex: 'The Complete SQL and Power BI Bootcamp') sao transcritos so pela parte de SQL/linguagem, sem cobrir a parte de BI."
+    regra_unificacao: "2026-09-01, pedido explicito do Luiz: dentro de Linguagens, cada linguagem (excel/sql/python/etc) e transcrita e SINTETIZADA separadamente primeiro (SINTESE_EXCEL.md, SINTESE_SQL.md, SINTESE_PYTHON.md) - nao criar uma unica sintese misturando as 3. So depois de cada uma ter sua sintese propria e que o notebook final de Linguagens organiza a sequencia pedagogica do canal."
+    ordem_pedagogica_canal: "Sequencia definida pelo Luiz pro conteudo inicial do canal dele: 1) Ensina Excel > 2) usando Excel como suporte, ensina SQL > 3) usando Excel e SQL como suporte, ensina Python. Essa e a ordem de apresentacao no canal, nao necessariamente a ordem de transcricao/prioridade de trabalho (subareas abaixo refletem essa sequencia via campo 'ordem')."
+    subareas:
+      excel:
+        ordem: 1
+        descricao: "Primeiro da sequencia pedagogica do canal. Excel nao e linguagem de programacao, mas classificado aqui por decisao do Luiz (2026-08-30). Cursos transcritos em TRANSCRICOES/ANALISE_DADOS/CURSO_10 a 13 - mover para TRANSCRICOES/LINGUAGENS/EXCEL apos o run de transcricao em andamento (CURSO_13) terminar, para nao corromper o job ativo."
+        ementa_gerada_em: "2026-09-02 — TRANSCRICOES/LINGUAGENS/EMENTAS/, avaliacao em _AVALIACAO_EXCEL.md"
+        escopo_decidido_em: "2026-09-02 (decisoes D-E1 a D-E6 do _AVALIACAO_EXCEL.md)"
+        escopo:
+          incluir:
+            - {cap: 21, nome: "Power Query", videos: 21, motivo: "D-E1 - nao e BI produtizado, e o motor de ETL nativo do Excel (engine M). 'ETL antes do ETL', da ponte natural para SQL."}
+            - {cap: 22, nome: "Power Pivot", videos: 16, motivo: "D-E2 - modelagem dimensional (relacao entre tabelas + DAX) dentro do Excel. Bate no 'separar dimensoes e fatos' do feedback do Guilherme."}
+            - {cap: 24, nome: "Inteligencia Artificial no Excel", videos: 12, motivo: "D-E6 - diferencial de conteudo para o canal em 2026. Vai no fim da grade."}
+            - {cap: 25, nome: "Google Sheets", videos: 17, motivo: "D-E3 - Luiz decidiu INCLUIR (minha recomendacao era excluir). Fica na grade como bloco proprio no fim, para nao poluir a sequencia de Excel."}
+          excluir:
+            - {caps: [1, 2], nome: "Instrucoes Obrigatorias + Grupo de Alunos", videos: 12, motivo: "admin puro - instrucoes de plataforma, grupo do Facebook, certificado, garantia. Nao ha conteudo tecnico."}
+            - {cap: 26, nome: "Biblioteca Impressionadora de Planilhas", videos: 34, motivo: "D-E4 - templates prontos para baixar, nao ensina conceito, nao gera subtopico de grade."}
+            - {caps: [27, 28], nome: "Bonus R$1.000/mes + Entrevistas com MVPs", videos: 3, motivo: "monetizacao e entrevista, nao aula."}
+            - {caps: [29, 30, 32], nome: "Bonus Trilha / Semana / Jornada do Excel", videos: 33, motivo: "D-E4 - eventos de lancamento regravados, nao aula estruturada."}
+          nota_escopo_visualizacao: >
+            A regra `scopo_visualizacao` desta area (nao trabalhar com Power BI/Qlik/Metabase)
+            CONTINUA valendo para ferramenta de BI produtizada. Power Query e Power Pivot foram
+            avaliados caso a caso em 2026-09-02 e considerados FORA dessa proibicao: rodam
+            dentro do Excel, ensinam ETL e modelagem, nao sao ferramenta de visualizacao.
+          volume_a_transcrever:
+            impressionador: 458   # 540 - 82 excluidos
+            curso_completo: 208   # 209 - 1 anuncio pago
+            joao_paulo: 16
+            total: 682
+        canais:
+          - id: 2013082098
+            nome: "Excel Impressionador - Hashtag Treinamentos (reindexado por @DevWorldHub)"
+            nome_anterior: "Excel (generico, indexado por DevWorldHub)"
+            renomeado_em: "2026-09-02"
+            motivo_renome: >
+              A ementa identificou o curso: nao e 'Excel generico'. O capitulo 02 chama-se
+              'Grupo de Alunos Excel Impressionador' e contem 'Suporte Hashtag' / 'Quer
+              trabalhar na Hashtag'. E o Excel Impressionador da Hashtag Treinamentos,
+              MESMO PRODUTOR do SQL Impressionador (CURSO_02 de sql, ja transcrito) - da
+              continuidade de didatica entre Excel e SQL, que e a sequencia do canal.
+            videos: 540
+            capitulos: 30
+            papel: "espinha dorsal da grade - maior cobertura e profundidade"
+            ranking: 1
+          - id: 1914583658
+            nome: "Curso Completo de Excel"
+            videos: 209
+            videos_reais: 208
+            capitulos: 17
+            papel: "fonte dos exemplos aplicados - 91 dos 208 videos (44%) sao projeto end-to-end"
+            ranking: 2
+            excluir_videos:
+              - {msg: 227, motivo: "nao e aula - anuncio pago do 'DevShare Premium' postado em 2025-11-14, dois anos depois do curso. Passou pelo filtro por ser tecnicamente um video."}
+          - id: 1399686813
+            nome: "O Curso Completo Microsoft Excel - Joao Paulo de Lira"
+            videos: 16
+            capitulos: 15
+            papel: >
+              fonte da estrutura e do nivelamento. UNICO curso do lote que traz a ementa
+              completa no TEXTO da mensagem, com timestamps por sub-aula, e rotulada por nivel
+              (Basico/Intermediario/Avancado). Consequencia pratica: a grade sai sem Whisper, e
+              na transcricao da para ir direto no timestamp do subtopico em vez de transcrever
+              1h de video. Melhor custo-beneficio do lote.
+            ranking: 3
+        descartados:
+          - id: 1936863161
+            nome: "Imersao Excel - Karine Lagos"
+            motivo: >
+              NAO E CURSO - e evento de lancamento (funil de captacao de leads). So 4 videos:
+              3 aulas, sendo a AULA 3 dividida em 2 partes. O video 1 tem 0.6MB, cai direto na
+              regra `pular_saudacao`. Recomendacao aceita na avaliacao de 2026-09-02.
+            explica_incidente: >
+              ESTE canal e a causa do 'CURSO_13 travado' de 2026-09-01/02. A nota de trabalho
+              dizia 'resume automatico deve pegar do video 2/10' - mas o canal NUNCA teve 10
+              videos, tem 4. A meta de 10 era ficcao desde o inicio. O travamento em si foi de
+              rede (erros MTProto), mas o alvo nao existia.
+            aproveitamento_parcial_possivel: >
+              A AULA 3 ('Crie um Dashboard do Zero no Excel', 2 partes) pode entrar como exemplo
+              aplicado extra no subtopico de Dashboards, creditada como fonte pontual - se o
+              Luiz quiser (decisao D-E5).
+      sql:
+        ordem: 2
+        descricao: "Segundo da sequencia pedagogica do canal (usa Excel como suporte). Renomeada de 'linguagem_programacao_sql' em 2026-09-01. Fase 0 confirmou: nenhum curso de SQL novo no corpus - os 7 abaixo cobrem tudo."
         canais:
           - {id: 3601747280, nome: "The Complete SQL and Power BI Bootcamp"}
           - {id: 3545157609, nome: "Real-World SQL Projects - 5 Case Studies"}
@@ -64,27 +376,75 @@ areas:
           - {id: 2773308970, nome: "Query GA4 Data In Google BigQuery"}
           - {id: 2144844308, nome: "SQL Impressionador-Hashtag-2023"}
           - {id: 1871064487, nome: "Banco de Dados Relacional SQL-IFPB-2020"}
+      python:
+        ordem: 3
+        descricao: "Terceiro da sequencia pedagogica do canal (usa Excel e SQL como suporte). Canais confirmados pelo Luiz em 2026-09-01 apos varredura do corpus classificado. Fase 0 (2026-09-02) varreu tambem a cat 03 (Eng. Software, 44 canais nao mapeados) e achou apenas 1 curso de Python novo - a lista estava quase completa."
+        canais:
+          - {id: 1583635425, nome: "Python 3 do Basico Ao Avancado, com projetos reais - Luiz Otavio Miranda-2022"}
+          - {id: 3862849432, nome: "#10 Python Fundamentos - Comunidade Bruce Fonseca"}
+          - {id: 3741980892, nome: "#10 [TRILHA] Python Office - Automacoes com Python"}
+          - {id: 1726484056, nome: "100 Days of Code - The Complete Python Pro Bootcamp"}
+          - {id: 2484472054, nome: "APRENDENDO PYTHON CONCEITOS INTERMEDIARIOS - ASIMOV"}
+          - {id: 1607823711, nome: "The Software Designer Mindset-PTBR-ArjanCodes-2022", adicionado_em: "2026-09-02", motivo: "ArjanCodes e canal de design de software EM PYTHON (SOLID, design patterns, type hints) - estava na cat 03 sem subarea. Entra como material AVANCADO de Python, no fim da trilha."}
+        candidatos_niche_nao_incluidos:
+          - {id: 3657907171, nome: "Learn Debugging and Resolving Errors in Python", motivo: "muito niche/avancado para a trilha basica do canal"}
+          - {id: 1670001668, nome: "Introducao a Programacao para Bioinformatica com Python", motivo: "nicho especifico (bioinformatica), fora do escopo de dados/negocio do canal"}
+          - {id: 1889028829, nome: "Programacao Concorrente e Assincrona com Python", motivo: "topico avancado, fora do escopo basico Excel->SQL->Python"}
+      go:
+        ordem: 4
+        descricao: "Adicionada em 2026-09-01 por pedido do Luiz, para depois de finalizar a transcricao de SQL e Python. Fase 0 (2026-09-02) achou 5 cursos de Go NOVOS na cat 03 - a subarea tinha so 2 entradas (provaveis duplicatas entre si), agora tem 7 candidatos."
+        canais:
+          - {id: 2140202527, nome: "Programacao Go Para DevOps e SREs"}
+          - {id: 2122066218, nome: "Programacao Go Para DevOps e SREs #Programacao", possivel_duplicata_de: 2140202527}
+          - {id: 2009118419, nome: "ArdanLabs - Ultimate Go Software Design with Kubernetes", adicionado_em: "2026-09-02", destaque: true, motivo: "ArdanLabs e a referencia de Go avancado/design"}
+          - {id: 1931326755, nome: "Golang_Intensivo_Full_Cycle", adicionado_em: "2026-09-02"}
+          - {id: 3368343206, nome: "ZerotoMastery - Golang for Beginners", adicionado_em: "2026-09-02"}
+          - {id: 1913114632, nome: "Udemy - Backend Master Class - Golang Postgres Kubernetes gRPC (2023)", adicionado_em: "2026-09-02", observacao: "secundaria 04 - metade do curso e infra (Postgres/K8s/gRPC), nao Go puro"}
+          - {id: 3039396683, nome: "Go", adicionado_em: "2026-09-02", status: "escanear - nome generico, nao da pra saber nivel/ementa sem ler os titulos"}
+      outras_linguagens:
+        ordem: 5
+        descricao: "Linguagens fora da trilha Excel->SQL->Python->Go do canal (ex: Kotlin, C#, logica de programacao generica). Prioridade baixa por decisao do Luiz (2026-09-01) - nao sao comuns em area de dados. Fase 0 (2026-09-02) acrescentou 11 canais da cat 03."
+        canais:
+          - {id: 2298837576, nome: "#n4 Kotlin Fundamentos da Programacao para Leigos - Marco Aurelio Dias de Oliveira", reclassificado_em: "2026-09-01", motivo_reclassificacao: "estava sem subarea no corpus (categoria 03, generico), reclassificado para linguagens por pedido explicito do Luiz"}
+          - {id: 1500591333, nome: "C# POO + Logica de Programacao Aplicada"}
+          - {id: 2618190614, nome: "Formacao em Logica de programacao - Andre Noel"}
+          - {id: 1784389227, nome: "Curso Logica de Programacao"}
+          - {id: 2812546263, nome: "C Sharp", adicionado_em: "2026-09-02"}
+          - {id: 2156253026, nome: "C# - Basico ao Avancado - Cod3r", adicionado_em: "2026-09-02"}
+          - {id: 2583292455, nome: "Curso de Desenvolvimento de APIs com C#", adicionado_em: "2026-09-02"}
+          - {id: 1715096460, nome: "Sistema de Comercio com C#", adicionado_em: "2026-09-02"}
+          - {id: 1649022297, nome: "Carreira Desenvolvedor Backend .NET", adicionado_em: "2026-09-02"}
+          - {id: 1937158902, nome: "Java - SoftBlue - Professor Carlos Tosin", adicionado_em: "2026-09-02"}
+          - {id: 1532121330, nome: "[Pack] Linguagem C e C++", adicionado_em: "2026-09-02", observacao: "secundaria 05 (CS Fundamentos) - util se a trilha de computacao for ativada"}
+          - {id: 3637685481, nome: "The Complete Lua Crash Course - Step-by-Step For Beginner", adicionado_em: "2026-09-02"}
+          - {id: 1578526838, nome: "Mobile Development: Kotlin, Swift, React Native, Flutter, Dart, Expo, Capacitor", adicionado_em: "2026-09-02"}
+          - {id: 1987098853, nome: "Formacao ASP", adicionado_em: "2026-09-02", status: "escanear - confianca 0.35 na classificacao original"}
+        descartados:
+          - {id: 2265373028, nome: "Evento NLW Connect: C#, FullStack, Java, Python, NodeJS", motivo: "evento multi-linguagem/multi-palestrante - nao e curso estruturado, nao serve para grade de topicos"}
+
+  analise_dados:
+    prioridade: 4
+    motivo: "Depois de estatistica e linguagem, aplica a tecnica de analise ponta a ponta"
+    subareas:
       analise_dados:
         canais:
           - {id: 3865689992, nome: "Python para Analise de Dados - Comunidade Bruce Fonseca"}
           - {id: 3810612695, nome: "Formacao Analista de Dados - Asimov"}
           - {id: 3848979781, nome: "Preditiva Analytics - Escola de Analise de Dados"}
           - {id: 2047610736, nome: "Alura - Python, Data Science no OCI e Oracle Analytics"}
+          - {id: 2431442512, nome: "#n5 Preditiva", adicionado_em: "2026-09-02", motivo: "canal de 304 videos, ja estava planejado como CURSO_14 no historico de trabalho mas nunca foi registrado no areas.yaml - indices fixos 20-30"}
       analise_dados_conteudo_mercado_financeiro:
         descricao: "ferramenta de analise aplicada a nicho especifico - baixa prioridade, mapeado para o futuro"
         canais:
           - {id: 1724801124, nome: "Python para Financas Investimentos e Analise de Dados"}
-      estatistica_pura:
-        descricao: "unica prioritaria agora - ferramenta pura, nao deprecia"
-        canais:
-          - {id: 1679479284, nome: "Introducao a Estatistica Aplicada"}
 
   ciencia_dados:
-    prioridade: 3
+    prioridade: 5
     motivo: "Depois de dominar analise ponta a ponta, intensifica com tecnicas mais avancadas"
     subareas:
       data_science:
         canais:
+          - {id: 2588198704, nome: "#A03 Super Formacao Inteligencia Artificial com Python e R - Fernando Amaral", reclassificado_em: "2026-08-27", motivo_reclassificacao: "estava listado como candidato de analise_dados, mas classificacao no corpus (canais_classificados.json) ja indicava subarea ml - pertence a Ciencia de Dados/ML, nao Analise de Dados"}
           - {id: 2173671489, nome: "Asimov Academy-2024"}
           - {id: 1828826123, nome: "Profissao Cientista de Dados"}
           - {id: 2225409706, nome: "data-science-Alura-2024"}
@@ -103,17 +463,19 @@ areas:
         descartados:
           - {id: 1660295583, nome: "Data Science", motivo: "so 3 videos em quase 1000 msgs - provavel canal morto/texto"}
 
-  engenharia_dados_e_conteudo:
-    prioridade: 4
+  engenharia_dados:
+    prioridade: 6
     motivo: "Bagagem extra, nao prioritario - roda em paralelo aplicando analise/DS em nichos variados"
     subareas:
       data_engineering:
         canais:
+          - {id: 2451092925, nome: "ASIMOV NEWS - Extraindo Noticias em Tempo Real da Internet", reclassificado_em: "2026-08-27", motivo_reclassificacao: "estava listado como candidato de analise_dados, mas o tema (scraping/extracao de dados) e mais engenharia_dados que analise; confianca de classificacao original baixa (0.6)"}
           - {id: 3965052471, nome: "Jornada de Dados", destaque: true, motivo: "melhor conteudo do lote - ETL, Airflow, dbt, BigQuery, Kafka, Docker, Terraform"}
           - {id: 4316984817, nome: "Bootcamp AI Data Engineer - Engenharia de Dados Academy"}
           - {id: 3599275226, nome: "ZerotoMastery - Fundamentals of Apache Spark and PySpark"}
           - {id: 2710913879, nome: "Formacao Apache Spark com Python"}
           - {id: 1809750611, nome: "Bootcamp Engenharia de Dados Andre Sioneck"}
+          - {id: 3693593256, nome: "Learn Redis Fast - The Complete Crash Course", adicionado_em: "2026-09-02", motivo: "estava na cat 03 com secundaria 04 - Redis e data store, encaixa melhor em engenharia de dados que em eng. de software"}
         descartados:
           - {id: 1624813640, nome: "Engenharia de dados", motivo: "0 videos - canal morto"}
       conteudo_pericia_judicial:
@@ -135,12 +497,229 @@ areas:
           - {id: 2104191689, nome: "Do Zero ao Whatsapp - Integracao com ChatGPT - Reginaldo Santos"}
 
   computacao:
-    prioridade: 5
+    prioridade: 7
     motivo: "Conquista pessoal (formado em Ciencia da Computacao, nunca atuou na area) - so quando houver maturidade em Dados/IA"
     subareas:
+      algoritmos_estruturas:
+        descricao: "Adicionada na Fase 0 (2026-09-02). Era 'geral' com 0 canais - a taxonomia ja apontava que o material de CS estava disperso na cat 03/05."
+        canais:
+          - {id: 2509862187, nome: "Estruturas de Dados e Algoritmos_LeetCode_2025", adicionado_em: "2026-09-02"}
+          - {id: 1594904966, nome: "Master the Coding Interview", adicionado_em: "2026-09-02", observacao: "secundaria 14 (carreira) - serve tambem para a meta de vaga no exterior"}
+      baixo_nivel:
+        descricao: "Adicionada na Fase 0 (2026-09-02)."
+        canais:
+          - {id: 2541308986, nome: "#A03 Low Level Academy - Fundamentals of ARM Assembly", adicionado_em: "2026-09-02"}
       geral:
         canais: []
-        observacao: "nenhum curso mapeado ainda no corpus do Telegram"
+        observacao: "mantida vazia - subareas especificas acima substituem"
+
+  engenharia_software:
+    prioridade: null  # PERGUNTAR AO LUIZ - ver decisoes_pendentes
+    motivo: "AREA NOVA criada na Fase 0 (2026-09-02). A cat 03 da taxonomia (Eng. Software) tinha 44 canais no corpus e nenhuma area correspondente no areas.yaml - as linguagens foram roteadas para 'linguagens', mas arquitetura/testes/Git/APIs nao tinham destino. Argumento para prioridade ALTA (decisao do Luiz): Clean Code, Clean Architecture, testes e Git sao aplicaveis JA no trabalho atual (pipelines, agentes IAOps, deploy Cloud Run) e aparecem direto nos 4 feedbacks de senioridade do Guilherme; nao sao 'bagagem extra' como engenharia_dados."
+    subareas:
+      arquitetura_clean_code:
+        canais:
+          - {id: 2194973043, nome: "#n1 Clean Code e Clean Arch"}
+          - {id: 1646058093, nome: "Hotmart Livro Arquitetura Limpa na Pratica - Otavio Lemos"}
+          - {id: 1538830190, nome: "Fundamentos de Arquitetura de Software"}
+          - {id: 1555317233, nome: "Formacao Arquiteto de Software #ArquiteturaDeSoftware"}
+          - {id: 2238453328, nome: "#n1 MBA Arquitetura Full Cycle Completo", destaque: true}
+          - {id: 3939663690, nome: "## #1 Full Cycle 4.0 - Full Cyle"}
+          - {id: 3876569708, nome: "#10 Full Cycle 4.0 Juniors"}
+          - {id: 2900988563, nome: "MBA - FullCycle"}
+          - {id: 3649426565, nome: "#10 MBA em Engenharia de Software com IA - Full Cycle", observacao: "secundaria 02 (IA) - ponte entre eng. software e IA"}
+          - {id: 1877449273, nome: "Engenharia de Software", status: "escanear - nome generico"}
+        observacao_duplicidade: "5 canais Full Cycle (3939663690, 3876569708, 2900988563, 2238453328, 3649426565) - quase certamente ha sobreposicao grande de conteudo entre eles. Rodar ementa nos 5 e consolidar antes de transcrever qualquer um."
+      testes_qa:
+        canais:
+          - {id: 2125330929, nome: "Desenvolver Testes - Andre Satoshi Okazaki"}
+          - {id: 1860805593, nome: "Programa de Testes e Qualidade de Software - Julio de Lima"}
+          - {id: 1976293772, nome: "Profissao Engenheiro de Qualidade de Software - EBAC"}
+          - {id: 1513717799, nome: "Quality Assurance", status: "escanear - nome generico"}
+      ferramentas_dev:
+        canais:
+          - {id: 1737865663, nome: "Dominando Git e GitHub - Do Iniciante ao Expert"}
+          - {id: 1765788064, nome: "Produtividade maxima com o VS Code (Visual Studio Code)", observacao: "secundaria 16 (produtividade)"}
+      backend_apis:
+        canais:
+          - {id: 2097855178, nome: "REST API's RESTFul do 0 a AWS c. Spring Boot 3 Java e Docker", observacao: "secundaria 04 - Java/Spring, longe do stack do Luiz; baixa prioridade"}
+      fullstack_web:
+        descricao: "Fora do escopo de dados/IA - mapeado para completude, prioridade minima."
+        canais:
+          - {id: 2138770229, nome: "DevClub Full Stack - PRO"}
+          - {id: 2460940096, nome: "#n4 Desenvolvimento de Software - Cubos Academy"}
+    descartados:
+      - {id: 2200171765, nome: "#A03 Borderless Coding - Yuri Pereira", motivo: "secundaria 14 - e conteudo de carreira/vaga no exterior (dev gringo), nao formacao tecnica. NOTA: pode interessar ao Luiz pela meta 'vaga no exterior' - reclassificar para uma area de carreira se ele quiser."}
+      - {id: 1849917821, nome: "Dev Salesforce", motivo: "nicho de plataforma proprietaria, sem relacao com dados/IA"}
+      - {id: 2205855855, nome: "#n1 Dometrain", motivo: "agregador de plataforma (.NET) - varios cursos num canal, nao e curso unico com ementa"}
+      - {id: 2157963564, nome: "#n1 Pack Milan Jovanovic", motivo: "agregador/pack .NET - mesmo problema"}
+      - {id: 1944627139, nome: "PLURALSIGHT - Alguns Cursos", motivo: "agregador ('alguns cursos'), confianca 0.35 - nao tem ementa unica"}
+      - {id: 1611100512, nome: "Zero To Mastery Academy", motivo: "agregador de academia inteira - NOTA: dois cursos ZTM especificos ja estao mapeados em outras areas (Spark, Golang); se houver mais, extrair individualmente em vez de tratar o canal como curso"}
+      - {id: 2948302554, nome: "DC Academy [Plagiados] - Guido Silva", motivo: "agregador, confianca 0.35, nome indica conteudo plagiado/reupload"}
+
+  cloud:
+    prioridade: null  # PERGUNTAR AO LUIZ - ver decisoes_pendentes
+    motivo: "Area criada no split 2026-08-26 como placeholder vazio ('perguntar ao Luiz quando houver conteudo pra mapear'). Fase 0 (2026-09-02) POVOOU: os 29 canais da cat 04 (DevOps/Cloud/Infra) estavam todos sem subarea. Agora ha conteudo, entao a prioridade precisa ser definida."
+    alerta_fase0: "ACHADO CRITICO: nao existe UM curso de GCP no corpus (29 canais de cloud, todos AWS/Azure/Linux/K8s). O stack real do Luiz no trabalho e GCP (BigQuery, Vertex AI, Cloud Run - ver IAOps). Ou seja: a cloud que ele mais precisa e a unica sem cobertura no Telegram. Docker/Kubernetes/Terraform sao transferiveis e valem muito para IAOps; AWS/Azure especificos, quase nada."
+    subareas:
+      containers_orquestracao:
+        descricao: "MAIOR VALOR desta area para o Luiz - Docker/K8s sao pre-requisito do deploy Cloud Run do IAOps e transferiveis entre clouds."
+        canais:
+          - {id: 1667244857, nome: "DevOps Ninja Docker, Kubernetes e Rancher", destaque: true}
+          - {id: 3065315774, nome: "Formacao Docker Swarm - Promova Web"}
+          - {id: 1799082390, nome: "Kubernetes CKAD Practical Exam Questions and Answers"}
+          - {id: 1837758854, nome: "Certified Kubernetes Security Specialist (CKS)", observacao: "secundaria 06 (seguranca)"}
+      iac:
+        descricao: "Infra as Code - transferivel entre clouds, usado no stack de dados moderno (ver 'Jornada de Dados' em engenharia_dados)."
+        canais:
+          - {id: 1914517433, nome: "Terraform - Do Basico ao Avancado - Copia", destaque: true}
+      aws:
+        canais:
+          - {id: 2431049237, nome: "#n5 AWS Impressionador"}
+          - {id: 1749881227, nome: "Certificacao Amazon AWS Solutions Architect SAA-C02"}
+          - {id: 1710613452, nome: "Formacao AWS 3.0 - Henrylle Maia #Programacao #Cloud"}
+          - {id: 1668110664, nome: "Aplicacoes serverless na AWS"}
+          - {id: 1931780932, nome: "AWS", status: "escanear - nome generico"}
+      azure:
+        canais:
+          - {id: 2156927739, nome: "Microsoft Azure Certificacao AZ-104-TFTEC - Raphael Andrade-2024"}
+          - {id: 2231967914, nome: "Microsoft Azure Certificacao AZ-305-TFTEC - Raphael Andrade-2024"}
+          - {id: 3268313240, nome: "SpecterOps - Azure Security", adicionado_em: "2026-09-02", motivo: "estava na cat 06 (Seguranca) com secundaria 04 - e seguranca DE cloud, encaixa aqui"}
+      gcp:
+        descricao: "VAZIA - nenhum curso de GCP no corpus do Telegram. Stack real do trabalho do Luiz. Precisa de fonte externa (docs oficiais Google Cloud, Coursera/Qwiklabs, livros)."
+        canais: []
+      linux_infra:
+        canais:
+          - {id: 1788089468, nome: "4Linux - Formacao Linux Specialist", destaque: true}
+          - {id: 1696279796, nome: "Mastering Linux The Complete Guide to Becoming a Linux Pro"}
+          - {id: 1677152737, nome: "Linux Ubuntu 18.04 do basico ao avancado"}
+          - {id: 1878035098, nome: "Adeus Windows! Curso Rapido de Linux Desktop para Iniciantes"}
+          - {id: 2016782475, nome: "Administrador de Redes Linux #Linux #Redes 202*"}
+          - {id: 2729130226, nome: "Curso Administrador de Rede Linux"}
+          - {id: 1701024585, nome: "Linux and DevOps"}
+          - {id: 2697881157, nome: "#A03 Administracao Servidor VPS - Slack Jeff [2023]"}
+        observacao_duplicidade: "2016782475 e 2729130226 sao ambos 'administrador de rede Linux' - provavel duplicata. 4 cursos de Linux basico (1696279796, 1677152737, 1878035098, 1788089468) tem sobreposicao grande - consolidar na ementa."
+      devops_cultura:
+        canais:
+          - {id: 3819117083, nome: "#10 DevOps Pro 2"}
+          - {id: 2454125191, nome: "#A1 DevOps Bootcamp"}
+          - {id: 2446062750, nome: "Formacao DevOps - Daniel Rodrigues"}
+          - {id: 1980673630, nome: "DevOps_Agile_Culture"}
+          - {id: 2925648178, nome: "DevOps", status: "escanear - nome generico"}
+      redes:
+        canais:
+          - {id: 1655244069, nome: "Curso Sobre PDH-SDH #Redes", observacao: "telecom legado (PDH/SDH) - praticamente irrelevante para o objetivo; candidato a descarte"}
+    descartados:
+      - {id: 1664173900, nome: "Analista de Infraestrutura Microsoft Junior", motivo: "infra Windows/on-premise nivel junior - fora do objetivo"}
+      - {id: 2302080996, nome: "#n5 TI Avancado-Ramon Valentim-2023", motivo: "confianca 0.6, 'TI avancado' generico - suporte/infra, nao cloud"}
+      - {id: 3905700510, nome: "Trilha Cloud Computing", motivo: "nome generico sem produtor identificavel - escanear antes de descartar em definitivo"}
+
+  seguranca:
+    prioridade: null  # PERGUNTAR AO LUIZ - ver decisoes_pendentes
+    motivo: "AREA NOVA criada na Fase 0 (2026-09-02). A cat 06 da taxonomia (Seguranca) tinha 8 canais e nenhuma area correspondente. Os 2 relevantes ao objetivo foram roteados para fora (Generative AI for Cybersecurity -> llm_ia/llm_fundamentos; Azure Security -> cloud/azure). Sobraram 4 de seguranca ofensiva/forense, sem relacao com dados/IA. Recomendacao: prioridade minima ou descartar a area inteira."
+    subareas:
+      seguranca_ofensiva_forense:
+        canais:
+          - {id: 1869471304, nome: "Pos Graduacao em Ethical Hacking e CyberSecurity - Julio Della Flora", observacao: "o mais serio do lote (pos-graduacao)"}
+          - {id: 2696900700, nome: "13Cubed - Investigating Linux Devices", observacao: "forense em Linux - referencia boa na area"}
+          - {id: 1849648348, nome: "Comunidade Ciberseguranca Hackone #Hacking"}
+          - {id: 1993091086, nome: "Hacking", status: "escanear - nome generico"}
+    descartados:
+      - {id: 1875768138, nome: "DEEP WEB - Do Basico ao Avancado", motivo: "conteudo sensacionalista, nao formacao tecnica"}
+      - {id: 2279926194, nome: "#n5 Espionagem Digital - Gabriel Fogaca (Espiao)", motivo: "confianca 0.6, conteudo sensacionalista/investigacao pessoal - nao e formacao tecnica"}
+
+# ==========================================================================================
+# DESCARTADOS NA TRIAGEM DA FASE 0 (2026-09-02) - agrupados por motivo
+# Mantidos aqui para auditoria: se o Luiz discordar de um descarte, e so mover para a area.
+# ==========================================================================================
+descartados_triagem:
+
+  monetizacao_com_ia:
+    criterio: "Criterio explicito do Luiz (registrado desde o inicio do projeto): o corpus tem muitos canais que fogem de 'profissionalizacao' real - cursos de 'ganhar dinheiro com IA', agencia de automacao, criacao de conteudo com IA. Todos tem categoria_primaria 02 (IA) mas secundaria 09 (marketing) ou 11 (empreendedorismo), o que confirma a natureza. Nao ensinam tecnica de IA."
+    canais:
+      - {id: 3152621287, nome: "##A00 CRIADORES DE CONTEUDO COM IA - Likensina", sec: "09"}
+      - {id: 3758367294, nome: "#10 Formula IA Lucrativa - Guilherme Karvatzki", sec: "09"}
+      - {id: 3031374911, nome: "#A00 RUPTURA VIRAL IA", sec: "09"}
+      - {id: 2546947593, nome: "#A02 AI User Generated Content - Sirio", sec: "09"}
+      - {id: 2387629599, nome: "#A1 Crescimento Acelerado com IA - Twins Academy", sec: "09"}
+      - {id: 2431620903, nome: "Crescimento Acelerado com IA - Gabi e Rafa", sec: "09"}
+      - {id: 3416613754, nome: "LUCRANDO COM IA", sec: "09"}
+      - {id: 2626963705, nome: "Anthony Gallo - The Ai Creator Course", sec: "09"}
+      - {id: 2328075999, nome: "#A00 Ai Automation Agency Accelerator - Liam Ottley", sec: "11"}
+      - {id: 3021925800, nome: "#A00 IA Saas Club 2025 - Victor Demarco", sec: "11"}
+      - {id: 2670930814, nome: "#A01 TRW - AI AUTOMATION AGENCY 2025", sec: "11"}
+      - {id: 2677117667, nome: "#A00 Formacao IA Video PRO - Tales", sec: "13"}
+      - {id: 2078959375, nome: "Comunidade Lendar.I.A - Alan Nicolas", motivo_extra: "comunidade de monetizacao, nao curso"}
+      - {id: 2571950594, nome: "Pro Level IA - Braullio Barros"}
+      - {id: 2878251868, nome: "#A02 Pro Level IA - Braullio Barros 2025", motivo_extra: "DUPLICATA de 2571950594"}
+      - {id: 2795254489, nome: "#A00 AI Workshop - Zubair Trabzada 2025"}
+      - {id: 2711915953, nome: "#A00 The Ai Revolution"}
+
+  ia_generativa_visual:
+    criterio: "Geracao de imagem/video com IA. Categoria 13 (Producao de Midia) na pratica. Fora do escopo de dados/engenharia de IA - nao alimenta nenhuma trilha do canal nem a formacao AI Engineer."
+    canais:
+      - {id: 2585980555, nome: "Geracao de Videos com Inteligencia Artificial - IA Expert Academy"}
+      - {id: 2930565224, nome: "Stable Diffusion AI Mastery - Complete Beginner Course"}
+      - {id: 1685301680, nome: "Ensaios Impossiveis (Gemini)"}
+
+  agregador_ou_ruido:
+    criterio: "Nao e curso com ementa propria: repositorio de varios cursos, canal generico de reupload, ou confianca de classificacao muito baixa (<=0.35) com nome que nao permite decidir."
+    canais:
+      - {id: 1758893027, nome: "Hashtag Treinamentos - @DevWorldHub", conf: 0.35, motivo_extra: "sufixo @DevWorldHub indica reupload agregador. ATENCAO: Hashtag Treinamentos e produtora real (SQL Impressionador = CURSO_02 ja transcrito). Escanear antes de descartar em definitivo - pode conter cursos individuais aproveitaveis."}
+      - {id: 3959516273, nome: "Comunidade Data Driven", sub: "carreira_suspeito", motivo_extra: "comunidade de carreira em dados, nao curso tecnico"}
+      - {id: 2983120548, nome: "First Movers RD AI Labs - All Courses", conf: 0.6, motivo_extra: "'All Courses' = agregador"}
+      - {id: 2299060038, nome: "Projeto Copiloto - Lucas Rosa", conf: 0.35}
+      - {id: 2503611903, nome: "Google Expert - Melhores Dicas do Universo Google AI", conf: 0.35, motivo_extra: "'melhores dicas' = conteudo solto, nao curso"}
+      - {id: 2530659769, nome: "#A02 Automating Journalism", conf: 0.6, motivo_extra: "nicho jornalismo"}
+      - {id: 2116442006, nome: "Prolegomenos a academia de logica - Victor Victorelli", conf: 0.6, motivo_extra: "secundaria 18 (filosofia) - e logica filosofica, nao logica matematica/discreta para IA"}
+
+# ==========================================================================================
+# A ESCANEAR - resolviveis sem o Luiz, lendo os titulos dos videos (script 05_indice_canal.py)
+# Nome generico demais para classificar so pelo nome, mas nao exige decisao humana.
+# Rodar na Fase 1.1 da subarea correspondente.
+# ==========================================================================================
+_a_escanear:
+  - {id: 3039396683, nome: "Go", area_provavel: "linguagens/go"}
+  - {id: 1931780932, nome: "AWS", area_provavel: "cloud/aws"}
+  - {id: 2925648178, nome: "DevOps", area_provavel: "cloud/devops_cultura"}
+  - {id: 1993091086, nome: "Hacking", area_provavel: "seguranca"}
+  - {id: 1877449273, nome: "Engenharia de Software", area_provavel: "engenharia_software/arquitetura_clean_code"}
+  - {id: 1513717799, nome: "Quality Assurance", area_provavel: "engenharia_software/testes_qa"}
+  - {id: 1987098853, nome: "Formacao ASP", area_provavel: "linguagens/outras_linguagens", conf: 0.35}
+  - {id: 3905700510, nome: "Trilha Cloud Computing", area_provavel: "cloud", nota: "descartado provisoriamente - escanear pode reverter"}
+  - {id: 1758893027, nome: "Hashtag Treinamentos - @DevWorldHub", nota: "produtora real vs agregador - decide se extrai cursos individuais"}
+  - {id: 3756469780, nome: "A Escola de Exatas 2026 - PROF. GUILHERME NEVES", area_provavel: "ia_maths/matematica_geral", nota: "decide se cobre calculo/algebra util para IA ou so matematica de concurso"}
+  - {id: 1897390514, nome: "Venito Gules Data Mundo", area_provavel: "ia_maths/estatistica", conf: 0.35}
+  - {id: 1295137847, nome: "AI and Machine Learning", area_provavel: "llm_ia ou ciencia_dados", conf: 0.6}
+  - {id: 1295218435, nome: "Artificial Intelligence", area_provavel: "llm_ia", conf: 0.6}
+  - {id: 3097088244, nome: "Desenvolvimento de IA", area_provavel: "llm_ia", conf: 0.6}
+  - {id: 3046418555, nome: "Agentes de IA com N8N - Hashtag Treinamentos", nota: "confirmar duplicidade com 3402822778"}
+  - {id: 2834753233, nome: "AGENTE GPT 2025 - DOUG", nota: "confirmar duplicidade com 3321724032"}
+  - {id: 2122066218, nome: "Programacao Go Para DevOps e SREs #Programacao", nota: "confirmar duplicidade com 2140202527"}
+
+# ==========================================================================================
+# DECISOES PENDENTES DO LUIZ (nao inventar - Fase 1 nao comeca sem isso resolvido)
+# ==========================================================================================
+decisoes_resolvidas:
+  - id: D1
+    assunto: "Prioridade das 3 areas novas/povoadas"
+    decisao: "2026-09-02 - engenharia_software em prioridade BAIXA (Luiz escolheu '7+'). Ficou em 8, com cloud em 9 e seguranca em 10."
+  - id: D2
+    assunto: "Prioridade de llm_ia"
+    decisao: "2026-09-02 - SUBIU de 8 para 3. Luiz confirmou que a deprioritizacao era artefato de classificacao incompleta."
+  - id: D3
+    assunto: "ia_maths sem fonte no Telegram"
+    decisao: "2026-09-02 - EM STANDBY, fora da fila numerada. Luiz: 'mantenha em stand by, eu vou orientar futuramente'. NAO propor trabalho nem sugerir fonte por conta propria."
+  - id: D6
+    assunto: "Por onde a Fase 1 comeca"
+    decisao: "2026-09-02 - area `linguagens` inteira, na ordem pedagogica do canal: Excel > SQL > Python > Golang. Ver `ordem_execucao_fase1` no topo do arquivo."
+
+decisoes_pendentes:
+  - id: D4
+    assunto: "GCP sem cobertura"
+    pergunta: "Buscar fonte de GCP fora do Telegram?"
+    contexto: "29 canais de cloud, zero de GCP. O stack do trabalho (BigQuery, Vertex AI, Cloud Run) e justamente o descoberto. Docker/K8s/Terraform do corpus sao transferiveis e cobrem parte, mas GCP-especifico teria que vir de docs oficiais/Qwiklabs."
+  # D5 RESOLVIDA em 2026-09-02 - ver tiers_do_corpus.excluidos (cat 15 excluida por completo).
 
 # Livros O'Reilly completos (nao os relatorios curtos gratuitos) usados como esqueleto teorico.
 # Fonte: github.com/DanielRizvi/oreilly-books-collection- (colecao nao oficial/pirata - usar com consciencia)
@@ -165,3 +744,4 @@ oreilly_livros_completos:
     - "Analise de Dados"
     - "Engenharia de Dados"
     - "Cloud"
+    - "IA Maths (calculo/algebra linear/matematica discreta) - confirmado na Fase 0: corpus Telegram nao cobre"

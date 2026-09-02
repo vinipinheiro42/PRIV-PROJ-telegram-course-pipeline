@@ -1,0 +1,10 @@
+# #F07 7 - Project For Course - By @xEistibus ❤️‍🔥  1 - Introduction (indice 6)
+
+**Canal:** The Claude Master Class - From First Prompt to Power User
+**Canal ID:** 3555938361
+**Modulo:** 02
+**Transcrito em:** 2026-08-26 00:41
+
+---
+
+All right, this is early in the course and I do realize you're not going to know what I'm doing because I haven't explained it. But I'm going to give you something that you can use at the end of the course that will help you long after the course has been completed. And the thing that we're going to create is called a project. So all you need to do right now is just follow everything that I say. So over here on the sidebar, we're just going to click on projects. And then here, we're just going to click on new project. And the name of the project is going to be Claude Course. You can change this later if you'd like. For now, just type what I type. What are you trying to achieve? I'm taking a course on using Claude. Create the project. Now any lesson that has a document, I want you to upload that document here and let me show you how to do that. So first let's come to your project. Let's go and see your project. So navigator here to the sidebar, let's come over to new chat. So this is, we're just at the interface now. You're logged in, you're ready to learn. So just come over here to projects, click on projects and your projects will appear here. And here is your Claude Course project. Just click on it, navigate to files and upload. We're going to upload from device, again, any lesson that has something you can download, I want you to upload it to this project, upload to device. Now when you get to extended thinking, I uploaded some code. You can see this is a TSX file. I want you to upload it to this project, we're going to upload it and it's been uploaded and you can see, there it is. Now there's going to be a lot of what are known as artifacts here, right? And these are just files. And at the end of the course, you're going to have everything that we've done, that you've learned, uploaded here, and then you'll be able to come back to in this project and ask questions about it.

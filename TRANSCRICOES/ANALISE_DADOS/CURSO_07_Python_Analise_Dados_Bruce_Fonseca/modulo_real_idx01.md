@@ -1,0 +1,9 @@
+# #F002 01.02. Pré requisitos - Catálogo no Telegram  - By @xEistibus ❤️‍🔥  01. Por onde começar — video com conteudo real (indice 1)
+
+**Canal:** Python para Analise de Dados - Comunidade Bruce Fonseca
+**Canal ID:** 3865689992
+**Transcrito em:** 2026-08-26 17:50
+
+---
+
+Falei pessoal, beleza, uma dúvida que você pode ter, é se você vai precisar de algum pré-requisito para continuar esse treinamento e a resposta é sim, porque esse treinamento ele é totalmente focado na análise de dados, ele não é para ensinar você programar em Python para programar em Python, nós temos aqui o nosso curso de Python Fundamentos, esse curso ele explica certinho como você começar com Python, como você preparar o seu ambiente, então nas próximas aulas você já vai ver que você vai precisar desse conteúdo aqui falando sobre o Júpiter, como instalar o seu visual estúdio, configurando o seu visual estúdio, ou o VS Code para os mais íntimos, como criar o seu ambiente virtual, preparar o seu projeto, tá bom? Então esse curso, nosso aqui, ele ensina programar, ele ensina você utilizar o Python como linguagem de programação, e o curso de Python para análise de dados vai focar apenas na análise de dados, então quando você chega no Python para análise de dados, eu entendo que você já sabe montar o seu ambiente no Python, você já sabe programar em Python, então se você não está nesse nível ainda, volta um pouquinho importante dar um passo atrás, e se certificar que você está absorvendo esse conhecimento, não se aprece, tá bom? Tenha foco em aprender, esse conteúdo desse treinamento aqui do Python Fundamentos, ele é essencial para sua jornada aqui, beleza? Agora, se você já conhece Python, já tem esses pré-hexitos, então fique à vontade para pular o treinamento de Python, o fundamento se ir direto para o Python, análise de dados, beleza? Meu muito obrigado e até a próxima aula, valeu!

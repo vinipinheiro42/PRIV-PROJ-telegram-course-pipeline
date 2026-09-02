@@ -1,0 +1,9 @@
+# #F01 1 - Plan of Action - By @xEistibus ❤️‍🔥  1 - Introduction — video com conteudo real (indice 0)
+
+**Canal:** Master Modern SQL and PostgreSQL with Vibe Coding and AI
+**Canal ID:** 3612618267
+**Transcrito em:** 2026-08-26 16:34
+
+---
+
+Hello everyone. Welcome to the modern SQL with Vive coding and AI. So what are the topics we will cover in the series. So we will first start with the SQL will learn the fundamentals of SQL. So once we have a good understanding of the basic of SQL, then we move to the advanced concept in SQL. So we will learn store procedure will learn how to create window function. The database normalization all the advanced concepts are there will learn in advance section of SQL. So once we have master the fundamentals concept and the advanced concept in SQL and Postgres SQL, then we move to the Vive coding and AI in the Vive coding and AI section, we will use VS code. OK, so we installed VS code and on the other side, we have the Postgres SQL. So this is our post grace SQL running on our system from VS code, we will install one extension and we connect the extension with the Postgres SQL. Once the connection is established, then we again installed one more extension and this extension is called GitHub. Copilot and GitHub Copilot is our AI tool and we do all the Vive coding with GitHub Copilot. So we pick one business problem and we select one eCommerce sales data. We learn how we can create tables, how we can add records and how we can query business question to GitHub Copilot. We don't write any kind of an SQL query, but we do Vive coding to generate the response if the response is not perfect or not what we want, then we tweak the question or the business queries. All right, so this is all about our plan of action. So I hope you're excited and I will see you inside the course. Thank you and let's get started.

@@ -1,0 +1,10 @@
+# #F37 22 - Creating a Deck Using Skills - By @xEistibus ❤️‍🔥  2 - Claudes Core Features (indice 36)
+
+**Canal:** The Claude Master Class - From First Prompt to Power User
+**Canal ID:** 3555938361
+**Modulo:** 03
+**Transcrito em:** 2026-08-26 00:46
+
+---
+
+Alright, welcome back. Let's talk about skills. Again, skills are quite nebulous, and I think they're kind of hard to wrap your head around. But this is going to help, I believe. So, I'm working on a course for teaching clawed. Can you create a deck? A deck is a PowerPoint presentation. Another name for PowerPoint is a deck with the correct brand colors and logos. Alright, so again, we have extended thinking turned on and that means we can see what's going on behind the scene. So, let's click on this. Thought process. The user is asking me to create a presentation deck for teaching clawed. Now, alright, here's what I want to point out. Reading the brand guidelines skill. Why? Because they mentioned brand colors and logos. Reading the PowerPoint skill. Alright, because they mentioned a deck presentation. So, these are callable folders of code that can be called without directly calling them by name. Alright, let's go take a look at the skill. So, let's come down here. Let's go to settings. Let's navigate to capabilities. Let's navigate down to skills. And you can see the brand skills guideline is turned on. Right? So, it called the brand skills guideline. And you can see it's called the brand skills guideline. It's important to point out that these are skills that come pre-installed with clawed. So, you can see that it called without us asking for it, the brand guidelines skill. Now, funny if we look at the PowerPoint skill. It's not listed here. But when we navigate back to our thought process, we saw that I had the brand skills guideline turned on. But I didn't have the PPX skill turned on. I didn't even see it. So, clawed has skills that are behind the scenes that it can use. I hope that helps. So, these skills are these folders of code that are callable without being called directly that can be used for specific purposes.

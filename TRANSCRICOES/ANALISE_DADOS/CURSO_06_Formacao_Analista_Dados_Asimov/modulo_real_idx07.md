@@ -1,0 +1,9 @@
+# #F08 01 - Introdução ao Seaborn   - By @xEistibus ❤️‍🔥  Conteúdo da Formação =06 - Visualização de — video com conteudo real (indice 7)
+
+**Canal:** Formacao Analista de Dados - Asimov
+**Canal ID:** 3810612695
+**Transcrito em:** 2026-08-26 17:14
+
+---
+
+Bem-vindos à sessão 2, o nosso curso de visualização de dados com Python. Nessa sessão, a gente vai falar sobre biblioteca ciburn, que é uma das bibliotecas, eu acredito, uma das mais úteis pra quem trabalha com visualização de dados e análise de dados no geral, pode se beneficiar aqui, cientistas de dados, analistas de dados, ou mesmo quem, simplesmente já o uso ou excel pra fazer alguma das análise conjuntos de dados que tem no dia a dia, mas fazer muito útil nessa biblioteca. Ela é uma biblioteca que ela tem um foco muito estatístico, então vocês vão ver que tem muitas ferramentas estatísticas aqui pra que a gente consegui entender as distribuições ou nossos dados, muitas vezes fazer correlações, ver como é que de duas variáveis ou três se comportam de maneira correlacionada, e os gráficos, eles são todos criados utilizando metplotlib pro baixo. Então ciburn é uma biblioteca que vai nos dar, vai nos entregar algumas funções que a gente pode criar esses plots de uma maneira muito mais simples com muito menos linhas de código que a gente necessitaria se a gente fosse utilizar o metplotlib. Eu abri aqui a documentação da biblioteca de novo, da mesma forma como eu fiz na sessão, pra mostrar pra vocês alguns dos exemplos de gráficos podem ser criados com a biblioteca. Então se não ver que a biblioteca é visualmente mais agradável, ela tem algumas opções de customização que são mais interessantes. Então qualquer dúvida também em relação à biblioteca faça um como metplotlib entre na documentação que vocês vão ter aqui uma galeria, também um tutorial, caso alguma parxa sessão, fique em aberto. Então vamos lá!

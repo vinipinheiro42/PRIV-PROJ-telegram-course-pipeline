@@ -15,3 +15,6 @@ log_*.txt
 canais_2026-*.bak
 
 # TRANSCRICOES/ e versionado propositalmente (pedido do usuario) - nao ignorar
+
+# logs de execucao gerados em runtime
+*.log

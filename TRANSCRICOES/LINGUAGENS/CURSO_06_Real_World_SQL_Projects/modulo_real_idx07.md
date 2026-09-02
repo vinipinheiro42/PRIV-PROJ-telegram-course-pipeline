@@ -1,0 +1,9 @@
+# #F08 5 - Publish files to GitHub - By @xEistibus ❤️‍🔥  2 - SQL Case Study 1 – IPL Teams Analysis — video com conteudo real (indice 7)
+
+**Canal:** Real-World SQL Projects - 5 Case Studies
+**Canal ID:** 3545157609
+**Transcrito em:** 2026-08-27 11:15
+
+---
+
+Now we will upload this file to the GitHub so that we can mention that URL in our resume. So first save this, Control S. Now just open the GitHub.com. So if you have not signed up, then click on the sign up, it will be very straightforward. If you already have the account, go to the sign in, give the user name or the email address. So now we will create a new repository, click on the new, and then click the name of the repository. SQL case study, underscore IPL, then if you want to give some description, you can give whether it's a public or private, I just leave it as public, add readme, so it is good practice if you add the readme, so you will provide all the details in that readme file, and then you can create the repository. So now it will be a folder for your, you know, for your, this case study. And now you can also add multiple files, so click on the add file and upload files. So from the local machine, you can upload the files in this repository. So I'll upload both the files that is my DDL and DML statement to create the tables as well as instant data into the table, as well as the data exploration part what we have done. So I will add these two files, click on open, now comment the changes. So now these three files, that is your readme, that is the text file, and then these two SQL files are part of this repository. So this URL you can mention in your resume, and this will have all the files and it will show that you have worked on this case study. So that's all for this case study, and we have covered everything that is the data exploration part. We understand the queries, we build the queries, and then we also uploaded the file to
