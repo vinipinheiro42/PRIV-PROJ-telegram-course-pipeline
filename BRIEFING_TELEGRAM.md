@@ -6,6 +6,42 @@
 
 ---
 
+## 🔔 LEMBRETES ATIVOS — surgir em TODO briefing telegram
+
+Estes itens **precisam aparecer na resposta do briefing**, não ficar enterrados no arquivo.
+Remover da lista só quando resolvidos.
+
+### 1. Antes de disparar QUALQUER run longo: desligar suspensão ao fechar a tampa
+
+Pedido explícito do Luiz (2026-09-03) para ser lembrado sempre. Foi o que venceu as duas
+proteções de energia na noite de 02→03/09 e custou **10h49 de tempo de parede em um único
+vídeo** — sem perder progresso, mas parando a máquina.
+
+```powershell
+# 0 = nao fazer nada ao fechar a tampa (perfil AC)
+powercfg /setacvalueindex SCHEME_CURRENT SUB_BUTTONS LIDACTION 0
+powercfg /setactive SCHEME_CURRENT
+powercfg /query SCHEME_CURRENT SUB_BUTTONS LIDACTION   # conferir: deve dar 0x00000000
+```
+
+Restaurar depois do run: `powercfg /setacvalueindex SCHEME_CURRENT SUB_BUTTONS LIDACTION 1`
+(+ `powercfg /setactive SCHEME_CURRENT`).
+
+Checklist completo de run longo:
+- [ ] `LIDACTION 0` (acima) — **é o que faltou em 02/09**
+- [ ] `standby-timeout-ac 0` (já aplicado, conferir se ainda está)
+- [ ] notebook **na tomada** (o perfil de bateria não foi alterado de propósito)
+- [ ] nenhum outro script de Telegram rodando: `tasklist /FI "IMAGENAME eq python*"`
+- [ ] rodar **destacado** (`Start-Process`), não como background do Claude — o background do
+      harness foi morto em 02/09 às 19:47 no meio do job
+
+### 2. Restaurar energia quando os runs longos acabarem
+
+`powercfg /change standby-timeout-ac 10` (era o valor original) — e `LIDACTION 1` se tiver
+mexido.
+
+---
+
 ## PRIMEIRA COISA A FAZER no gatilho "briefing telegram"
 
 O estado real está no disco, não neste texto. **Rode estes 3 comandos antes de responder qualquer coisa** — o job da noite de 02/09 provavelmente terminou e este arquivo estará desatualizado:
