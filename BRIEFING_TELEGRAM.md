@@ -107,6 +107,39 @@ A bateria não foi tocada de propósito — deixar a máquina sem suspender no D
 
 O script também trava a suspensão por conta própria (`SetThreadExecutionState`) enquanto roda, e reverte sozinho ao terminar. São duas camadas independentes.
 
+### ⚠️ MAS NÃO FOI SUFICIENTE — comprovado na noite de 02→03/09
+
+Mesmo com `standby-timeout-ac 0` **e** `SetThreadExecutionState` ativo, a máquina suspendeu
+durante a noite. Prova no log:
+
+```
+[27/33] msg0034 iniciado  02/09 22:03:24
+        concluído         03/09 08:52:27   ← 10h49 para um vídeo de 56MB
+```
+
+**O que faltou:** só desliguei os *timeouts de inatividade*. A **ação de fechar a tampa**
+(`lidaction`) é configuração SEPARADA e não foi alterada — se a tampa fechar, suspende
+independente de timeout. Também não foi verificado se algo dispara suspensão manual.
+
+Para cobrir de verdade num próximo run longo:
+
+```powershell
+# nao suspender ao fechar a tampa (AC). 0=nada, 1=suspender, 2=hibernar, 3=desligar
+powercfg /setacvalueindex SCHEME_CURRENT SUB_BUTTONS LIDACTION 0
+powercfg /setactive SCHEME_CURRENT
+# conferir
+powercfg /query SCHEME_CURRENT SUB_BUTTONS LIDACTION
+```
+Restaurar depois com `LIDACTION 1`.
+
+**Consequência importante para o design do pipeline:** o timeout de 45min por vídeo NÃO
+protege contra suspensão. `asyncio.wait_for` conta pelo clock do event loop, que congela junto
+com a máquina — mesma limitação já documentada para o `Start-Sleep` dos watchers. O timeout
+serve para travamento de REDE; suspensão é outro problema e só se resolve no perfil de energia.
+
+**O lado bom:** suspensão não corrompe o run. O processo congelou e retomou o mesmo vídeo do
+ponto onde estava, sem perder nada. Suspensão custa tempo de parede, não progresso.
+
 ---
 
 ## Contexto estratégico (o que mudou em 02/09)
