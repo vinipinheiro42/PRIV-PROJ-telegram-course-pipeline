@@ -1,0 +1,14 @@
+# O que você vai aprender no curso
+
+- **curso:** C — canal `1914583658`
+- **msg_id:** `3`
+- **capitulo no curso:** 1
+- **modulos da grade que este video alimenta:** [1]
+- **origem:** migrado de `ANALISE_DADOS\CURSO_11_Curso_Completo_Excel\modulo_real_idx00.md` (transcrito em run anterior)
+- **transcrito em:** 2026-09-02 19:23
+
+> Texto original da mensagem: # #F001 001 O que você vai aprender no curso  01 - Introdução — video com conteudo real (indice 0)
+
+---
+
+Olá, pessoal, sejam muito bem-vindos ao primeiro capítulo do curso de Excel completo. Muito obrigado pela sua confiança e parabéns pela sua decisão em aprender essa que é a ferramenta de formática mais utilizada do mercado de trabalho. Bom, o que você vai aprender desse curso? Aqui você vai aprender tudo que você precisa para trabalhar com Excel desde os recursos mais básicos até os mais avançados. Para você sentir confiante em pletiar aquele estágio, emprego ou promoção que você precisa. O curso é dividido em módulos básico, intermediário e avançado. Cada módulo possui vários capítulos ou seções. Em cada capítulo do curso vamos trabalhar com vários pequenos projetos reais para você não só aprender a teoria ou procedimento da ferramenta, mas também aprender a aplicabilidade de cada recurso do Excel. Só para você ter uma ideia, eu vou mostrar para você que alguns desses projetos com os quais vamos trabalhar ao longo das aulas. Vamos trabalhar, por exemplo, com o sistema de gestão de frotas, onde podemos cadastrar dados de frotas de veículos e gerar automaticamente outras informações. Este outro projeto é um sistema de registro de vendas a partir do qual vamos fazer segmentação de dados. Vamos aprender a gerar vários tipos de relatórios, de gráficos e dashboards para estrair informações para você apresentar para a sua gerência ou para os stake-roder de um negócio. Vamos aprender também vários tipos de gráficos e não só gráfico pessoal. Vamos aprender a analisar cada caso para escolher o tipo de gráfico adequado a cada situação. Muito bem, outro exemplo é essa planilha para cálculo de imposto de renda, onde vamos aprender a recuperar alíquotas a partir de faixas de valores e gerar resultados automaticamente. Vamos também trabalhar com cálculos financeiros, tais como financiamentos, descontos de duplicata e aplicações financeiras. Vamos trabalhar com ferramentas de análise, aplicando, por exemplo, a um sistema de planejamento de custos, onde você vai analisar a estudar a viabilidade de um evento ou projeto. Outro exemplo muito bacana é um plano mensal de produção, no qual vamos definir vários parâmetros de produção, vamos inserir as restrições de contexto e a ferramenta vai fazer para a gente uma otimização dessa produção. Bom, esses são alguns dos pequenos projetos que veremos ao longo das aulas. Eu não falei ainda dos projetos maiores ao final de cada módulo. Eu vou falar um pouco deles bem como da organização do curso no próximo vídeo.

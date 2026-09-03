@@ -1,0 +1,622 @@
+subarea: excel
+modulos_mapeados:
+- 1
+- 2
+- 3
+gerado_por: src/scan/35_mapa_modulos.py
+fonte_pedagogica: TRANSCRICOES/LINGUAGENS/UNIFICADO/GRADE_excel.md
+total_videos: 59
+cursos:
+  I:
+    canal_id: 2013082098
+    nome: Excel Impressionador - Hashtag
+    pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+  C:
+    canal_id: 1914583658
+    nome: Curso Completo de Excel
+    pasta: CURSO_EXCEL_02_Curso_Completo
+  J:
+    canal_id: 1399686813
+    nome: O Curso Completo Microsoft Excel - Joao Paulo de Lira
+    pasta: CURSO_EXCEL_03_Joao_Paulo_Lira
+videos:
+- curso: I
+  canal_id: 2013082098
+  msg_id: 14
+  capitulo: 3
+  titulo: Nomenclaturas
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 15
+  capitulo: 3
+  titulo: Guias
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 16
+  capitulo: 3
+  titulo: Planilhas (Abas)
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 17
+  capitulo: 3
+  titulo: Exibição da Planilha
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 18
+  capitulo: 3
+  titulo: Alterando Idioma
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 19
+  capitulo: 4
+  titulo: Use Atalhos
+  modulos:
+  - 3
+  modulos_completos:
+  - 3
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 20
+  capitulo: 4
+  titulo: CTRL + SETA e CTRL + SHIFT + SETA
+  modulos:
+  - 3
+  modulos_completos:
+  - 3
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 21
+  capitulo: 4
+  titulo: CTRL + T
+  modulos:
+  - 3
+  modulos_completos:
+  - 3
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 22
+  capitulo: 4
+  titulo: CTRL + ESPAÇO e SHIFT + ESPAÇO
+  modulos:
+  - 3
+  modulos_completos:
+  - 3
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 23
+  capitulo: 4
+  titulo: CTRL + SHIFT + L
+  modulos:
+  - 3
+  modulos_completos:
+  - 3
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 24
+  capitulo: 4
+  titulo: CTRL + PGUP, CTRL + PGDN, CTRL + ALT + T
+  modulos:
+  - 3
+  modulos_completos:
+  - 3
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 25
+  capitulo: 4
+  titulo: CTRL + 1
+  modulos:
+  - 3
+  modulos_completos:
+  - 3
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 26
+  capitulo: 4
+  titulo: ALT + C + V + V e ALT + C + V + T
+  modulos:
+  - 3
+  modulos_completos:
+  - 3
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 27
+  capitulo: 4
+  titulo: O Atalho ALT
+  modulos:
+  - 3
+  modulos_completos:
+  - 3
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 28
+  capitulo: 4
+  titulo: CTRL + E
+  modulos:
+  - 3
+  modulos_completos:
+  - 3
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 29
+  capitulo: 4
+  titulo: CTRL + ; e CTRL + SHIFT + ;
+  modulos:
+  - 3
+  modulos_completos:
+  - 3
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 30
+  capitulo: 4
+  titulo: Aprenda mais todo dia
+  modulos:
+  - 3
+  modulos_completos:
+  - 3
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 31
+  capitulo: 5
+  titulo: Ajustar Linhas e Colunas
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 32
+  capitulo: 5
+  titulo: Ocultar Linhas e Colunas
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 33
+  capitulo: 5
+  titulo: Agrupar Linhas e Colunas
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 34
+  capitulo: 5
+  titulo: Excluir e Limpar Células
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 35
+  capitulo: 5
+  titulo: Fonte e Preenchimento
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 36
+  capitulo: 5
+  titulo: Alinhamento e Bordas
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 37
+  capitulo: 5
+  titulo: Mesclar e Centralizar
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 38
+  capitulo: 5
+  titulo: Quebra de Texto
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 39
+  capitulo: 5
+  titulo: Comentários e Anotações
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 40
+  capitulo: 5
+  titulo: Formatação de Números
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 41
+  capitulo: 5
+  titulo: Formatação Personalizada (exemplos CPF, CEP, telefone e mais)
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 42
+  capitulo: 5
+  titulo: Pincel de Formatação
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 49
+  capitulo: 5
+  titulo: Formatação Condicional - Regras de Realce
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 50
+  capitulo: 5
+  titulo: Formatação Condicional - PrimeirosÚltimos
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 51
+  capitulo: 5
+  titulo: Formatação Condicional - Barras e Escalas
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 52
+  capitulo: 5
+  titulo: Formatação Condicional - Ícones
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 53
+  capitulo: 5
+  titulo: Formatação Condicional - Linha Inteira
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: I
+  canal_id: 2013082098
+  msg_id: 54
+  capitulo: 5
+  titulo: Formatação Condicional com Fórmulas
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_01_Impressionador_Hashtag
+- curso: C
+  canal_id: 1914583658
+  msg_id: 3
+  capitulo: 1
+  titulo: O que você vai aprender no curso
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 4
+  capitulo: 1
+  titulo: Estrutura e projetos do curso
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 6
+  capitulo: 2
+  titulo: Visão geral Capítulo Primeiros passos sobre planilha eletrônica
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 7
+  capitulo: 2
+  titulo: Interface do Excel
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 8
+  capitulo: 2
+  titulo: Inserção e exclusão de dados PARTE 1
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 9
+  capitulo: 2
+  titulo: Inserção e exclusão de dados PARTE 2
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 10
+  capitulo: 2
+  titulo: Formatação básica PARTE 1
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 11
+  capitulo: 2
+  titulo: Formatação básica PARTE 2
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 12
+  capitulo: 2
+  titulo: Formatos para exibição de dados
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 13
+  capitulo: 2
+  titulo: Ocultar e reexibir células
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 14
+  capitulo: 2
+  titulo: Exercício proposto - Formatação
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 21
+  capitulo: 2
+  titulo: Teclas de atalho
+  modulos:
+  - 3
+  modulos_completos:
+  - 3
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 22
+  capitulo: 2
+  titulo: Trabalhando com múltiplas planilhas
+  modulos:
+  - 1
+  modulos_completos:
+  - 1
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 33
+  capitulo: 4
+  titulo: Visão geral Capítulo Mais tópicos de edição e formatação
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 34
+  capitulo: 4
+  titulo: Inserir imagens e formas - PARTE 1
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 35
+  capitulo: 4
+  titulo: Inserir imagens de formas - PARTE 2
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 36
+  capitulo: 4
+  titulo: Inserir hiperlinks
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 39
+  capitulo: 4
+  titulo: Formatação condicional - PARTE 1
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 40
+  capitulo: 4
+  titulo: Formatação condicional - PARTE 2
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: C
+  canal_id: 1914583658
+  msg_id: 43
+  capitulo: 4
+  titulo: Inserir comentários nas células
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  pasta: CURSO_EXCEL_02_Curso_Completo
+- curso: J
+  canal_id: 1399686813
+  msg_id: 4
+  capitulo: 2
+  titulo: Basicão - Saindo do Zero (Básico)
+  modulos:
+  - 1
+  - 2
+  modulos_completos:
+  - 1
+  - 2
+  - 4
+  pasta: CURSO_EXCEL_03_Joao_Paulo_Lira
+- curso: J
+  canal_id: 1399686813
+  msg_id: 5
+  capitulo: 3
+  titulo: Fundamentos (Básico)
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  - 4
+  - 5
+  - 9
+  - 12
+  pasta: CURSO_EXCEL_03_Joao_Paulo_Lira
+- curso: J
+  canal_id: 1399686813
+  msg_id: 6
+  capitulo: 4
+  titulo: Ferramentas Importantes (Intermediário)
+  modulos:
+  - 2
+  modulos_completos:
+  - 2
+  - 9
+  pasta: CURSO_EXCEL_03_Joao_Paulo_Lira
+- curso: J
+  canal_id: 1399686813
+  msg_id: 8
+  capitulo: 6
+  titulo: Para Acelerar (Opcional)
+  modulos:
+  - 3
+  modulos_completos:
+  - 3
+  - 5
+  - 6
+  pasta: CURSO_EXCEL_03_Joao_Paulo_Lira
