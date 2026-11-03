@@ -1,0 +1,93 @@
+# #A2 Vivendo de Commissions-Rafael Pires-2023
+
+- canal_id: `2292557799`
+- videos encontrados: **84**
+- mensagens lidas: 88 (limite 1000)
+- area/subarea: `marketing_digital/afiliados`
+
+## Ementa (ordem cronologica = ordem do curso)
+
+  1. [2024-09-25] #F01 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 01. VDC - O início | =1. Seja bem-vindo!  _(26.7MB, msg 3)_
+  2. [2024-09-25] #F02 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 01. VDC - O início | =2. Expectativas para o curso ( IMPORTANTE )  _(329.3MB, msg 4)_
+  3. [2024-09-25] #F03 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 01. VDC - O início | =3. Acessando o nosso Discord  _(80.0MB, msg 5)_
+  4. [2024-09-25] #F04 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 02. VDC - Analisando o mercado e planejando nosso futuro | =1. O módulo base  _(60.9MB, msg 6)_
+  5. [2024-09-25] #F05 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 02. VDC - Analisando o mercado e planejando nosso futuro | =2. Porque muitos sofrem com poucas vendas  _(208.0MB, msg 7)_
+  6. [2024-09-25] #F06 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 02. VDC - Analisando o mercado e planejando nosso futuro | =3. Oferta vs Demanda  _(128.6MB, msg 8)_
+  7. [2024-09-25] #F07 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 02. VDC - Analisando o mercado e planejando nosso futuro | =4. Etapa 1 - A base do nosso planejamento  _(627.0MB, msg 9)_
+  8. [2024-09-25] #F08 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 02. VDC - Analisando o mercado e planejando nosso futuro | =5. Etapas 2 e 3 - Aumentando o seu lucro  _(443.4MB, msg 10)_
+  9. [2024-09-25] #F09 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 03. VDC - Definindo o seu público | =1. Alerta!  _(83.9MB, msg 11)_
+ 10. [2024-09-25] #F10 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 03. VDC - Definindo o seu público | =2. O que o seu cliente quer？  _(322.8MB, msg 12)_
+ 11. [2024-09-25] #F11 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 03. VDC - Definindo o seu público | =3. Escolhendo o seu nicho  _(518.0MB, msg 13)_
+ 12. [2024-09-25] #F12 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 03. VDC - Definindo o seu público | =4. Como fazer a sua pesquisa de nicho  _(403.5MB, msg 14)_
+ 13. [2024-09-25] #F13 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 04. VDC - Construindo a sua demanda | =1. A base do seu sucesso  _(113.2MB, msg 15)_
+ 14. [2024-09-25] #F14 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 04. VDC - Construindo a sua demanda | =2. Foque em 100 pessoas  _(323.3MB, msg 16)_
+ 15. [2024-09-25] #F15 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 04. VDC - Construindo a sua demanda | =3. Os 3 passos para alcançar a sua venda  _(282.1MB, msg 17)_
+ 16. [2024-09-25] #F16 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 04. VDC - Construindo a sua demanda | =4. O Instagram como ferramenta de trabalho  _(477.0MB, msg 18)_
+ 17. [2024-09-25] #F17 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 04. VDC - Construindo a sua demanda | =5. Montando a sua Bio  _(254.4MB, msg 19)_
+ 18. [2024-09-25] #F18 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 04. VDC - Construindo a sua demanda | =6. Análise de táticas ( parte 01 )  _(556.5MB, msg 20)_
+ 19. [2024-09-25] #F19 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 04. VDC - Construindo a sua demanda | =7. Análise de táticas ( parte 02 )  _(528.6MB, msg 21)_
+ 20. [2024-09-25] #F20 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 04. VDC - Construindo a sua demanda | =8. Stories - Como gerar engajamento, conexão e validar ideias？  _(884.3MB, msg 22)_
+ 21. [2024-09-25] #F21 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 04. VDC - Construindo a sua demanda | =9. Crescendo organicamente  _(618.6MB, msg 23)_
+ 22. [2024-09-25] #F22 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 04. VDC - Construindo a sua demanda | =10. Respondendo DM  _(146.7MB, msg 24)_
+ 23. [2024-09-25] #F23 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 04. VDC - Construindo a sua demanda | =11. Cuidado com o Shadowban  _(230.9MB, msg 25)_
+ 24. [2024-09-25] #F24 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 04. VDC - Construindo a sua demanda | =12. Frequência de postagem  _(468.0MB, msg 26)_
+ 25. [2024-09-25] #F25 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 04. VDC - Construindo a sua demanda | =13. Exercício - Módulo 04  _(71.4MB, msg 27)_
+ 26. [2024-09-25] #F26 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 05. VDC - A sua commission estrela | =1. Acalma coração  _(453.2MB, msg 28)_
+ 27. [2024-09-25] #F27 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 05. VDC - A sua commission estrela | =2. A barreira invisível da confiança  _(465.8MB, msg 29)_
+ 28. [2024-09-25] #F28 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 05. VDC - A sua commission estrela | =3. A commission estrela!  _(667.8MB, msg 30)_
+ 29. [2024-09-25] #F29 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 05. VDC - A sua commission estrela | =4. Vamos falar sobre qualidade  _(484.7MB, msg 31)_
+ 30. [2024-09-25] #F30 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 05. VDC - A sua commission estrela | =5. Termos e condições  _(256.2MB, msg 32)_
+ 31. [2024-09-25] #F31 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 05. VDC - A sua commission estrela | =6. Testando a sua commission  _(194.2MB, msg 33)_
+ 32. [2024-09-25] #F32 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 05. VDC - A sua commission estrela | =7. Divulgando a sua primeira commission  _(255.2MB, msg 34)_
+ 33. [2024-09-25] #F33 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 05. VDC - A sua commission estrela | =8. Coletando Testemunhos  _(147.5MB, msg 35)_
+ 34. [2024-09-25] #F34 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 06. VDC - Do amador ao profissional | =1. Como se destacar  _(275.7MB, msg 36)_
+ 35. [2024-09-25] #F35 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 06. VDC - Do amador ao profissional | =2. Invenção vs Inovação  _(214.6MB, msg 37)_
+ 36. [2024-09-25] #F36 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 06. VDC - Do amador ao profissional | =3. 1 minuto para fazer a diferença  _(374.3MB, msg 38)_
+ 37. [2024-09-25] #F37 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 06. VDC - Do amador ao profissional | =4. Tipografia  _(530.0MB, msg 39)_
+ 38. [2024-09-25] #F38 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 06. VDC - Do amador ao profissional | =5. Cores  _(508.6MB, msg 40)_
+ 39. [2024-09-25] #F39 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 06. VDC - Do amador ao profissional | =6. Como e onde vender？  _(778.8MB, msg 41)_
+ 40. [2024-09-25] #F40 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 06. VDC - Do amador ao profissional | =7. Estou crescendo, com o que devo me preocupar？ ( parte 01 )  _(596.0MB, msg 42)_
+ 41. [2024-09-25] #F41 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 06. VDC - Do amador ao profissional | =8. Estou crescendo, com o que devo me preocupar？ ( parte 02 )  _(484.0MB, msg 43)_
+ 42. [2024-09-25] #F42 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 07. VDC - Cortando caminho com o Tráfego Pago | =1. O que é o Tráfego Pago ？  _(872.0MB, msg 44)_
+ 43. [2024-09-25] #F43 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 07. VDC - Cortando caminho com o Tráfego Pago | =2. Tática simples no Instagram ( parte 01 )  _(440.4MB, msg 45)_
+ 44. [2024-09-25] #F44 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 07. VDC - Cortando caminho com o Tráfego Pago | =3. Tática simples no Instagram ( parte 02 )  _(643.0MB, msg 46)_
+ 45. [2024-09-25] #F45 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 07. VDC - Cortando caminho com o Tráfego Pago | =4. Por que usar o Gerenciador de anúncios ？  _(562.8MB, msg 47)_
+ 46. [2024-09-25] #F46 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 07. VDC - Cortando caminho com o Tráfego Pago | =5. Tática de atração - Parte 01 - ( Gerenciador de Anúncios )  _(546.3MB, msg 48)_
+ 47. [2024-09-25] #F47 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 07. VDC - Cortando caminho com o Tráfego Pago | =6. Tática de atração - Parte 02 - ( Gerenciador de Anúncios )  _(504.9MB, msg 49)_
+ 48. [2024-09-25] #F48 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 07. VDC - Cortando caminho com o Tráfego Pago | =7. Tática para gerar desejo ( Gerenciador de Anúncios )  _(308.5MB, msg 50)_
+ 49. [2024-09-25] #F49 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 07. VDC - Cortando caminho com o Tráfego Pago | =8. Pixel  _(398.1MB, msg 51)_
+ 50. [2024-09-25] #F50 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 07. VDC - Cortando caminho com o Tráfego Pago | =9. Táticas de venda  _(337.0MB, msg 52)_
+ 51. [2024-09-25] #F51 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 08. VDC - Como vender produtos caros - Etapa 2 | =1. O que é a Etapa 2？  _(751.8MB, msg 53)_
+ 52. [2024-09-25] #F52 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 08. VDC - Como vender produtos caros - Etapa 2 | =2. Conteúdos Infinitos  _(421.9MB, msg 54)_
+ 53. [2024-09-25] #F53 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 08. VDC - Como vender produtos caros - Etapa 2 | =3. Aumentando a sua produção  _(326.6MB, msg 55)_
+ 54. [2024-09-25] #F54 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 08. VDC - Como vender produtos caros - Etapa 2 | =4. Iniciando o seu lançamento PREMIUM  _(793.4MB, msg 56)_
+ 55. [2024-09-25] #F55 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 08. VDC - Como vender produtos caros - Etapa 2 | =5. Marketing do lançamento  _(629.6MB, msg 57)_
+ 56. [2024-09-25] #F56 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 08. VDC - Como vender produtos caros - Etapa 2 | =6. Remarketing do lançamento  _(310.7MB, msg 58)_
+ 57. [2024-09-25] #F57 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 08. VDC - Como vender produtos caros - Etapa 2 | =7. E-mail marketing  _(205.7MB, msg 59)_
+ 58. [2024-09-25] #F58 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 08. VDC - Como vender produtos caros - Etapa 2 | =8. Campanha pós lançamento  _(94.9MB, msg 60)_
+ 59. [2024-09-25] #F59 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 08. VDC - Como vender produtos caros - Etapa 2 | =9. Recapitulando  _(151.0MB, msg 61)_
+ 60. [2024-09-25] #F60 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 09. VDC - Como vender em grande escala - Etapa 3 | =1. O que é a etapa 3？  _(299.2MB, msg 62)_
+ 61. [2024-09-25] #F61 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 09. VDC - Como vender em grande escala - Etapa 3 | =2. Lojinha lucrativa. ( parte 01 )  _(327.3MB, msg 63)_
+ 62. [2024-09-25] #F62 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 09. VDC - Como vender em grande escala - Etapa 3 | =3. Lojinha lucrativa. ( parte 02 )  _(412.3MB, msg 64)_
+ 63. [2024-09-25] #F63 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 09. VDC - Como vender em grande escala - Etapa 3 | =4. O seu clube de assinaturas. ( parte 01 )  _(564.8MB, msg 65)_
+ 64. [2024-09-25] #F64 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 09. VDC - Como vender em grande escala - Etapa 3 | =5. O seu clube de assinaturas. ( parte 02 )  _(434.8MB, msg 66)_
+ 65. [2024-09-25] #F65 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 10. VDC - Recapitulando | =1. Top 5  _(388.3MB, msg 67)_
+ 66. [2024-09-25] #F66 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 10. VDC - Recapitulando | =2. e tem mais  _(195.2MB, msg 68)_
+ 67. [2024-09-25] #F67 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =1. Reunião 01 ( parte 01 )  _(596.2MB, msg 69)_
+ 68. [2024-09-25] #F68 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =1. Reunião 01 ( parte 01 )  _(519.9MB, msg 70)_
+ 69. [2024-09-25] #F69 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =2. Reunião 01 ( parte02 )  _(846.7MB, msg 71)_
+ 70. [2024-09-25] #F70 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =3. Reunião 01 ( parte 03 )  _(813.7MB, msg 72)_
+ 71. [2024-09-25] #F71 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =3. Reunião 01 ( parte 03 )  _(825.7MB, msg 73)_
+ 72. [2024-09-25] #F72 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =4. Reunião 02  _(913.4MB, msg 74)_
+ 73. [2024-09-25] #F73 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =4. Reunião 02  _(901.9MB, msg 75)_
+ 74. [2024-09-25] #F74 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =4. Reunião 02  _(869.7MB, msg 76)_
+ 75. [2024-09-25] #F75 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =4. Reunião 02  _(849.5MB, msg 77)_
+ 76. [2024-09-25] #F76 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =5. Reunião 03  _(937.4MB, msg 78)_
+ 77. [2024-09-25] #F77 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =5. Reunião 03  _(912.1MB, msg 79)_
+ 78. [2024-09-25] #F78 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =6. Reunião 04  _(880.3MB, msg 80)_
+ 79. [2024-09-25] #F79 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =6. Reunião 04  _(896.3MB, msg 81)_
+ 80. [2024-09-25] #F80 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =7. Reunião 05  _(356.3MB, msg 82)_
+ 81. [2024-09-25] #F81 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =8. Reunião 06  _(973.6MB, msg 83)_
+ 82. [2024-09-25] #F82 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =8. Reunião 06  _(941.1MB, msg 84)_
+ 83. [2024-09-25] #F83 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =8. Reunião 06  _(956.5MB, msg 85)_
+ 84. [2024-09-25] #F84 1. Aula - By @iAzazelOfc ❤️‍🔥 |  | 11. Reuniões | =9. Seja um afiliado  _(658.2MB, msg 86)_

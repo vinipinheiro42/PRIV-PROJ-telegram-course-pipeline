@@ -1,0 +1,16 @@
+# - PostgreSQL Installation on Windows - By @xEistibus ❤️‍🔥
+
+- **curso:** M — canal `3612618267`
+- **msg_id:** `5`
+- **capitulo no curso:** 2
+- **modulos da grade que este video alimenta:** [1]
+- **origem:** transcrito por 36_transcrever_modulos.py
+- **transcrito em:** 2026-09-07 21:35
+
+> Texto original da mensagem: #F03 2 - PostgreSQL Installation on Windows - By @xEistibus ❤️‍🔥
+
+2 - Master Basic SQL and PostgreSQL
+
+---
+
+Hello everyone. So let's download Postgres SQL on our system. Now open your favorite browser and search for Postgres SQL. Now once you land on this landing page. So you can see that a button called download, so click on the download button. All right, now you will be redirect to a page where you have to download based on your operating system. Now I'm using windows, so I click the windows. Now I have already downloaded it, so I will not going to download this again, but you have to download the Postgres SQL if you have not all right. Okay. So once you download it, just click on it and let's wait. It will install on your system. All right, now click on next. Then the install directory, then click on next. Then you have to check all these options. So Postgres SQL Server, PGR domain, stack builder, command line tools, then click on the next. Then click on next and you have to set up password. Okay. So any password you want. All right. So this password is for the database super user. Then click on the next. Then this is the default port. Don't change it. Then click on next. Click on next and click on next. Then click on next. All right. So it will take a couple of minutes. So let's wait. All right. So our Postgres SQL has been installed. Now you can uncheck this checkbox. We don't need it. Then click on the finish. And that's all now click on the search bar and search for PG admin. Okay. So search for PG admin. Click on the PG admin. So PG admin is starting. Let's wait. So PG admin is a management tools for Postgres SQL. You can write SQL queries to create table databases, right queries, and so on. All right. Okay. Now it asks them for a password. You can cross it as of now. Okay. Now in the left side. Okay. In the left side, you can see the server's option there. Expand these things. You can see that currently we have one default database. And we will create one database for our demo. Okay. So in this series, we will create one database called SQL demo. So right click on it. Create database. And you have to name the database. So let's name it SQL demo. And that's all now click on the save. Okay. All right. So maybe I have already created a SQL demo previously. That's why I cannot use the same name to create the database. So what I write I write SQL demo one and then click on the save. Okay. It's still there. So let's say SQL demo to click on save. All right. So in SQL demo three, it's created. That means I have created previously SQL demo one and SQL demo two. That is why I cannot add the same name for the two databases. All right. Okay. Now we have successfully installed the Postgres SQL and PG admin. In the next video, we'll start writing our SQL queries. Okay. So that's all from this video and I will see you in the next video. Thank you.

@@ -1,6 +1,6 @@
 # GRADE UNIFICADA — Excel
 
-> Etapa 1.3 do contrato (`areas.yaml > contrato_unificacao`). Montada em 2026-09-02 **a partir
+> Etapa 1.3 do CONTRATO (`areas.yaml > contrato_unificacao`). Montada em 2026-09-02 **a partir
 > das ementas, sem Whisper** — 754 subtópicos dos 3 cursos aproveitados, reconciliados numa
 > sequência própria.
 >
@@ -444,7 +444,7 @@ Os 3 cursos cobrem os 4 temas — caso perfeito de fusão com 3 exemplos aplicad
 ## MÓDULO 20 — Dashboards 🔴
 
 O Impressionador tem 41 vídeos, dos quais 8 são dashboards completos em live. C e J constroem
-dashboards **dentro** dos projetos (módulos P1–P6) — daí a cobertura cruzada.
+dashboards **dentro** dos PROJETOS (módulos P1–P6) — daí a cobertura cruzada.
 
 | Subtópico | Cobertura |
 |---|---|
@@ -631,7 +631,7 @@ planilha.
 
 | | |
 |---|---|
-| Módulos | **25** + 7 projetos transversais |
+| Módulos | **25** + 7 PROJETOS transversais |
 | Subtópicos | **~300** (consolidados de 754 dos 3 cursos) |
 | Subtópicos cobertos por 2+ cursos | ~90 → explicação fundida, exemplos de todos preservados |
 | Subtópicos exclusivos do Impressionador | ~180 |

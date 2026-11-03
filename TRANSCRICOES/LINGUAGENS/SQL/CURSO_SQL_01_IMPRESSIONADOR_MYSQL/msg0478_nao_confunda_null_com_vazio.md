@@ -1,0 +1,17 @@
+# Não confunda NULL com vazio
+
+- **curso:** I — canal `2144844308`
+- **msg_id:** `478`
+- **capitulo no curso:** 35
+- **modulos da grade que este video alimenta:** [2]
+- **origem:** transcrito por 36_transcrever_modulos.py
+- **transcrito em:** 2026-09-07 17:01
+
+> Texto original da mensagem: #F476 ext1
+
+35. [MySQL] Filtros no MySQL
+=4. Não confunda NULL com vazio
+
+---
+
+Fala galera, essa vai ser uma aula rápida, vai ser uma continuação da aula anterior onde a gente falou sobre o Xnu e o Xnotnu. E eu queria só chamar a atenção para um detalhe importante aqui. Não confunda nu com vazio, tá bom? Por quê? Vamos lembrar que na aula anterior a gente fez um exemplo para descobrir quais os clientes não cadastraram o celular. A gente utilizou esse código aqui. Só tem um detalhe. Eu vou selecionar esse trecho do código aqui para selecionar toda a minha tabela de clientes. Apenas, né? Então vou usar esse comando aqui do Ryzen e ele trouxe toda a minha tabela. Você pode ter visualizado e se não visualizou, eu vou mostrar agora. Mas você pode ter visualizado que existe uma das linhas dessa tabela aqui que está com o telefone em branco. Ele não está nem com o telefone, nem com o valor nu. Ele está com o valor em branco, vazio, ali, literalmente. Que seria o caso aqui do Chaser Read. Repara que ele não tem o valor nu no ali e nem um telefone. Esse aqui é um valor vazio que é diferente do valor nu. Por isso que quando a gente executou esse código aqui, ele trouxe para a gente apenas de valores nu. Ele não trouxe o caso lá do Chaser Read. Como que eu faria, então, para identificar esse valor vazio. Aqui no telefone, eu poderia fazer um filtro onde o telefone fosse igual a abre e fecha as pacientes. Com outro vírgula, contra o enter e aí está lá. Agora sim, apareceu o Chaser. Então tome muito cuidado porque são coisas diferentes. O valor nu é diferente do vazio. Então esse valor vazio aqui, ele pode ter acontecido por que a pessoa começou a preencher, lá o dado telefone, desistiu, apagou e aí veio com o valor vazio. E esse valor vazio é diferente do valor nu. Então quando vocês tiverem trabalhando com uma tabela, um banco de dados que vocês não conhecem, façam essa verificação. Porque quando a gente faz o filtro do X nu, a gente quer os valores em branco. Os valores é quentes e são vazios. Só que existe uma diferença aqui. O nu é nu, vazio é vazio. E aí começa a existir essa diferença entre nu e vazio. A gente tem que tomar esse cuidado. Então sempre façam esse Double Check para garantir que você não perdeu nada. Então como é que eu poderia trazer todas as linhas que são tanto nulas ou em branco ou vazias? Aí a gente poderia fazer o seguinte. Aqui, eu vou colocar a minha primeira condição, que seria o telefone X nu, que a gente já tinha feito. E como eu quero também, a situação em que eu tenho o vazio, eu vou usar o comando or e aqui no or, logo depois eu vou colocar telefone igual a abre e fecha as pacientes. Vou entrevigre-la para fechar. Por que que eu usei o or? Por que eu quero que ele me retorne? Ou os telefones nulos ou telefones vazios, certo? Vou usar o contra o Enter e agora assim ele trouxe como resultado, exatamente todos os nulos e também o vazio ali do Chaser Radio. Perfeito? Então, aula rápida só para chamar atenção para o detalhe importante. Não confunda no com vazio, no Enu, vazio e vazio. Perfeito? Então isso, grande abraço, a gente se vê na próxima aula.

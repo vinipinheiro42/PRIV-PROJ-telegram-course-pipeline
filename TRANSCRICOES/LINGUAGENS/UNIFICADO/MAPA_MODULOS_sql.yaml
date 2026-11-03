@@ -1,0 +1,1498 @@
+subarea: sql
+modulos_mapeados:
+- 7
+- 8
+- 9
+- 10
+- 11
+- 12
+- 13
+gerado_por: src/scan/35_mapa_modulos.py
+fonte_pedagogica: TRANSCRICOES/LINGUAGENS/UNIFICADO/GRADE_sql.md
+total_videos: 146
+cursos:
+  I:
+    canal_id: 2144844308
+    nome: SQL Impressionador-Hashtag-2023
+    pasta: CURSO_SQL_01_Impressionador_MySQL
+  IFPB:
+    canal_id: 1871064487
+    nome: Banco de Dados Relacional SQL-IFPB-2020
+    pasta: CURSO_SQL_02_IFPB
+  M:
+    canal_id: 3612618267
+    nome: Master Modern SQL and PostgreSQL with Vibe Coding and AI
+    pasta: CURSO_SQL_03_Master_Modern_SQL
+  RW:
+    canal_id: 3545157609
+    nome: Real-World SQL Projects - 5 Case Studies
+    pasta: CURSO_SQL_04_Real_World_Projects
+  E:
+    canal_id: 3281734446
+    nome: Python and SQL Essentials for Data, AI - ML
+    pasta: CURSO_SQL_05_Python_SQL_Essentials
+  B:
+    canal_id: 3601747280
+    nome: The Complete SQL and Power BI Bootcamp
+    pasta: CURSO_SQL_06_Bootcamp_Power_BI
+videos:
+- curso: I
+  canal_id: 2144844308
+  msg_id: 517
+  capitulo: 42
+  titulo: Introdução
+  modulos:
+  - 7
+  modulos_completos:
+  - 7
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 518
+  capitulo: 42
+  titulo: CREATE VIEW
+  modulos:
+  - 7
+  modulos_completos:
+  - 7
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 519
+  capitulo: 42
+  titulo: ALTER VIEW e DROP VIEW
+  modulos:
+  - 7
+  modulos_completos:
+  - 7
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 520
+  capitulo: 42
+  titulo: Exemplo 1 - Criando uma View com o comando WHERE
+  modulos:
+  - 7
+  modulos_completos:
+  - 7
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 521
+  capitulo: 42
+  titulo: Exemplo 2 - Criando uma View com os comandos GROUP BY, WHERE e HAVING
+  modulos:
+  - 7
+  modulos_completos:
+  - 7
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 522
+  capitulo: 42
+  titulo: Exemplo 3 - Criando uma View com os comandos INNER JOIN e GROUP BY
+  modulos:
+  - 7
+  modulos_completos:
+  - 7
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 532
+  capitulo: 44
+  titulo: Functions - Introdução
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 533
+  capitulo: 44
+  titulo: Functions - Exemplo 1
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 534
+  capitulo: 44
+  titulo: Functions - Exemplo 2
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 535
+  capitulo: 44
+  titulo: Functions - Exemplo 3
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 536
+  capitulo: 44
+  titulo: Alter function - Alterando uma função criada
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 537
+  capitulo: 44
+  titulo: Para que serve esse DETERMINISTIC
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 538
+  capitulo: 44
+  titulo: Stored Procedures - Introdução e exemplo
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 539
+  capitulo: 44
+  titulo: Local variables
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 540
+  capitulo: 44
+  titulo: Stored Procedures
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 541
+  capitulo: 44
+  titulo: Alterando uma procedure criada
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 542
+  capitulo: 44
+  titulo: Functions vs Procedures
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 543
+  capitulo: 45
+  titulo: Introdução
+  modulos:
+  - 8
+  modulos_completos:
+  - 8
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 544
+  capitulo: 45
+  titulo: Subquery como filtro de uma nova consulta (Escalar) - Exemplo 1
+  modulos:
+  - 8
+  modulos_completos:
+  - 8
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 545
+  capitulo: 45
+  titulo: Subquery como filtro de uma nova consulta (Escalar) - Exemplo 2
+  modulos:
+  - 8
+  modulos_completos:
+  - 8
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 546
+  capitulo: 45
+  titulo: Subquery como filtro de uma nova consulta (Escalar) - Exemplo 3
+  modulos:
+  - 8
+  modulos_completos:
+  - 8
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 547
+  capitulo: 45
+  titulo: Subquery como filtro de uma nova consulta (Escalar) - Exemplo Desafio
+  modulos:
+  - 8
+  modulos_completos:
+  - 8
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 548
+  capitulo: 45
+  titulo: Subquery como filtro de uma nova consulta (Lista) - Exemplo 1
+  modulos:
+  - 8
+  modulos_completos:
+  - 8
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 549
+  capitulo: 45
+  titulo: Subquery como filtro de uma nova consulta (Lista) - Exemplo 2
+  modulos:
+  - 8
+  modulos_completos:
+  - 8
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 550
+  capitulo: 45
+  titulo: Subquery para criar uma nova coluna na consulta
+  modulos:
+  - 8
+  modulos_completos:
+  - 8
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 551
+  capitulo: 45
+  titulo: Subquery para criar uma tabela na consulta
+  modulos:
+  - 8
+  modulos_completos:
+  - 8
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: I
+  canal_id: 2144844308
+  msg_id: 552
+  capitulo: 45
+  titulo: EXISTS e NOT EXISTS
+  modulos:
+  - 8
+  modulos_completos:
+  - 8
+  pasta: CURSO_SQL_01_Impressionador_MySQL
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 10
+  capitulo: 2
+  titulo: 1. O modelo entidade-relacionamento
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 11
+  capitulo: 2
+  titulo: 2. Entidades
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 12
+  capitulo: 2
+  titulo: 3. Atributos
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 13
+  capitulo: 2
+  titulo: 4. Representando Atributos no DER
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 14
+  capitulo: 2
+  titulo: 5. Relacionamentos
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 15
+  capitulo: 2
+  titulo: 6. Restrições em Relacionamentos
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 16
+  capitulo: 2
+  titulo: 7. Entidades Fracas
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 17
+  capitulo: 2
+  titulo: Exemplo1
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 18
+  capitulo: 2
+  titulo: Exemplo2
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 19
+  capitulo: 3
+  titulo: '- O modelo entidade-relacionamento estendido'
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 20
+  capitulo: 3
+  titulo: '- Especialização e Generalização'
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 21
+  capitulo: 3
+  titulo: '- Herança'
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 22
+  capitulo: 3
+  titulo: '- Classificação'
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 23
+  capitulo: 3
+  titulo: '- Especialização ou Atributo'
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 24
+  capitulo: 4
+  titulo: 1. Introdução
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 25
+  capitulo: 4
+  titulo: 2. Conceitos Básicos
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 26
+  capitulo: 4
+  titulo: 3. Restrições de Integridade
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 27
+  capitulo: 4
+  titulo: 4. Definindo um Banco de Dados Relacional
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 28
+  capitulo: 4
+  titulo: 5. Operações de Atualização em Relações
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 29
+  capitulo: 4
+  titulo: 6. Inserção
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 30
+  capitulo: 4
+  titulo: 7. Exclusão
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 31
+  capitulo: 4
+  titulo: 8. Atualização
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 32
+  capitulo: 5
+  titulo: 1. Mapeamento de Especializações
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 33
+  capitulo: 5
+  titulo: 2. Estratégia 1
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 34
+  capitulo: 5
+  titulo: 3. Estratégia 2
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 35
+  capitulo: 5
+  titulo: 4. Estratégia 3
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 36
+  capitulo: 5
+  titulo: Dicionário de Dados
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 37
+  capitulo: 5
+  titulo: Refinamento - Exemplo 1
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 38
+  capitulo: 5
+  titulo: Refinamento - Exemplo 2
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 39
+  capitulo: 5
+  titulo: Refinamento - Exemplo 3
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 40
+  capitulo: 5
+  titulo: Refinamento - Exemplo 4
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 41
+  capitulo: 5
+  titulo: Refinamento - Exemplo 5
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 42
+  capitulo: 5
+  titulo: Refinamento
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 43
+  capitulo: 5
+  titulo: 1. Introdução
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 44
+  capitulo: 5
+  titulo: 2. A Regra 1
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 45
+  capitulo: 5
+  titulo: 3. Regra 2
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 46
+  capitulo: 5
+  titulo: 4. Regra 3
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 47
+  capitulo: 5
+  titulo: 5. Regra 4
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 48
+  capitulo: 5
+  titulo: 6. Regra 5
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 49
+  capitulo: 5
+  titulo: 7. Regra 6
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 50
+  capitulo: 5
+  titulo: 8. Regra 7
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 51
+  capitulo: 5
+  titulo: 9. Exemplo
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 52
+  capitulo: 6
+  titulo: 1. Dependência Funcional
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 53
+  capitulo: 6
+  titulo: 2. Dependência Funcional Total
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 54
+  capitulo: 6
+  titulo: 3. Dependência Funcional Transitiva
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 55
+  capitulo: 6
+  titulo: 4. Dependência Funcional Trivial
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 56
+  capitulo: 6
+  titulo: 1. Diretrizes Informais de Avaliação
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 57
+  capitulo: 6
+  titulo: 2. Semântica dos Atributos da Relação
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 58
+  capitulo: 6
+  titulo: 3. Informações Redundantes nas Tuplas
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 59
+  capitulo: 6
+  titulo: 4. Valores Nulos em Tuplas
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 60
+  capitulo: 6
+  titulo: 5. Geração de Tuplas Falsas
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 61
+  capitulo: 6
+  titulo: 1. Normalização de relações
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 62
+  capitulo: 6
+  titulo: 2. Primeira Forma Normal
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 63
+  capitulo: 6
+  titulo: 3. Segunda Forma Normal
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 64
+  capitulo: 6
+  titulo: 4. Terceira Forma Normal
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 65
+  capitulo: 6
+  titulo: 5. Forma Normal de Boyce-Codd
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 66
+  capitulo: 6
+  titulo: 6. Grau de Normalização
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 67
+  capitulo: 7
+  titulo: 1. Introdução
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 68
+  capitulo: 7
+  titulo: 2. Seleção
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 69
+  capitulo: 7
+  titulo: 3. Projeção
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 70
+  capitulo: 7
+  titulo: 4. Sequência de Operações
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 71
+  capitulo: 7
+  titulo: Novo projeto
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 72
+  capitulo: 7
+  titulo: 1. Operações com Conjuntos
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 73
+  capitulo: 7
+  titulo: 2. União
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 74
+  capitulo: 7
+  titulo: 3. Interseção
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 75
+  capitulo: 7
+  titulo: 4. Diferença
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 76
+  capitulo: 7
+  titulo: 5. Produto Cartesiano
+  modulos:
+  - 12
+  modulos_completos:
+  - 12
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 95
+  capitulo: 8
+  titulo: 8. Consultas Aninhadas
+  modulos:
+  - 8
+  modulos_completos:
+  - 8
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 96
+  capitulo: 8
+  titulo: 9. Consultas Aninhadas Correlacionadas
+  modulos:
+  - 8
+  modulos_completos:
+  - 8
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 105
+  capitulo: 8
+  titulo: 18. Visões
+  modulos:
+  - 7
+  modulos_completos:
+  - 7
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 120
+  capitulo: 9
+  titulo: 2. A Linguagem PlpgSQL
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 121
+  capitulo: 9
+  titulo: 3. Declaração de Parâmetros
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 122
+  capitulo: 9
+  titulo: 4. Declaração de Variáveis
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 123
+  capitulo: 9
+  titulo: 5. Atribuição de Valores a Variáveis
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 125
+  capitulo: 9
+  titulo: 7. Desvios Condicionais
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 126
+  capitulo: 9
+  titulo: 8. Comandos de Repetição
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 127
+  capitulo: 9
+  titulo: 9. Usando o Comando For
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 128
+  capitulo: 9
+  titulo: 10. O Tipo Cursor
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 129
+  capitulo: 9
+  titulo: 11. Declarando uma Variável do Tipo Cursor
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 130
+  capitulo: 9
+  titulo: 12. Usando Variáveis do Tipo Cursor
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_02_IFPB
+- curso: IFPB
+  canal_id: 1871064487
+  msg_id: 131
+  capitulo: 9
+  titulo: 13. Exemplo de Utilização de Cursor
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_02_IFPB
+- curso: M
+  canal_id: 3612618267
+  msg_id: 19
+  capitulo: 3
+  titulo: '- Understanding Subqueries in SQL - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 8
+  modulos_completos:
+  - 8
+  pasta: CURSO_SQL_03_Master_Modern_SQL
+- curso: M
+  canal_id: 3612618267
+  msg_id: 21
+  capitulo: 3
+  titulo: '- Mastering Views in SQL - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 7
+  modulos_completos:
+  - 7
+  pasta: CURSO_SQL_03_Master_Modern_SQL
+- curso: M
+  canal_id: 3612618267
+  msg_id: 22
+  capitulo: 3
+  titulo: '- Materialized Views in SQL - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 7
+  modulos_completos:
+  - 7
+  pasta: CURSO_SQL_03_Master_Modern_SQL
+- curso: M
+  canal_id: 3612618267
+  msg_id: 23
+  capitulo: 3
+  titulo: '- Concurrency in SQL Locks, Isolation & Transactions - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 11
+  modulos_completos:
+  - 11
+  pasta: CURSO_SQL_03_Master_Modern_SQL
+- curso: M
+  canal_id: 3612618267
+  msg_id: 25
+  capitulo: 3
+  titulo: '- Mastering Stored Procedures in SQL - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 10
+  modulos_completos:
+  - 10
+  pasta: CURSO_SQL_03_Master_Modern_SQL
+- curso: M
+  canal_id: 3612618267
+  msg_id: 26
+  capitulo: 3
+  titulo: '- Mastering Window Functions in SQL - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 9
+  modulos_completos:
+  - 9
+  pasta: CURSO_SQL_03_Master_Modern_SQL
+- curso: M
+  canal_id: 3612618267
+  msg_id: 27
+  capitulo: 3
+  titulo: '- Understanding ACID Properties in PostgreSQL - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 11
+  modulos_completos:
+  - 11
+  pasta: CURSO_SQL_03_Master_Modern_SQL
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 6
+  capitulo: 2
+  titulo: '- Import Data to SQL Server - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 7
+  capitulo: 2
+  titulo: '- Data Exploration (Q1 to Q3) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 8
+  capitulo: 2
+  titulo: '- Data Exploration (Q4 to Q6) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 9
+  capitulo: 2
+  titulo: '- Data Exploration (Q7 to Q10) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 10
+  capitulo: 2
+  titulo: '- Publish files to GitHub - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 11
+  capitulo: 3
+  titulo: '- Import Data to SQL Server - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 12
+  capitulo: 3
+  titulo: '- Data Exploration (Q1 to Q3) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 13
+  capitulo: 3
+  titulo: '- Data Exploration (Q4 to Q6) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 14
+  capitulo: 3
+  titulo: '- Data Exploration (Q7 to Q10) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 15
+  capitulo: 3
+  titulo: '- Publish files to GitHub - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 16
+  capitulo: 4
+  titulo: '- Import Data to SQL Server - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 17
+  capitulo: 4
+  titulo: '- Data Exploration (Q1 to Q3) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 18
+  capitulo: 4
+  titulo: '- Data Exploration (Q4 to Q6) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 19
+  capitulo: 4
+  titulo: '- Data Exploration (Q7 to Q10) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 20
+  capitulo: 4
+  titulo: '- Publish files to GitHub - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 21
+  capitulo: 5
+  titulo: '- Import Data to SQL Server - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 22
+  capitulo: 5
+  titulo: '- Data Cleaning - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 23
+  capitulo: 5
+  titulo: '- Data Exploration (Q1 to Q3) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 24
+  capitulo: 5
+  titulo: '- Data Exploration (Q4 to Q6) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 25
+  capitulo: 5
+  titulo: '- Data Exploration (Q7 to Q10) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 26
+  capitulo: 5
+  titulo: '- Publish files to GitHub - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 27
+  capitulo: 6
+  titulo: '- Import Data to SQL Server - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 28
+  capitulo: 6
+  titulo: '- Data Exploration (Q1 to Q3) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 29
+  capitulo: 6
+  titulo: '- Data Exploration (Q4 to Q6) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 30
+  capitulo: 6
+  titulo: '- Data Exploration (Q7 to Q10) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 31
+  capitulo: 6
+  titulo: '- Publish files to GitHub - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: RW
+  canal_id: 3545157609
+  msg_id: 32
+  capitulo: 7
+  titulo: '- Course Summary - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 13
+  modulos_completos:
+  - 13
+  pasta: CURSO_SQL_04_Real_World_Projects
+- curso: E
+  canal_id: 3281734446
+  msg_id: 15
+  capitulo: 1
+  titulo: '- Union, Intersect Functions & Views - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 7
+  modulos_completos:
+  - 7
+  pasta: CURSO_SQL_05_Python_SQL_Essentials
+- curso: E
+  canal_id: 3281734446
+  msg_id: 16
+  capitulo: 1
+  titulo: '- Materialized View - The View that gets Stored - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 7
+  modulos_completos:
+  - 7
+  pasta: CURSO_SQL_05_Python_SQL_Essentials
+- curso: E
+  canal_id: 3281734446
+  msg_id: 17
+  capitulo: 1
+  titulo: '- Common Table Expressions (CTE) - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 8
+  modulos_completos:
+  - 8
+  pasta: CURSO_SQL_05_Python_SQL_Essentials
+- curso: E
+  canal_id: 3281734446
+  msg_id: 18
+  capitulo: 1
+  titulo: '- Analytics using WINDOW Functions - By @xEistibus ❤️‍🔥'
+  modulos:
+  - 9
+  modulos_completos:
+  - 9
+  pasta: CURSO_SQL_05_Python_SQL_Essentials

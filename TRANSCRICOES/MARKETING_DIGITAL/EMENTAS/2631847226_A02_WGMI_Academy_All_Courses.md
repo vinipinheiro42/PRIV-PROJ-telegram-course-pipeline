@@ -1,0 +1,91 @@
+# #A02 WGMI Academy – All Courses
+
+- canal_id: `2631847226`
+- videos encontrados: **82**
+- mensagens lidas: 85 (limite 1000)
+- area/subarea: `marketing_digital/geral`
+
+## Ementa (ordem cronologica = ordem do curso)
+
+  1. [2025-05-17] #F01 01 INTRODUCTION TO BUBBLE (ELEMENTS) - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 1  _(85.2MB, msg 3)_
+  2. [2025-05-17] #F02 02 Elements Sizing - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 1  _(46.4MB, msg 4)_
+  3. [2025-05-17] #F03 03 Design & Styling - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 1  _(124.4MB, msg 5)_
+  4. [2025-05-17] #F04 04 Intro To Workflows - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 1  _(43.7MB, msg 6)_
+  5. [2025-05-17] #F05 05 Intro To Database - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 1  _(67.0MB, msg 7)_
+  6. [2025-05-17] #F06 06 Database Setup - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 1  _(100.8MB, msg 8)_
+  7. [2025-05-17] #F07 07 Displaying and Retrieving Data - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 1  _(71.2MB, msg 9)_
+  8. [2025-05-17] #F08 08 Intro to Conditionals - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 1  _(124.4MB, msg 10)_
+  9. [2025-05-17] #F09 09 Creating & Displaying Lists - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 1  _(53.7MB, msg 11)_
+ 10. [2025-05-17] #F10 10 Repeating Groups - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 1  _(89.2MB, msg 12)_
+ 11. [2025-05-17] #F11 11 Intro To Responsive Web Pages - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 1  _(103.8MB, msg 13)_
+ 12. [2025-05-17] #F12 12 Reusable Elements - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 1  _(76.6MB, msg 14)_
+ 13. [2025-05-17] #F13 01 User Login - Sign up - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 2  _(59.8MB, msg 15)_
+ 14. [2025-05-17] #F14 02 User Roles - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 2  _(92.2MB, msg 16)_
+ 15. [2025-05-17] #F15 03 Intro to APIs - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 2  _(46.7MB, msg 17)_
+ 16. [2025-05-17] #F16 04 Open AI Integration - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 2  _(117.5MB, msg 18)_
+ 17. [2025-05-17] #F17 05 Intro to Plugins - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 2  _(72.5MB, msg 19)_
+ 18. [2025-05-17] #F18 06 Open AI Using Plugins - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 2  _(52.2MB, msg 20)_
+ 19. [2025-05-17] #F19 07 Rapid API - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 2  _(143.4MB, msg 21)_
+ 20. [2025-05-17] #F20 08 Stripe Integration - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 2  _(184.5MB, msg 22)_
+ 21. [2025-05-17] #F21 09 Module 2 Conclusion - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 2  _(60.6MB, msg 23)_
+ 22. [2025-05-17] #F22 01 Database Setup - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(98.5MB, msg 24)_
+ 23. [2025-05-17] #F23 02 Navbar - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(134.9MB, msg 25)_
+ 24. [2025-05-17] #F24 03 Home Page - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(146.2MB, msg 26)_
+ 25. [2025-05-17] #F25 04 User Registration - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(119.3MB, msg 27)_
+ 26. [2025-05-17] #F26 05 Menu Dropdown - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(80.4MB, msg 28)_
+ 27. [2025-05-17] #F27 06 Trips Page - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(108.8MB, msg 29)_
+ 28. [2025-05-17] #F28 07 Manage Property Page - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(152.9MB, msg 30)_
+ 29. [2025-05-17] #F29 08 Add Property UI - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(218.4MB, msg 31)_
+ 30. [2025-05-17] #F30 09 Add Property Popup Workflows - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(92.8MB, msg 32)_
+ 31. [2025-05-17] #F31 10 Property Page - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(217.6MB, msg 33)_
+ 32. [2025-05-17] #F32 11 Property Page Workflows - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(74.6MB, msg 34)_
+ 33. [2025-05-17] #F33 12 Navigation Search Bar - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(88.5MB, msg 35)_
+ 34. [2025-05-17] #F34 13 Navigation Search Page - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(159.9MB, msg 36)_
+ 35. [2025-05-17] #F35 14 Edit Listing - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(60.9MB, msg 37)_
+ 36. [2025-05-17] #F36 15 Settings Page - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(59.1MB, msg 38)_
+ 37. [2025-05-17] #F37 16 Geolocation API Integration - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(100.7MB, msg 39)_
+ 38. [2025-05-17] #F38 17 Module 3 Conclusion - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 3  _(115.0MB, msg 40)_
+ 39. [2025-05-17] #F39 01 Introduction to Make - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 4  _(142.0MB, msg 41)_
+ 40. [2025-05-17] #F40 02 Capabilities of Make in SAAS - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 4  _(79.5MB, msg 42)_
+ 41. [2025-05-17] #F41 03 Let_s Build a SAAS Prototype with Make - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 4  _(219.4MB, msg 43)_
+ 42. [2025-05-17] #F42 04 Revamped Walkthrough - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 4  _(148.6MB, msg 44)_
+ 43. [2025-05-17] #F43 05 Build a Revamped Tool Prototype - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 4  _(107.8MB, msg 45)_
+ 44. [2025-05-17] #F44 06 How to Connect Make to Bubble (Revamped) - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 4  _(152.9MB, msg 46)_
+ 45. [2025-05-17] #F45 07 Connect 3rd Party Apps with Make - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 4  _(77.4MB, msg 47)_
+ 46. [2025-05-17] #F46 08 Lets Rebuild Revamped - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 4  _(109.4MB, msg 48)_
+ 47. [2025-05-17] #F47 09 - Finished Revamped Build - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 4  _(130.1MB, msg 49)_
+ 48. [2025-05-17] #F48 10 - Testing Revamped - By @xEistibus ❤️‍🔥 |  | Future Dev Build Software With No Code | =Module 4  _(108.1MB, msg 50)_
+ 49. [2025-05-17] #F49 01 Watch This First - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 1 THE PRODUCTIZED MODEL  _(204.8MB, msg 51)_
+ 50. [2025-05-17] #F50 02 What is a Productized Agency - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 1 THE PRODUCTIZED MODEL  _(430.2MB, msg 52)_
+ 51. [2025-05-17] #F51 03 Your Unique Path (Understanding Your Own Advantages) - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 1 THE PRODUCTIZED MODEL  _(113.1MB, msg 53)_
+ 52. [2025-05-17] #F52 04 You Don’t Need a Big Budget - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 1 THE PRODUCTIZED MODEL  _(33.5MB, msg 54)_
+ 53. [2025-05-17] #F53 05 Can you do this Part-Time - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 1 THE PRODUCTIZED MODEL  _(250.9MB, msg 55)_
+ 54. [2025-05-17] #F54 06 Build a Team for Free (Scale and Automate) - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 1 THE PRODUCTIZED MODEL  _(170.1MB, msg 56)_
+ 55. [2025-05-17] #F55 01 Best Skills to Productize - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(338.3MB, msg 57)_
+ 56. [2025-05-17] #F56 02 Niche Down and Position Your Service - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(144.2MB, msg 58)_
+ 57. [2025-05-17] #F57 03 Systemize Your Service Fulfillment - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(345.6MB, msg 59)_
+ 58. [2025-05-17] #F58 04 Identify Your Audience (Problem & Solution) - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(95.5MB, msg 60)_
+ 59. [2025-05-17] #F59 05 One Active Request - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(238.0MB, msg 61)_
+ 60. [2025-05-17] #F60 06 Using Trello - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(170.9MB, msg 62)_
+ 61. [2025-05-17] #F61 07 Set up your Packages - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(526.9MB, msg 63)_
+ 62. [2025-05-17] #F62 08 What Should You Charge - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(117.9MB, msg 64)_
+ 63. [2025-05-17] #F63 09 What are Package Add-Ons - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(112.3MB, msg 65)_
+ 64. [2025-05-17] #F64 10 Instant Onboarding - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(157.2MB, msg 66)_
+ 65. [2025-05-17] #F65 11 Minimizing Meetings & Increase Transparency - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(143.1MB, msg 67)_
+ 66. [2025-05-17] #F66 12  Pausing or Cancelling (Client Benefits) - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(107.0MB, msg 68)_
+ 67. [2025-05-17] #F67 13 Building Your Portfolio - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(177.6MB, msg 69)_
+ 68. [2025-05-17] #F68 14 15 Minute Discovery Call - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(244.9MB, msg 70)_
+ 69. [2025-05-17] #F69 15 Build a Training Process for Each Team Member - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(159.1MB, msg 71)_
+ 70. [2025-05-17] #F70 16 How to Hire on Upwork - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(154.5MB, msg 72)_
+ 71. [2025-05-17] #F71 17 My Interview Process - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 2 BUILD YOUR PRODUCTIZED AGENCY  _(103.1MB, msg 73)_
+ 72. [2025-05-17] #F72 01 Building Your Website - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 3 SYSTEMS, AUTOMATIONS, LEAD GEN  _(191.5MB, msg 74)_
+ 73. [2025-05-17] #F73 02 Calendly Set up - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 3 SYSTEMS, AUTOMATIONS, LEAD GEN  _(73.7MB, msg 75)_
+ 74. [2025-05-17] #F74 03 Type Form Set up + Calendly - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 3 SYSTEMS, AUTOMATIONS, LEAD GEN  _(59.6MB, msg 76)_
+ 75. [2025-05-17] #F75 04 Stripe and Customer Portal - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 3 SYSTEMS, AUTOMATIONS, LEAD GEN  _(376.6MB, msg 77)_
+ 76. [2025-05-17] #F76 05 Zapier Onboarding Automation - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 3 SYSTEMS, AUTOMATIONS, LEAD GEN  _(186.5MB, msg 78)_
+ 77. [2025-05-17] #F77 06 Contractor Legal Agreement - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 3 SYSTEMS, AUTOMATIONS, LEAD GEN  _(56.9MB, msg 79)_
+ 78. [2025-05-17] #F78 07 Selling Your Service - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 3 SYSTEMS, AUTOMATIONS, LEAD GEN  _(257.5MB, msg 80)_
+ 79. [2025-05-17] #F79 08 How To Get Your First Client - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 3 SYSTEMS, AUTOMATIONS, LEAD GEN  _(291.9MB, msg 81)_
+ 80. [2025-05-17] #F80 09 Lead Generation - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 3 SYSTEMS, AUTOMATIONS, LEAD GEN  _(768.1MB, msg 82)_
+ 81. [2025-05-17] #F81 09 Lead Generation - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 3 SYSTEMS, AUTOMATIONS, LEAD GEN  _(772.9MB, msg 83)_
+ 82. [2025-05-17] #F82 10 Wrapping up - By @xEistibus ❤️‍🔥 |  | Productized Agency | =MODULE 3 SYSTEMS, AUTOMATIONS, LEAD GEN  _(46.1MB, msg 84)_

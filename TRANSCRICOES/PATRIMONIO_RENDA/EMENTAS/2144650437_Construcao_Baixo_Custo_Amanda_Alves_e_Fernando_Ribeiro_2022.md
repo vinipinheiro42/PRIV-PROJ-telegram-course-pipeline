@@ -1,0 +1,96 @@
+# Construcao Baixo Custo-Amanda Alves e Fernando Ribeiro-2022
+
+- canal_id: `2144650437`
+- videos encontrados: **87**
+- mensagens lidas: 92 (limite 1000)
+- area/subarea: `patrimonio_renda/reforma_construcao`
+
+## Ementa (ordem cronologica = ordem do curso)
+
+  1. [2023-10-20] #F01 APRESENTAÇÃO |  | 0.1 INTRODUÇÃO | =1. APRESENTAÇÃO  _(91.7MB, msg 4)_
+  2. [2023-10-20] #F02 1.1 Características do Terreno |  | 1.0 TERRENO | =1.1 Características do Terreno  _(130.5MB, msg 5)_
+  3. [2023-10-20] #F03 1.2 Topografia - Geometria do terreno |  | 1.0 TERRENO | =1.2 Topografia - Geometria do terreno  _(74.0MB, msg 6)_
+  4. [2023-10-20] #F04 Projeto Quando e Por quê |  | 2.0 PROJETO | =1. Projeto Quando e Por quê  _(85.4MB, msg 7)_
+  5. [2023-10-20] #F05 Tipos de projetos |  | 2.0 PROJETO | =2. Tipos de projetos  _(202.1MB, msg 8)_
+  6. [2023-10-20] #F06 Ambientes |  | 2.0 PROJETO | =3. Ambientes  _(78.6MB, msg 9)_
+  7. [2023-10-20] #F07 Ergonomia e Tamanhos |  | 2.0 PROJETO | =4. Ergonomia e Tamanhos  _(66.9MB, msg 10)_
+  8. [2023-10-20] #F08 Usando o Sol e o Vento a seu favor |  | 2.0 PROJETO | =5. Usando o Sol e o Vento a seu favor  _(56.6MB, msg 11)_
+  9. [2023-10-20] #F09 Etapas da Obra |  | 3.0 SERVIÇOS PRELIMINARES | =1. Etapas da Obra  _(52.7MB, msg 12)_
+ 10. [2023-10-20] #F10 Serviços Preliminares |  | 3.0 SERVIÇOS PRELIMINARES | =2. Serviços Preliminares  _(45.2MB, msg 13)_
+ 11. [2023-10-20] #F11 Fundações |  | 4.0 INFRAESTRUTURA | =1. Fundações  _(123.4MB, msg 14)_
+ 12. [2023-10-20] #F12 Convencional Concreto Armado In-Loco e Al |  | 5.0 SUPERESTRUTURA | =1. Convencional Concreto Armado In-Loco e Alvenaria de Bloco Cerâmico 8 Furos (Baiano)  _(95.4MB, msg 15)_
+ 13. [2023-10-20] #F13 Alvenaria Estrutural |  | 5.0 SUPERESTRUTURA | =2. Alvenaria Estrutural  _(86.9MB, msg 16)_
+ 14. [2023-10-20] #F14 Tijolo Ecológico |  | 5.0 SUPERESTRUTURA | =3. Tijolo Ecológico  _(82.6MB, msg 17)_
+ 15. [2023-10-20] #F15 Light Steel Frame + Wood Frame + Drywall |  | 5.0 SUPERESTRUTURA | =6. Light Steel Frame + Wood Frame + Drywall  _(70.6MB, msg 18)_
+ 16. [2023-10-20] #F16 Casa de Isopor (EPS) |  | 5.0 SUPERESTRUTURA | =7. Casa de Isopor (EPS)  _(55.8MB, msg 19)_
+ 17. [2023-10-20] #F17 Casa Container |  | 5.0 SUPERESTRUTURA | =8. Casa Container  _(89.6MB, msg 20)_
+ 18. [2023-10-20] #F18 Lajes |  | 5.0 SUPERESTRUTURA | =9. Lajes  _(119.8MB, msg 21)_
+ 19. [2023-10-20] #F19 Lajes 2 |  | 5.0 SUPERESTRUTURA | =10. Lajes 2  _(59.9MB, msg 22)_
+ 20. [2023-10-20] #F20 Pré-Moldados |  | 5.0 SUPERESTRUTURA | =11. Pré-Moldados  _(410.0MB, msg 23)_
+ 21. [2023-10-20] #F21 Concreto Celular |  | 5.0 SUPERESTRUTURA | =13. Concreto Celular  _(238.4MB, msg 24)_
+ 22. [2023-10-20] #F22 Comparativo com Outros Blocos |  | 5.1 TIJOLO ECOLÓGICO | =1. Comparativo com Outros Blocos  _(130.5MB, msg 25)_
+ 23. [2023-10-20] #F23 Projetos e Ligações em Outras Estruturas - part1 |  | 5.1 TIJOLO ECOLÓGICO | =2. Projetos e Ligações em Outras Estruturas  _(71.1MB, msg 26)_
+ 24. [2023-10-20] #F24 Projetos e Ligações em Outras Estruturas - part2 |  | 5.1 TIJOLO ECOLÓGICO | =2. Projetos e Ligações em Outras Estruturas  _(328.2MB, msg 27)_
+ 25. [2023-10-20] #F25 Fabricação, Normas e Comprovação Científica |  | 5.1 TIJOLO ECOLÓGICO | =3. Fabricação, Normas e Comprovação Científica  _(324.1MB, msg 28)_
+ 26. [2023-10-20] #F26 Treinamento em Execução e Autoconstrução |  | 5.1 TIJOLO ECOLÓGICO | =4. Treinamento em Execução e Autoconstrução  _(294.2MB, msg 29)_
+ 27. [2023-10-20] #F27 Treinamento em Execução e Autoconstrução |  | 5.1 TIJOLO ECOLÓGICO | =4. Treinamento em Execução e Autoconstrução  _(285.1MB, msg 30)_
+ 28. [2023-10-20] #F28 Acabamentos, Compra e Patologias |  | 5.1 TIJOLO ECOLÓGICO | =6. Acabamentos, Compra e Patologias  _(236.8MB, msg 31)_
+ 29. [2023-10-20] #F29 Acabamentos, Compra e Patologias |  | 5.1 TIJOLO ECOLÓGICO | =6. Acabamentos, Compra e Patologias  _(222.7MB, msg 32)_
+ 30. [2023-10-20] #F30 Instalações Elétricas e Hidráulicas |  | 6.0 INSTALAÇÕES RESIDENCIAIS | =1. Instalações Elétricas e Hidráulicas  _(120.9MB, msg 33)_
+ 31. [2023-10-20] #F31 Iluminação |  | 6.0 INSTALAÇÕES RESIDENCIAIS | =2. Iluminação  _(75.0MB, msg 34)_
+ 32. [2023-10-20] #F32 Coberturas |  | 7.0 COBERTURAS | =1. Coberturas  _(144.5MB, msg 35)_
+ 33. [2023-10-20] #F33 Coberturas 2 |  | 7.0 COBERTURAS | =2. Coberturas 2  _(101.4MB, msg 36)_
+ 34. [2023-10-20] #F34 Telhado Verde e Telha Sanduiche |  | 7.0 COBERTURAS | =3. Telhado Verde e Telha Sanduiche  _(50.9MB, msg 37)_
+ 35. [2023-10-20] #F35 Esquadrias |  | 8.0 ABERTURAS E ESQUADRIAS | =1. Esquadrias  _(149.8MB, msg 38)_
+ 36. [2023-10-20] #F36 Aberturas |  | 8.0 ABERTURAS E ESQUADRIAS | =2. Aberturas  _(59.7MB, msg 39)_
+ 37. [2023-10-20] #F37 Forros |  | 9.0 ACABAMENTOS | =1. Forros  _(81.0MB, msg 40)_
+ 38. [2023-10-20] #F38 Pisos |  | 9.0 ACABAMENTOS | =2. Pisos  _(120.4MB, msg 41)_
+ 39. [2023-10-20] #F39 Pisos 2 |  | 9.0 ACABAMENTOS | =3. Pisos 2  _(213.1MB, msg 42)_
+ 40. [2023-10-20] #F40 Pisos 3 |  | 9.0 ACABAMENTOS | =4. Pisos 3  _(199.6MB, msg 43)_
+ 41. [2023-10-20] #F41 Parede |  | 9.0 ACABAMENTOS | =5. Parede  _(65.7MB, msg 44)_
+ 42. [2023-10-20] #F42 Paredes Baixo Custo |  | 9.0 ACABAMENTOS | =6. Paredes Baixo Custo  _(319.2MB, msg 45)_
+ 43. [2023-10-20] #F43 Paredes Preços |  | 9.0 ACABAMENTOS | =7. Paredes Preços  _(93.2MB, msg 46)_
+ 44. [2023-10-20] #F44 Bancadas |  | 9.0 ACABAMENTOS | =8. Bancadas  _(143.5MB, msg 47)_
+ 45. [2023-10-20] #F45 Metais, Louças e Cubas |  | 9.0 ACABAMENTOS | =9. Metais, Louças e Cubas  _(191.5MB, msg 48)_
+ 46. [2023-10-20] #F46 Parede Difereciada |  | 9.0 ACABAMENTOS | =10. Parede Difereciada  _(41.2MB, msg 49)_
+ 47. [2023-10-20] #F47 Estilos |  | 10.0 MOBILIÁRIO E DECORAÇÃO | =1. Estilos  _(303.1MB, msg 50)_
+ 48. [2023-10-20] #F48 ORÇAMENTOS CUSTOS INDIRETOS, COMPRA DE FÁBRICA, QUADRO DE |  | 11.0 ORÇAMENTO | =1. ORÇAMENTOS CUSTOS INDIRETOS, COMPRA DE FÁBRICA, QUADRO DE CONCORRENCIA  _(278.0MB, msg 51)_
+ 49. [2023-10-20] #F49 ORÇAMENTO ESTIMATIVA INICIAL AO EXECUTIVO |  | 11.0 ORÇAMENTO | =2. ORÇAMENTO ESTIMATIVA INICIAL AO EXECUTIVO  _(318.6MB, msg 52)_
+ 50. [2023-10-20] #F50 ORÇAMENTO ESTIMATIVA INICIAL AO EXECUTIVO |  | 11.0 ORÇAMENTO | =2. ORÇAMENTO ESTIMATIVA INICIAL AO EXECUTIVO  _(404.3MB, msg 53)_
+ 51. [2023-10-20] #F51 Introdução |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =1. Introdução  _(237.7MB, msg 54)_
+ 52. [2023-10-20] #F52 Estudo do Solo |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =2. Estudo do Solo  _(387.2MB, msg 55)_
+ 53. [2023-10-20] #F53 Materiais Naturais para Construção 1 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =3. Materiais Naturais para Construção 1  _(236.1MB, msg 56)_
+ 54. [2023-10-20] #F54 Materiais Naturais para Construção 2 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =4. Materiais Naturais para Construção 2  _(252.0MB, msg 57)_
+ 55. [2023-10-20] #F55 Materiais Naturais para Construção 3 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =5. Materiais Naturais para Construção 3  _(205.8MB, msg 58)_
+ 56. [2023-10-20] #F56 Técnicas de Bioconstrução |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =6. Técnicas de Bioconstrução  _(261.9MB, msg 59)_
+ 57. [2023-10-20] #F57 Pau a Pique e Taipa de Pilão |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =7. Pau a Pique e Taipa de Pilão  _(202.2MB, msg 60)_
+ 58. [2023-10-20] #F58 COB |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =8. COB  _(220.5MB, msg 61)_
+ 59. [2023-10-20] #F59 Telhado Verde |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =9. Telhado Verde  _(353.5MB, msg 62)_
+ 60. [2023-10-20] #F60 Paredes e muros de arrimo com pneus |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =10. Paredes e muros de arrimo com pneus  _(347.0MB, msg 63)_
+ 61. [2023-10-20] #F61 Pisos e argamassas de solo cimento |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =11. Pisos e argamassas de solo cimento  _(370.1MB, msg 64)_
+ 62. [2023-10-20] #F62 Reboco natural, calfitice, sistema cobra e geotintas |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =12. Reboco natural, calfitice, sistema cobra e geotintas  _(518.0MB, msg 65)_
+ 63. [2023-10-20] #F63 Manejo de Águas |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =13. Manejo de Águas  _(375.8MB, msg 66)_
+ 64. [2023-10-20] #F64 Manejo de Águas |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =13. Manejo de Águas  _(402.4MB, msg 67)_
+ 65. [2023-10-20] #F65 Encontro com Alunos #11 Janeiro 2022 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =1. Encontro com Alunos #11 Janeiro 2022  _(373.7MB, msg 68)_
+ 66. [2023-10-20] #F66 Encontro com Alunos #12 Fevereiro 2022 - part1 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =2. Encontro com Alunos #12 Fevereiro 2022  _(249.3MB, msg 69)_
+ 67. [2023-10-20] #F67 Encontro com Alunos #12 Fevereiro 2022 - part2 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =2. Encontro com Alunos #12 Fevereiro 2022  _(414.3MB, msg 70)_
+ 68. [2023-10-20] #F68 Encontro com Alunos #15 Maio 2022 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =3. Encontro com Alunos #15 Maio 2022  _(401.3MB, msg 71)_
+ 69. [2023-10-20] #F69 Encontro com Alunos #16 Junho 2022 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =4. Encontro com Alunos #16 Junho 2022  _(127.6MB, msg 72)_
+ 70. [2023-10-20] #F70 4º WorkShop Dia 1 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =5. 4º WorkShop Dia 1  _(191.0MB, msg 73)_
+ 71. [2023-10-20] #F71 4º WorkShop Dia 1 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =5. 4º WorkShop Dia 1  _(176.1MB, msg 74)_
+ 72. [2023-10-20] #F72 4º Workshop Dia 2 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =6. 4º Workshop Dia 2  _(147.0MB, msg 75)_
+ 73. [2023-10-20] #F73 4º Workshop Dia 2 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =6. 4º Workshop Dia 2  _(154.8MB, msg 76)_
+ 74. [2023-10-20] #F74 4º Workshop Dia 3 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =7. 4º Workshop Dia 3  _(185.4MB, msg 77)_
+ 75. [2023-10-20] #F75 4º Workshop Dia 3 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =7. 4º Workshop Dia 3  _(195.9MB, msg 78)_
+ 76. [2023-10-20] #F76 5º Workshop Dia 1 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =8. 5º Workshop Dia 1  _(138.8MB, msg 79)_
+ 77. [2023-10-20] #F77 5º Workshop Dia 1 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =8. 5º Workshop Dia 1  _(140.1MB, msg 80)_
+ 78. [2023-10-20] #F78 5º Workshop Dia 2 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =9. 5º Workshop Dia 2  _(175.6MB, msg 81)_
+ 79. [2023-10-20] #F79 5º Workshop Dia 2 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =9. 5º Workshop Dia 2  _(189.0MB, msg 82)_
+ 80. [2023-10-20] #F80 5º Workshop Dia 3 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =9. 5º Workshop Dia 3  _(215.3MB, msg 83)_
+ 81. [2023-10-20] #F81 5º Workshop Dia 3 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =9. 5º Workshop Dia 3  _(215.4MB, msg 84)_
+ 82. [2023-10-20] #F82 MINI CURSO MAIO DIA 1 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =10. MINI CURSO MAIO DIA 1  _(200.7MB, msg 85)_
+ 83. [2023-10-20] #F83 MINI CURSO MAIO DIA 1 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =10. MINI CURSO MAIO DIA 1  _(187.8MB, msg 86)_
+ 84. [2023-10-20] #F84 MINI CURSO MAIO DIA 2 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =11. MINI CURSO MAIO DIA 2  _(522.1MB, msg 87)_
+ 85. [2023-10-20] #F85 MINI CURSO MAIO DIA 2 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =11. MINI CURSO MAIO DIA 2  _(598.1MB, msg 88)_
+ 86. [2023-10-20] #F86 Encontro com Alunos #17 Julho 2022 - part1 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =12. Encontro com Alunos #17 Julho 2022  _(207.7MB, msg 89)_
+ 87. [2023-10-20] #F87 Encontro com Alunos #17 Julho 2022 - part2 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =12. Encontro com Alunos #17 Julho 2022  _(67.6MB, msg 90)_

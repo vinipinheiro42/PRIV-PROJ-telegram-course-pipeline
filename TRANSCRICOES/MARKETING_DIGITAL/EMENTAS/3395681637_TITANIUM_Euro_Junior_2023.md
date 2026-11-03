@@ -1,0 +1,149 @@
+# TITANIUM-Euro_Junior-2023
+
+- canal_id: `3395681637`
+- videos encontrados: **140**
+- mensagens lidas: 145 (limite 1000)
+- area/subarea: `marketing_digital/geral`
+
+## Ementa (ordem cronologica = ordem do curso)
+
+  1. [2025-11-13] #P01 1_Onboard_Titanium_23.mp4  _(175.0MB, msg 2)_
+  2. [2025-11-13] #P02 1_1a_Reuniao_de_mastermind_Titanium.mp4  _(588.5MB, msg 3)_
+  3. [2025-11-13] #P03 2_M55_-_Dr._Marcelo_Alberto.mp4  _(899.7MB, msg 4)_
+  4. [2025-11-13] #P04 1_M55_(2023-05-01_20_16_GMT-3).mp4  _(854.9MB, msg 5)_
+  5. [2025-11-13] #P05 1_M55_(2023-06-05_20_19_GMT-3).mp4  _(1377.4MB, msg 6)_
+  6. [2025-11-13] #P06 1_M55_(2023-07-03_20_20_GMT-3).mp4  _(1269.4MB, msg 7)_
+  7. [2025-11-13] #P07 1_M55_(2023-08-07_20_18_GMT-3).mp4  _(1435.2MB, msg 8)_
+  8. [2025-11-13] #P08 2_M56_-_WILLIAM_GRESPAN(2023-03-06_20_26_GMT-3).mp4  _(208.4MB, msg 9)_
+  9. [2025-11-13] #P09 1_M56_(2023-05-01_20_16_GMT-3).mp4  _(953.6MB, msg 10)_
+ 10. [2025-11-13] #P10 1_M56_(2023-06-05_20_27_GMT-3).mp4  _(1437.2MB, msg 11)_
+ 11. [2025-11-13] #P11 1_M56_(2023-07-03_20_18_GMT-3).mp4  _(1101.9MB, msg 12)_
+ 12. [2025-11-13] #P12 1_M56_(2023-08-07_20_20_GMT-3).mp4  _(874.4MB, msg 13)_
+ 13. [2025-11-13] #P13 2_M57_(2023-03-06_20_28_GMT-3).mp4  _(1021.3MB, msg 14)_
+ 14. [2025-11-13] #P14 1_M57_(2023-05-01_20_15_GMT-3).mp4  _(848.5MB, msg 15)_
+ 15. [2025-11-13] #P15 1_M57_(2023-06-05_20_16_GMT-3).mp4  _(523.0MB, msg 16)_
+ 16. [2025-11-13] #P16 1_M57_(2023-07-03_20_17_GMT-3).mp4  _(875.2MB, msg 17)_
+ 17. [2025-11-13] #P17 1_M57_(2023-08-07_20_22_GMT-3).mp4  _(605.7MB, msg 18)_
+ 18. [2025-11-13] #P18 1_M58_(2023-03-06_20_38_GMT-3).mp4  _(1057.4MB, msg 19)_
+ 19. [2025-11-13] #P19 1_M58_(2023-05-01_20_28_GMT-3).mp4  _(976.2MB, msg 20)_
+ 20. [2025-11-13] #P20 1_M58_(2023-06-05_20_18_GMT-3).mp4  _(1474.9MB, msg 21)_
+ 21. [2025-11-13] #P21 1_M58_(2023-07-03_20_20_GMT-3).mp4  _(940.3MB, msg 22)_
+ 22. [2025-11-13] #P22 1_M58_(2023-08-07_20_20_GMT-3).mp4  _(926.6MB, msg 23)_
+ 23. [2025-11-13] #P23 2_M59_(2023-03-06_20_25_GMT-3).mp4  _(941.5MB, msg 24)_
+ 24. [2025-11-13] #P24 1_M59_(2023-05-01_20_14_GMT-3).mp4  _(658.2MB, msg 25)_
+ 25. [2025-11-13] #P25 1_M59_(2023-06-05_20_17_GMT-3).mp4  _(688.9MB, msg 26)_
+ 26. [2025-11-13] #P26 1_M59_(2023-07-03_20_21_GMT-3).mp4  _(817.7MB, msg 27)_
+ 27. [2025-11-13] #P27 1_M59_(2023-08-07_20_21_GMT-3).mp4  _(888.1MB, msg 28)_
+ 28. [2025-11-13] #P28 2_M60_(2023-03-06_20_54_GMT-3).mp4  _(926.8MB, msg 29)_
+ 29. [2025-11-13] #P29 1_M60_(2023-05-01_20_15_GMT-3).mp4  _(857.7MB, msg 30)_
+ 30. [2025-11-13] #P30 1_M60_(2023-06-05_20_20_GMT-3).mp4  _(378.1MB, msg 31)_
+ 31. [2025-11-13] #P31 1_M60_(2023-07-03_20_22_GMT-3).mp4  _(726.0MB, msg 32)_
+ 32. [2025-11-13] #P32 1_M60_(2023-08-07_20_19_GMT-3).mp4  _(893.6MB, msg 33)_
+ 33. [2025-11-13] #P33 2_M61_(2023-03-06_20_33_GMT-3).mp4  _(1372.1MB, msg 34)_
+ 34. [2025-11-13] #P34 1_M61_(2023-05-01_20_13_GMT-3).mp4  _(938.0MB, msg 35)_
+ 35. [2025-11-13] #P35 1_M61_(2023-06-05_21_24_GMT-3).mp4  _(190.3MB, msg 36)_
+ 36. [2025-11-13] #P36 1_M61_(2023-07-03_20_15_GMT-3).mp4  _(1147.7MB, msg 37)_
+ 37. [2025-11-13] #P37 1_M61_(2023-08-07_20_17_GMT-3).mp4  _(264.3MB, msg 38)_
+ 38. [2025-11-13] #P38 2_M62_(2023-03-06_20_27_GMT-3).mp4  _(1002.7MB, msg 39)_
+ 39. [2025-11-13] #P39 1_M62_(2023-05-01_20_23_GMT-3).mp4  _(798.3MB, msg 40)_
+ 40. [2025-11-13] #P40 1_M62_(2023-06-05_20_18_GMT-3).mp4  _(687.2MB, msg 41)_
+ 41. [2025-11-13] #P41 1_M62_(2023-07-03_20_18_GMT-3).mp4  _(704.9MB, msg 42)_
+ 42. [2025-11-13] #P42 2_M63_(2023-03-06_20_34_GMT-3)_(1).mp4  _(682.4MB, msg 43)_
+ 43. [2025-11-13] #P43 1_M63_(2023-06-05_20_33_GMT-3).mp4  _(826.0MB, msg 44)_
+ 44. [2025-11-13] #P44 1_M63_(2023-05-01_20_31_GMT-3).mp4  _(210.7MB, msg 45)_
+ 45. [2025-11-13] #P45 1_M63_(2023-07-03_20_42_GMT-3)_(1).mp4  _(582.8MB, msg 46)_
+ 46. [2025-11-13] #P46 1_M62_(2023-08-07_20_16_GMT-3).mp4  _(947.5MB, msg 47)_
+ 47. [2025-11-13] #P47 2_CASA_DE_FERREIRO_(2023-03-02_16_05_GMT-3).mp4  _(646.5MB, msg 48)_
+ 48. [2025-11-13] #P48 2_1a_FAZEDORIA_DE_TRAFEGO.mp4  _(1163.7MB, msg 49)_
+ 49. [2025-11-13] #P49 1_2o_FAZEDORIA_-_MARKETING_E_VENDAS.mp4  _(873.9MB, msg 50)_
+ 50. [2025-11-13] #P50 1_Video_sem_titulo_-_Feito_com_o_Clipchamp.mp4  _(377.9MB, msg 51)_
+ 51. [2025-11-13] #P51 1_emk-jktv-frq_(2023-07-24_20_07_GMT-3).mp4  _(293.5MB, msg 52)_
+ 52. [2025-11-13] #P52 1_COMO_CONSEGUI_FAZER_UM_ESCRITORIO_100DIGITAL,_MANTENDO_O_RELACIONAMENTO_PESSOAL_COM_OS_CLIENTES_-_CLEONE_MORELO.mp4  _(343.4MB, msg 53)_
+ 53. [2025-11-13] #P53 1_MODELOS_DE_COBRANCA_DE_TMP_PARA_NUNCA_RECEBER_UM__NAO__-_DIOGO_SANTOS.mp4  _(286.2MB, msg 54)_
+ 54. [2025-11-13] #P54 1_Reuniao_-_Treinamento_comercial_-_Trabalhista_Bancario_(2023-01-31_10_05_GMT-3).mp4  _(527.8MB, msg 55)_
+ 55. [2025-11-13] #P55 1_PalestraComo_se_manter_longe_do_TED_da_OAB_(2023-04-11_15_18_GMT-3).mp4  _(315.4MB, msg 56)_
+ 56. [2025-11-13] #P56 1_PalestraComo_automatizar_confeccao_de_documentos_utilizando_plataforma_gratuita_do_Google.mp4  _(354.6MB, msg 57)_
+ 57. [2025-11-13] #P57 Estrategia_para_escritorios_de_massa.mp4  _(885.8MB, msg 58)_
+ 58. [2025-11-13] #P58 1_TREINAMENTO_DE_LIDERANCARESPONSABILIDADE_EXTREMA_(2023-02-01_15_08_GMT-3).mp4  _(252.3MB, msg 59)_
+ 59. [2025-11-13] #P59 1_NM_-_Gestao_Financeira.mp4  _(142.4MB, msg 60)_
+ 60. [2025-11-13] #P60 Como_usamos_o_CRM_no_Advbox_e_voce_pode_replicar_em_qualquer_ferramenta.mp4  _(234.5MB, msg 61)_
+ 61. [2025-11-13] #P61 2_ALUNO_ENSINA_-_Planilha_Financeira_-_Bruno_Nicolino.mp4  _(231.8MB, msg 62)_
+ 62. [2025-11-13] #P62 1_3)_DESCOBRINDO_O_ADVOGADO_DE_ELITE_QUE_EXISTE_EM_VOCE.mp4  _(633.1MB, msg 63)_
+ 63. [2025-11-13] #P63 1_4)_ESTUDANDO_O_MELHOR_MERCADO_PARA_A_SUA_ESTRATEGIA.mp4  _(578.9MB, msg 64)_
+ 64. [2025-11-13] #P64 1_5)_DO_PRODUTO_DE_ENTRADA_NO_MERCADO.mp4  _(455.8MB, msg 65)_
+ 65. [2025-11-13] #P65 1_6)_DEFININDO_A_FATIA_DE_MERCADO_QUE_VOCE_IRA_ATACAR.mp4  _(473.4MB, msg 66)_
+ 66. [2025-11-13] #P66 1_7)_ACERTANDO_O_PRECO_DO_SEU_PRODUTO_E_GANHANDO_LUCRO.mp4  _(671.0MB, msg 67)_
+ 67. [2025-11-13] #P67 1_8)_ENTENDENDO_O_SEU_CLIENTE_PERFEITO.mp4  _(309.3MB, msg 68)_
+ 68. [2025-11-13] #P68 1_9)_O_LUGAR_PERFEITO_PARA_ATENDER_E_PROMOVER_MINHA_PRATELEIRA_DE_PRODUTOS_JURIDICOS.mp4  _(493.9MB, msg 69)_
+ 69. [2025-11-13] #P69 1_10)_TRANSFORMANDO_SEU_PRODUTO_EM_UM_DIAMANTE.mp4  _(498.5MB, msg 70)_
+ 70. [2025-11-13] #P70 1_11)_TRANSFORMANDO_SONHOS_EM_METAS_REAIS.mp4  _(358.0MB, msg 71)_
+ 71. [2025-11-13] #P71 1_12)_A_FERRAMENTA_QUE_VAI_TE_AJUDAR_A_BATER_SUAS_METAS.mp4  _(507.8MB, msg 72)_
+ 72. [2025-11-13] #P72 1_Aula_13_-_Aula_inaugural_modulo_2.mp4  _(153.3MB, msg 73)_
+ 73. [2025-11-13] #P73 1_Aula_14_-_Sabendoos_limites_eticos_para_prospectar_clientes_legalmente-002.mp4  _(381.2MB, msg 74)_
+ 74. [2025-11-13] #P74 1_Aula_15_-_Entendendo_qual_o_seu_tipo_de_produto_juridico.mp4  _(415.5MB, msg 75)_
+ 75. [2025-11-13] #P75 2_Aula_16_-_A_forma_mais_rapida_de_fazer_as_pessoas_que_precisam_dos_seus_servicos_encontrarem_voce.mp4  _(327.1MB, msg 76)_
+ 76. [2025-11-13] #P76 2_Aula_17_-_Estrutura_da_Pagina_da_Prateleira_de_Produtos_Juridicos.mp4  _(223.6MB, msg 77)_
+ 77. [2025-11-13] #P77 2_Aula_18_-_Aula_teorica_de_criacao_da_pagina.mp4  _(271.3MB, msg 78)_
+ 78. [2025-11-13] #P78 2_Aula_19_-_Como_usar_o_google_meu_negocio_para_aumentar_seus_fechamentos.mp4  _(140.3MB, msg 79)_
+ 79. [2025-11-13] #P79 2_Aula_20_-_A_ferramennta_que_vai_te_conectar_com_as_pessoas_que_tem_os_problemas_que_voce_resolve.mp4  _(109.6MB, msg 80)_
+ 80. [2025-11-13] #P80 2_Aula_21_-_Executando_a_estrategia_que_vai_te_conectar_aos_clientes_certos.mp4  _(204.7MB, msg 81)_
+ 81. [2025-11-13] #P81 2_Aula_22_-_Otimizando_sua_campanha_de_google_ads.mp4  _(209.4MB, msg 82)_
+ 82. [2025-11-13] #P82 1_Aula_23_-_A_estrategia_para_escalar_o_numero_de_pessoas_interessadas_nos_seus_produtos_juridicos.mp4  _(256.9MB, msg 83)_
+ 83. [2025-11-13] #P83 2_Aula_24_-_Como_criar_conteudos_relevantes.mp4  _(501.7MB, msg 84)_
+ 84. [2025-11-13] #P84 1_Aula_25_-_Estrutura_da_pagina_de_conteudo.mp4  _(121.5MB, msg 85)_
+ 85. [2025-11-13] #P85 1_Aula_26_-_Planejando_imagens_que_sao_compreendidas_imediatamente.mp4  _(136.5MB, msg 86)_
+ 86. [2025-11-13] #P86 2_Aula_27_-_Criacao_de_imagens_para_seu_site_e_redes_sociais.mp4  _(111.0MB, msg 87)_
+ 87. [2025-11-13] #P87 2_Aula_28_-_A_ferramenta_que_turbina_seus_resultados_(ultima_versao).mp4  _(188.1MB, msg 88)_
+ 88. [2025-11-13] #P88 1_Aula_29_-_Otimizando_sua_campanha_de_facebook_ads.mp4  _(129.8MB, msg 89)_
+ 89. [2025-11-13] #P89 1_Aula_30_-_Como_estreitar_os_lacos_com_seu_possivel_cliente.mp4  _(125.6MB, msg 90)_
+ 90. [2025-11-13] #P90 1_Aula_31_-_Cadastramento_dos_possiveis_clientes.mp4  _(295.3MB, msg 91)_
+ 91. [2025-11-13] #P91 1_Aula_32_-_Do_primeiro_atendimento_online.mp4  _(351.7MB, msg 92)_
+ 92. [2025-11-13] #P92 1_Aula_33_-_Como_monetizar_consultas_e_diferencia-las_de_um_mero_atendimento.mp4  _(206.7MB, msg 93)_
+ 93. [2025-11-13] #P93 1_Aula_34_-_Acoes_para_aumentar_a_quantidade_de_contratos_fechados_-_Parte_1-001.mp4  _(448.5MB, msg 94)_
+ 94. [2025-11-13] #P94 1_Aula_35_-_Acoes_para_aumentar_a_quantidade_de_contratos_fechados_-_Parte_2.mp4  _(190.9MB, msg 95)_
+ 95. [2025-11-13] #P95 1_Aula_36_-_Acoes_para_aumentar_a_quantidade_de_contratos_fechados_-_Parte_3.mp4  _(205.4MB, msg 96)_
+ 96. [2025-11-13] #P96 1_Aula_37_-_Aumentando_sua_margem_de_lucro_com_ancoragem_de_precos.mp4  _(262.5MB, msg 97)_
+ 97. [2025-11-13] #P97 1_Aula_38_-_Aniquilando_as_chances_do_cliente_sair_da_reuniao_sem_fechar_contrato_com_voce.mp4  _(288.4MB, msg 98)_
+ 98. [2025-11-13] #P98 1_Aula_39_-_Uma_estrategia_para_vender_mais_para_o_mesmo_cliente.mp4  _(281.9MB, msg 99)_
+ 99. [2025-11-13] #P99 1_Aula_40_-_Criando_uma_apresentacao_impactante_para_aumentar_a_taxa_de_conversao.mp4  _(153.6MB, msg 100)_
+100. [2025-11-13] #P100 1_Aula_41_-_O_comportamento_do_expert_em_fechamento_de_contratos.mp4  _(406.2MB, msg 101)_
+101. [2025-11-13] #P101 1_Aula_42_-_Como_fazer_um_unico_cliente_virar_10.mp4  _(245.8MB, msg 102)_
+102. [2025-11-13] #P102 1_Aula_43_-_Marco_-_Criando_uma_conta_e_perfil_no_Google_meu_negocio.mp4  _(28.5MB, msg 103)_
+103. [2025-11-13] #P103 1_Aula_44_-_Marco_-_Criando_e_configurando_uma_conta_no_Google_Ads.mp4  _(14.5MB, msg 104)_
+104. [2025-11-13] #P104 2_Aula_45_-_Pedro_-_Descobrindo_palavras_chave_e_escrevendo_texto_das_campanhas.mp4  _(146.8MB, msg 105)_
+105. [2025-11-13] #P105 1_Aula_46_-_Pedro_-_Escrevendo_o_texto_da_pagina_da_prateleira_de_produtos_juridicos_e_da_pagina_de_conteudo.mp4  _(120.9MB, msg 106)_
+106. [2025-11-13] #P106 1_Aula_47_-_Marco_-_Criando_imagens_no_Canva_para_posts_e_para_sua_pagina_de_prateleira.mp4  _(67.3MB, msg 107)_
+107. [2025-11-13] #P107 1_Aula_48_-_Marco_-_Criando_paginas_de_prateleira_e_de_conteudo_no_wix.mp4  _(163.2MB, msg 108)_
+108. [2025-11-13] #P108 1_49_-_Criando_sua_primeira_campanha_no_Google_Ads_(Daniel).mp4  _(39.9MB, msg 109)_
+109. [2025-11-13] #P109 1_Aula_50_-_Marco_-_Instalando_o_Pixel_e_criando_publicos_no_Google_Ads.mp4  _(59.4MB, msg 110)_
+110. [2025-11-13] #P110 1_Aula_51_-_Marco_-_Otimizando_suas_campanhas_de_pesquisa_no_Google_Ads.mp4  _(31.3MB, msg 111)_
+111. [2025-11-13] #P111 1_Aula_52_-_Marco_-_Criando_campanhas_de_Youtube_e_Rede_de_Display_no_Google_Ads.mp4  _(52.4MB, msg 112)_
+112. [2025-11-13] #P112 2_Aula_53_-_Pedro_-_Facilitando_a_producao_de_conteudo_mensal.mp4  _(128.4MB, msg 113)_
+113. [2025-11-13] #P113 1_Aula_54-_Marco_-_Criando_e_configurando_seu_gerenciador_de_negocios_no_Facebook_Ads.mp4  _(43.3MB, msg 114)_
+114. [2025-11-13] #P114 1_Aula_55_-_Marco_-_Instalando_o_Pixel_e_criando_publicos_no_Facebook_Ads.mp4  _(31.3MB, msg 115)_
+115. [2025-11-13] #P115 1_Aula_56_-_Marco_-_Criando_suas_primeiras_campanhas_no_Facebook_Ads.mp4  _(67.7MB, msg 116)_
+116. [2025-11-13] #P116 1_Aula_57_-_Marco_-_Otimizando_suas_campanhas_no_Facebook_Ads.mp4  _(42.6MB, msg 117)_
+117. [2025-11-13] #P117 1_Aula_86.mp4  _(275.0MB, msg 118)_
+118. [2025-11-13] #P118 1_Aula_87-.mp4  _(220.8MB, msg 119)_
+119. [2025-11-13] #P119 1_Aula_88.mp4  _(131.5MB, msg 120)_
+120. [2025-11-13] #P120 1_Aula_89.mp4  _(157.9MB, msg 121)_
+121. [2025-11-13] #P121 1_Aula_90.mp4  _(131.2MB, msg 122)_
+122. [2025-11-13] #P122 1_Aula_91.mp4  _(197.1MB, msg 123)_
+123. [2025-11-13] #P123 1_Aula_92_-_Tornando_seu_escritorio_uma_estrela_com_assessoria_de_imprensa.mp4  _(125.1MB, msg 124)_
+124. [2025-11-13] #P124 1_Dia_4_-_Precificacao_TMP.mp4  _(488.9MB, msg 125)_
+125. [2025-11-13] #P125 1_Dia_5_-_Avatar.mp4  _(537.8MB, msg 126)_
+126. [2025-11-13] #P126 1_Dia_6_-_4Ps_do_Marketing.mp4  _(1090.0MB, msg 127)_
+127. [2025-11-13] #P127 1_Dia_7_-_Texto_da_Pagina.mp4  _(555.9MB, msg 128)_
+128. [2025-11-13] #P128 1_Dia_8_-_Pagina_no_Wix.mp4  _(412.0MB, msg 129)_
+129. [2025-11-13] #P129 1_Dia_9_-_Palavras_Chave.mp4  _(333.8MB, msg 130)_
+130. [2025-11-13] #P130 1_Dia_10_-_Google_Ads.mp4  _(491.4MB, msg 131)_
+131. [2025-11-13] #P131 1_Dia_11_-_Fechamento.mp4  _(1339.7MB, msg 132)_
+132. [2025-11-13] #P132 1_Dia_12_-_Gatilhos_Mentais.mp4  _(565.7MB, msg 133)_
+133. [2025-11-13] #P133 1_Dia_13_-_Objecoes.mp4  _(678.2MB, msg 134)_
+134. [2025-11-13] #P134 1_Dia_14_-_Mc_Oferta.mp4  _(730.8MB, msg 135)_
+135. [2025-11-13] #P136 2_bruno_van_enck.mp4  _(236.1MB, msg 136)_
+136. [2025-11-13] #P137 2_carlos_wizard_martins.mp4  _(154.2MB, msg 137)_
+137. [2025-11-13] #P138 2_fabio_bindes.mp4  _(168.4MB, msg 138)_
+138. [2025-11-13] #P139 2_davi_braga.mp4  _(205.8MB, msg 139)_
+139. [2025-11-13] #P140 2_geraldo_rufino.mp4  _(359.6MB, msg 140)_
+140. [2025-11-13] #P141 1_Titanium_-_Palestra_Cris.mp4  _(14.1MB, msg 141)_

@@ -22,7 +22,7 @@ O Claude não é uma ferramenta única, é um conjunto de frentes com propósito
 | Frente | Para que serve | Quando usar |
 |---|---|---|
 | **Claude Chat** | Porta de entrada no navegador (claude.ai) | Escrita, análise, pesquisa, brainstorm, respostas rápidas, resumos — tarefas simples do dia a dia |
-| **Claude Code** | Instalado no computador, lê/edita/executa código no projeto real via terminal | Desenvolvimento de software, bugs, refatoração, automação, projetos técnicos complexos |
+| **Claude Code** | Instalado no computador, lê/edita/executa código no projeto real via terminal | Desenvolvimento de software, bugs, refatoração, automação, PROJETOS técnicos complexos |
 | **Claude Cowork** (Projects com memória) | Projetos com memória e instruções persistentes, calibrado para um contexto fixo | Projetos longos, times, contexto compartilhado, documentação — define as regras uma vez e o Claude segue em todas as conversas do projeto |
 | **Agentes (autônomos)** | Executam tarefas complexas sem supervisão humana, chamados por código | Pipelines, automação em volume, integração entre sistemas — ex.: um agente que lê e-mails, classifica leads e atualiza o CRM sozinho |
 
@@ -73,7 +73,7 @@ Fluxo de qualquer interação: **entrada → processamento → saída**.
 - **LLM = Large Language Model.** Treinada durante anos lendo grandes volumes de texto da internet, aprendeu padrões de linguagem (começou em inglês, hoje cobre 60+ idiomas). Não "pensa" como humano — não tem consciência nem opinião própria.
 - **Mecanismo central: previsão do próximo token mais provável**, dado tudo que veio antes (geração em cascata, sem rascunho interno). Em escala de bilhões de exemplos, essa previsão produz respostas coerentes — mas é fundamentalmente um sistema de padrões, não de raciocínio consciente.
 - **Janela de contexto**: o modelo lê tudo de uma vez (não processa cronologicamente a conversa) e não tem memória entre conversas — cada nova conversa começa do zero. O que ele "vê": system prompt + histórico da conversa atual + o prompt enviado agora.
-- **Onde ela erra**: perguntas com pouca cobertura na internet (ex.: ferramentas de nicho como N8N) geram respostas ruins/alucinadas, porque o modelo tem menos exemplos de treino para prever bem. Sempre validar fatos, datas e números específicos.
+- **Onde ela erra**: perguntas com pouca cobertura na internet (ex.: FERRAMENTAS de nicho como N8N) geram respostas ruins/alucinadas, porque o modelo tem menos exemplos de treino para prever bem. Sempre validar fatos, datas e números específicos.
 - **Onde a IA é fraca em geral** (fonte: Mestre do Claude): não conhece seu contexto pessoal/de negócio, não tem memória de longo prazo (só a janela de contexto do prompt atual), não tem experiência prática real, não tem "senso" humano de qualidade/estética. Sem contexto explícito, a resposta tende à média genérica da internet — não ao que você especificamente precisa. É por isso que **dar contexto rico e instruções diretas** é o que separa um resultado mediano de um específico e útil.
 - **Machine Learning na hierarquia da IA** (fonte: Master Class): IA (capacidade geral) → Machine Learning (busca de padrões em dados) → dentro de ML existem modelos tradicionais e redes neurais artificiais → LLM é um tipo especializado de rede neural focado em linguagem natural. Exemplos de LLM: Claude, ChatGPT, Gemini. A Anthropic tem vários modelos (Sonnet, Opus, entre outros) com propósitos diferentes.
 

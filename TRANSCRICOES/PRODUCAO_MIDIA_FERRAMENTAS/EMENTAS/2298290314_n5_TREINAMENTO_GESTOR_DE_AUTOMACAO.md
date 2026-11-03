@@ -1,0 +1,151 @@
+# #n5 TREINAMENTO GESTOR DE AUTOMAÇÃO
+
+- canal_id: `2298290314`
+- videos encontrados: **142**
+- mensagens lidas: 147 (limite 1000)
+- area/subarea: `producao_midia_ferramentas/geral`
+
+## Ementa (ordem cronologica = ordem do curso)
+
+  1. [2025-01-16] #F001 01 - Aula inaugural - By @iAzazelOfc ❤️‍🔥 |  | 01 - INTRODUÇÃO  _(57.9MB, msg 3)_
+  2. [2025-01-16] #F002 02 - Aulas Boas Vindas - By @iAzazelOfc ❤️‍🔥 |  | 01 - INTRODUÇÃO  _(46.9MB, msg 4)_
+  3. [2025-01-16] #F003 01 - MERCADO DE AUTOMAÇÃO EM 2023 - By @iAzazelOfc ❤️‍🔥 |  | 02 - AUTOMAÇÃO  _(40.8MB, msg 5)_
+  4. [2025-01-16] #F004 02 - O PODER DE UMA AUTOMAÇÃO - By @iAzazelOfc ❤️‍🔥 |  | 02 - AUTOMAÇÃO  _(44.8MB, msg 6)_
+  5. [2025-01-16] #F005 03 - COMO REDUZIR CUSTOS COM AUTOMAÇÃO - By @iAzazelOfc ❤️‍🔥 |  | 02 - AUTOMAÇÃO  _(35.3MB, msg 7)_
+  6. [2025-01-16] #F006 04 - O FUTURO DAS AUTOMAÇOES NA GERAÇAO DE LEADS - By @iAzazelOfc ❤️‍🔥 |  | 02 - AUTOMAÇÃO  _(77.0MB, msg 8)_
+  7. [2025-01-16] #F007 05 - OPORTUNIDADE DO MERCADO DE AUTOMAÇÃO - By @iAzazelOfc ❤️‍🔥 |  | 02 - AUTOMAÇÃO  _(35.5MB, msg 9)_
+  8. [2025-01-16] #F008 01 - O QUE É UM GESTOR DE AUTOMAÇÃO E HABILIDADES NECESSÁRIAS - By @iAzazelOfc ❤️‍🔥 |  | 03 - SEJA UM GESTOR DE AUTOMAÇÃO  _(56.9MB, msg 10)_
+  9. [2025-01-16] #F009 02 - NICHOS DE ATUAÇÃO - By @iAzazelOfc ❤️‍🔥 |  | 03 - SEJA UM GESTOR DE AUTOMAÇÃO  _(40.7MB, msg 11)_
+ 10. [2025-01-16] #F010 03 - PRECIFICAÇÃO - By @iAzazelOfc ❤️‍🔥 |  | 03 - SEJA UM GESTOR DE AUTOMAÇÃO  _(50.7MB, msg 12)_
+ 11. [2025-01-16] #F011 04 - MODELO DE CONTRATO (PRESTAÇÃO DE SERVIÇO) - By @iAzazelOfc ❤️‍🔥 |  | 03 - SEJA UM GESTOR DE AUTOMAÇÃO  _(36.8MB, msg 13)_
+ 12. [2025-01-16] #F012 07 - CONDUTA DE PROSPEÇÃO DE NOVOS CLIENTES - By @iAzazelOfc ❤️‍🔥 |  | 03 - SEJA UM GESTOR DE AUTOMAÇÃO  _(49.1MB, msg 14)_
+ 13. [2025-01-16] #F013 01 - INTRODUÇÃO - By @iAzazelOfc ❤️‍🔥 |  | 04 - FUNIL DE VENDAS  _(16.2MB, msg 15)_
+ 14. [2025-01-16] #F014 02 - CONSTRUINDO UM FUNIL DO ABSOLUTO 0 NO FUNNELYTICS - By @iAzazelOfc ❤️‍🔥 |  | 04 - FUNIL DE VENDAS  _(70.9MB, msg 16)_
+ 15. [2025-01-16] #F015 03 - O QUE É UMA VENDA NO DIGITAL E PLATAFORMA DE PAGAMENTOS - By @iAzazelOfc ❤️‍🔥 |  | 04 - FUNIL DE VENDAS  _(58.7MB, msg 17)_
+ 16. [2025-01-16] #F016 04 - O QUE É UM UPSELL, DOWNSELL, CROSS SELL - By @iAzazelOfc ❤️‍🔥 |  | 04 - FUNIL DE VENDAS  _(41.9MB, msg 18)_
+ 17. [2025-01-16] #F017 05 - FUNIL DE PLR - By @iAzazelOfc ❤️‍🔥 |  | 04 - FUNIL DE VENDAS  _(96.7MB, msg 19)_
+ 18. [2025-01-16] #F018 01 - INTRODUÇÃO - By @iAzazelOfc ❤️‍🔥 |  | 05 - PLANEJAMENTO DE REMARKETING  _(40.6MB, msg 20)_
+ 19. [2025-01-16] #F019 02 - PONTOS IMPORTANTES DE COMPRA E RECUPERAÇÃO DE VENDA - By @iAzazelOfc ❤️‍🔥 |  | 05 - PLANEJAMENTO DE REMARKETING  _(33.5MB, msg 21)_
+ 20. [2025-01-16] #F020 03 - OVERVIEW HOTMART - By @iAzazelOfc ❤️‍🔥 |  | 05 - PLANEJAMENTO DE REMARKETING  _(34.5MB, msg 22)_
+ 21. [2025-01-16] #F021 04 - MAPEAMENTO DE COMPRA APROVADA - By @iAzazelOfc ❤️‍🔥 |  | 05 - PLANEJAMENTO DE REMARKETING  _(79.2MB, msg 23)_
+ 22. [2025-01-16] #F022 05 - MAPEAMENTO DE RECUPERAÇÃO DE COMPRA CANCELADA - By @iAzazelOfc ❤️‍🔥 |  | 05 - PLANEJAMENTO DE REMARKETING  _(127.0MB, msg 24)_
+ 23. [2025-01-16] #F023 06 - RECUPERAÇÃO DE CARRINHO ABANDONADO - By @iAzazelOfc ❤️‍🔥 |  | 05 - PLANEJAMENTO DE REMARKETING  _(107.0MB, msg 25)_
+ 24. [2025-01-16] #F024 01 - BEM VINDOS E COMO APROVEITAR O MÁXIMO ESTE TREINAMENTO - By @iAzazelOfc ❤️‍🔥 |  | 06 - INTRODUÇÃO PARA AUTOMAÇÃO DE DIRECT  _(36.4MB, msg 26)_
+ 25. [2025-01-16] #F025 02 - CENTRAL DE NOTIFICAÇÃO DE BUGS E ATUALIZAÇÃO DO INSTAGRAM - By @iAzazelOfc ❤️‍🔥 |  | 06 - INTRODUÇÃO PARA AUTOMAÇÃO DE DIRECT  _(32.1MB, msg 27)_
+ 26. [2025-01-16] #F026 03 - DOCUMENTAÇÃO PARA USO DA API DE AUTOMAÇÃO DO INSTAGRAM-FACEBOOK - By @iAzazelOfc ❤️‍🔥 |  | 06 - INTRODUÇÃO PARA AUTOMAÇÃO DE DIRECT  _(6.1MB, msg 28)_
+ 27. [2025-01-16] #F027 04 - PORQUE EU DEVO APRENDER A CONFIGURAR MEU DIRECT - By @iAzazelOfc ❤️‍🔥 |  | 06 - INTRODUÇÃO PARA AUTOMAÇÃO DE DIRECT  _(13.5MB, msg 29)_
+ 28. [2025-01-16] #F028 01 - CRIANDO SUA CONTA NO FACEBOOK - By @iAzazelOfc ❤️‍🔥 |  | 07 - SETUP INICIAL E NOÇÕES BÁSICAS  _(23.9MB, msg 30)_
+ 29. [2025-01-16] #F029 02 - CRIANDO SUA CONTA NO INSTAGRAM - By @iAzazelOfc ❤️‍🔥 |  | 07 - SETUP INICIAL E NOÇÕES BÁSICAS  _(13.3MB, msg 31)_
+ 30. [2025-01-16] #F030 03 - CONECTANDO SEU INSTAGRAM COM CONTA FACEBOOK BUSINESS - By @iAzazelOfc ❤️‍🔥 |  | 07 - SETUP INICIAL E NOÇÕES BÁSICAS  _(16.3MB, msg 32)_
+ 31. [2025-01-16] #F031 04 - COMO HABILITAR SEU INSTAGRAM PARA AUTOMATIZAR AS MENSAGENS - By @iAzazelOfc ❤️‍🔥 |  | 07 - SETUP INICIAL E NOÇÕES BÁSICAS  _(14.4MB, msg 33)_
+ 32. [2025-01-16] #F032 05 - PROBLEMAS COMUNS - By @iAzazelOfc ❤️‍🔥 |  | 07 - SETUP INICIAL E NOÇÕES BÁSICAS  _(29.2MB, msg 34)_
+ 33. [2025-01-16] #F033 01 - ANÁLISE DA AUTOMAÇÃO - By @iAzazelOfc ❤️‍🔥 |  | 09 - LANÇAMENTO 1.0  _(85.4MB, msg 35)_
+ 34. [2025-01-16] #F034 02 - CAPTAÇÃO DE LEADS VIA MANYCHAT PARTE 1 - By @iAzazelOfc ❤️‍🔥 |  | 09 - LANÇAMENTO 1.0  _(1.3MB, msg 36)_
+ 35. [2025-01-16] #F035 03 - CAPTAÇÃO DE LEADS VIA MANYCHAT PARTE 2 - By @iAzazelOfc ❤️‍🔥 |  | 09 - LANÇAMENTO 1.0  _(44.8MB, msg 37)_
+ 36. [2025-01-16] #F036 04 - COMO INTEGRAR SEU FLUXO COM O ACTIVE CAMPAIGN - By @iAzazelOfc ❤️‍🔥 |  | 09 - LANÇAMENTO 1.0  _(37.3MB, msg 38)_
+ 37. [2025-01-16] #F037 05 - CAPTAÇÃO DE LEADS VIA MANYCHAT PARTE 3 DEVZAPP - ENTREGA PDF - By @iAzazelOfc ❤️‍🔥 |  | 09 - LANÇAMENTO 1.0  _(44.4MB, msg 39)_
+ 38. [2025-01-16] #F038 06 - CAPTAÇÃO DE LEADS - ETAPA FINAL - By @iAzazelOfc ❤️‍🔥 |  | 09 - LANÇAMENTO 1.0  _(19.7MB, msg 40)_
+ 39. [2025-01-16] #F039 07 - CONSIDERAÇÕES FINAIS - MÓDULO DE CAPTAÇÃO DE LEADS - By @iAzazelOfc ❤️‍🔥 |  | 09 - LANÇAMENTO 1.0  _(12.3MB, msg 41)_
+ 40. [2025-01-16] #F040 01 - LISTA DE INSCRITOS - IG PARTE 1 - (ALTERADO SOLICITAÇÃO PARA O LINK DO MESSENGER) - By @iAzazelOfc ❤️‍🔥 |  | 10 - MANYCHAT LISTA DE INSCRITOS IG  _(27.3MB, msg 42)_
+ 41. [2025-01-16] #F041 02 - LISTA DE INSCRITOS - IG PARTE 2 (MODELOS) - By @iAzazelOfc ❤️‍🔥 |  | 10 - MANYCHAT LISTA DE INSCRITOS IG  _(7.0MB, msg 43)_
+ 42. [2025-01-16] #F042 03 - LISTA DE INSCRITOS - IG PARTE 3 (CAPTAÇÃO DE LEADS) - By @iAzazelOfc ❤️‍🔥 |  | 10 - MANYCHAT LISTA DE INSCRITOS IG  _(107.2MB, msg 44)_
+ 43. [2025-01-16] #F043 01 - APLICAÇÃO DO FUNIL E CONFIGURAÇÃO DE FLUXO PARA PLR - PARTE 1 - By @iAzazelOfc ❤️‍🔥 |  | 11 - PLR AUTOMAÇÃO  _(40.3MB, msg 45)_
+ 44. [2025-01-16] #F044 02 - CONFIGURAÇÃO DE FLUXO PARA PLR - PARTE 2 - By @iAzazelOfc ❤️‍🔥 |  | 11 - PLR AUTOMAÇÃO  _(21.9MB, msg 46)_
+ 45. [2025-01-16] #F045 03 - INTEGRAÇAO DEVZAPP - VENDA DO INFOPRODUTO - By @iAzazelOfc ❤️‍🔥 |  | 11 - PLR AUTOMAÇÃO  _(16.2MB, msg 47)_
+ 46. [2025-01-16] #F046 04 - TESTE LAP FINAL E CONSIDERAÇÕES FINAIS - By @iAzazelOfc ❤️‍🔥 |  | 11 - PLR AUTOMAÇÃO  _(8.7MB, msg 48)_
+ 47. [2025-01-16] #F047 01 - COMO REGISTRAR UM NÚMERO PELA API OFICIAL - By @iAzazelOfc ❤️‍🔥 |  | 12 - API OFICIAL WHATSAPP  _(52.9MB, msg 49)_
+ 48. [2025-01-16] #F048 02 - API OFICIAL - INTRODUÇÃO - By @iAzazelOfc ❤️‍🔥 |  | 12 - API OFICIAL WHATSAPP  _(5.7MB, msg 50)_
+ 49. [2025-01-16] #F049 03 - API OFICIAL - COMO CRIAR UM MODELO DE MENSAGEM - By @iAzazelOfc ❤️‍🔥 |  | 12 - API OFICIAL WHATSAPP  _(13.6MB, msg 51)_
+ 50. [2025-01-16] #F050 04 - API OFICIAL - IMPORTAR LEADS PARA DISPARO EM MASSA - By @iAzazelOfc ❤️‍🔥 |  | 12 - API OFICIAL WHATSAPP  _(47.2MB, msg 52)_
+ 51. [2025-01-16] #F051 05 - API OFICIAL - COMO REALIZAR UM DISPARO EM MASSA UTILIZANDO O MANYCHAT - By @iAzazelOfc ❤️‍🔥 |  | 12 - API OFICIAL WHATSAPP  _(23.6MB, msg 53)_
+ 52. [2025-01-16] #F052 06 - API OFICIAL - PONTOS IMPORTANTES E REGRAS DE DISPARO EM MASSA - By @iAzazelOfc ❤️‍🔥 |  | 12 - API OFICIAL WHATSAPP  _(13.0MB, msg 54)_
+ 53. [2025-01-16] #F053 01 - INTRODUÇÃO BÔNUS - By @iAzazelOfc ❤️‍🔥 |  | 13 - RENDA EXTRA COM PLATAFORMA MANYCHAT  _(9.7MB, msg 55)_
+ 54. [2025-01-16] #F054 02 - PROSPECÇÃO ATIVA DE NOVOS CLIENTES - By @iAzazelOfc ❤️‍🔥 |  | 13 - RENDA EXTRA COM PLATAFORMA MANYCHAT  _(31.2MB, msg 56)_
+ 55. [2025-01-16] #F055 03 - AGÊNCIA MANYCHAT - [TEMPORARIAMENTE PROGRAMA FOI DESATIVADO] - By @iAzazelOfc ❤️‍🔥 |  | 13 - RENDA EXTRA COM PLATAFORMA MANYCHAT  _(32.9MB, msg 57)_
+ 56. [2025-01-16] #F056 04 - HABILITAR CHAT DE SUPORTE MANYCHAT - By @iAzazelOfc ❤️‍🔥 |  | 13 - RENDA EXTRA COM PLATAFORMA MANYCHAT  _(5.7MB, msg 58)_
+ 57. [2025-01-16] #F057 05 - COMO SE TORNAR AFILIADO DA PLATAFORMA - By @iAzazelOfc ❤️‍🔥 |  | 13 - RENDA EXTRA COM PLATAFORMA MANYCHAT  _(20.9MB, msg 59)_
+ 58. [2025-01-16] #F058 06 - CANAL DE ENSINO NO YOUTUBE - By @iAzazelOfc ❤️‍🔥 |  | 13 - RENDA EXTRA COM PLATAFORMA MANYCHAT  _(57.5MB, msg 60)_
+ 59. [2025-01-16] #F059 01 - INTRODUÇÃO - By @iAzazelOfc ❤️‍🔥 |  | 14 - ACTIVE CAMPAIGN  _(17.0MB, msg 61)_
+ 60. [2025-01-16] #F060 02 - CRIANDO CONTA NO ACTIVE CAMPAIGN - By @iAzazelOfc ❤️‍🔥 |  | 14 - ACTIVE CAMPAIGN  _(8.4MB, msg 62)_
+ 61. [2025-01-16] #F061 03 - COMO CRIAR UMA LISTA - By @iAzazelOfc ❤️‍🔥 |  | 14 - ACTIVE CAMPAIGN  _(15.1MB, msg 63)_
+ 62. [2025-01-16] #F062 04 - COMO CRIAR UMA CAMPANHA - By @iAzazelOfc ❤️‍🔥 |  | 14 - ACTIVE CAMPAIGN  _(23.5MB, msg 64)_
+ 63. [2025-01-16] #F063 05 - CONECTAR ACTIVE NO MANYCHAT - By @iAzazelOfc ❤️‍🔥 |  | 14 - ACTIVE CAMPAIGN  _(29.4MB, msg 65)_
+ 64. [2025-01-16] #F064 06 - CRIAR UMA AUTOMAÇÃO E ADICIONAR UMA TAG NO ACTIVE - By @iAzazelOfc ❤️‍🔥 |  | 14 - ACTIVE CAMPAIGN  _(27.5MB, msg 66)_
+ 65. [2025-01-16] #F065 07 - CRIAR UM PUBLICO PERSONALIZADO - By @iAzazelOfc ❤️‍🔥 |  | 14 - ACTIVE CAMPAIGN  _(39.7MB, msg 67)_
+ 66. [2025-01-16] #F066 08 - INTEGRAÇÃO ACTIVE CAMPAING - By @iAzazelOfc ❤️‍🔥 |  | 14 - ACTIVE CAMPAIGN  _(20.5MB, msg 68)_
+ 67. [2025-01-16] #F067 AULA INICIAL - By @iAzazelOfc ❤️‍🔥 |  | 15 - API OFICIAL WHATSAPP - ABERTURA  _(156.5MB, msg 69)_
+ 68. [2025-01-16] #F068 01 - OVERVIEW DEVZAPP - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(30.6MB, msg 70)_
+ 69. [2025-01-16] #F069 02 - COMO DESENVOLVER UM LANÇAMENTO METEÓRICO E PLANEJAMENTO DE LANÇAMENTO - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(181.1MB, msg 71)_
+ 70. [2025-01-16] #F070 04 - CONECTAR NÚMERO - GERENCIAMENTO DE GRUPOS - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(12.0MB, msg 72)_
+ 71. [2025-01-16] #F071 05 - PASSO A PASSO COMO CONFIGURAR NOVOS GRUPOS - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(25.7MB, msg 73)_
+ 72. [2025-01-16] #F072 06 - BLACKLISTED, IMPORTAÇÃO, ATUALIZAÇÃO,DELETAR E PÁGINA DE LEADS - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(19.7MB, msg 74)_
+ 73. [2025-01-16] #F073 07 - CONFIGURANDO COMO GERAR O @ NOS GRUPOS (NOTIFICAÇÃO) - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(40.0MB, msg 75)_
+ 74. [2025-01-16] #F074 08 - MENSAGEM DE ENTRADA E SAÍDA DE GRUPOS AUTOMATICA - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(33.2MB, msg 76)_
+ 75. [2025-01-16] #F075 09 - SISTEMA DE DISTRIBUIÇÃO DE NÚMERO E DISPARO DE MENSAGENS - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(11.4MB, msg 77)_
+ 76. [2025-01-16] #F076 10 - FUNIL DE MENSAGENS - WHATSAPP - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(19.0MB, msg 78)_
+ 77. [2025-01-16] #F077 11 - COMO CRIAR UMA MENSAGEM E CONECTAR EM UM FUNIL - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(62.9MB, msg 79)_
+ 78. [2025-01-16] #F078 12 - FUNIL DE TEXTO, IMAGEM E ÁUDIO - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(81.4MB, msg 80)_
+ 79. [2025-01-16] #F079 13 - DISPARO EM MASSA DE UM FUNIL NO WHATSAPP - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(40.3MB, msg 81)_
+ 80. [2025-01-16] #F080 14 - FAKECALL E MENSAGEM DE ÁUDIO - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(21.9MB, msg 82)_
+ 81. [2025-01-16] #F081 15 - NOÇÕES DO SISTEMA DE FUNIL - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(53.9MB, msg 83)_
+ 82. [2025-01-16] #F082 16 - COMO REMOVER UM LEAD DO SEU FUNIL - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(23.4MB, msg 84)_
+ 83. [2025-01-16] #F083 17 - CONECTAR FUNIL COM EMAIL MARKETING BUILDERALL - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(39.7MB, msg 85)_
+ 84. [2025-01-16] #F084 18 - CONECTAR FUNIL COM EMAIL MARKETING INFUSION(KEAP) - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(29.7MB, msg 86)_
+ 85. [2025-01-16] #F085 19 - O QUE É UM SISTEMA DE URA, SMS E LIGAÇÃO - By @iAzazelOfc ❤️‍🔥 |  | 21 - DEVZAPP  _(33.5MB, msg 87)_
+ 86. [2025-01-16] #F086 01 - INTRODUÇÃO E COMO CRIAR UMA CONTA NO CLOUDNARY - By @iAzazelOfc ❤️‍🔥 |  | 22 - CLOUDINARY  _(19.2MB, msg 88)_
+ 87. [2025-01-16] #F087 02 - COMO EDITAR UM CERTIFICADO NO CANVAS - By @iAzazelOfc ❤️‍🔥 |  | 22 - CLOUDINARY  _(34.6MB, msg 89)_
+ 88. [2025-01-16] #F088 03 - COMO AJUSTAR O CERTIFICADO AUTOMÁTICO NO CLOUDNARY - By @iAzazelOfc ❤️‍🔥 |  | 22 - CLOUDINARY  _(36.6MB, msg 90)_
+ 89. [2025-01-16] #F089 04 - COMO DESENVOLVER UM FUNIL E ENVIAR O CERTIFICADO AUTOMÁTICO VIA WHATSAPP - By @iAzazelOfc ❤️‍🔥 |  | 22 - CLOUDINARY  _(79.8MB, msg 91)_
+ 90. [2025-01-16] #F090 05 - COMO DISPARAR UM CERTIFICADO-IMAGEM AUTOMÁTICA EM MASSA PELO WHATSAPP - By @iAzazelOfc ❤️‍🔥 |  | 22 - CLOUDINARY  _(40.7MB, msg 92)_
+ 91. [2025-01-16] #F091 06 - FLUXO DE CERTIFICADO COM MANYCHAT E VALIDAÇÃO - By @iAzazelOfc ❤️‍🔥 |  | 22 - CLOUDINARY  _(121.8MB, msg 93)_
+ 92. [2025-01-16] #F092 07 - HACK EXCLUSIVO PARA GERAÇÃO DE CERTIFICADO - By @iAzazelOfc ❤️‍🔥 |  | 22 - CLOUDINARY  _(31.7MB, msg 94)_
+ 93. [2025-01-16] #F093 08-  COMO GERAR UMA PLANILHA COM OS LEADS QUE SOLICITARAM CERTIFICADO - By @iAzazelOfc ❤️‍🔥 |  | 22 - CLOUDINARY  _(29.9MB, msg 95)_
+ 94. [2025-01-16] #F094 09 - AULA FINAL (GERAÇÃO DE CERTIFICADO) - By @iAzazelOfc ❤️‍🔥 |  | 22 - CLOUDINARY  _(28.4MB, msg 96)_
+ 95. [2025-01-16] #F095 01 - AULA 01 - BOAS VINDAS - By @iAzazelOfc ❤️‍🔥 |  | 23 - TRAFEGO PAGO - FACEBOOK ADS  _(29.2MB, msg 97)_
+ 96. [2025-01-16] #F096 02 - AULA 02 - CRIANDO FAN PAGE - By @iAzazelOfc ❤️‍🔥 |  | 23 - TRAFEGO PAGO - FACEBOOK ADS  _(8.2MB, msg 98)_
+ 97. [2025-01-16] #F097 03 -AULA 03 - CRIANDO E CONFIGURANDO SUA BM - By @iAzazelOfc ❤️‍🔥 |  | 23 - TRAFEGO PAGO - FACEBOOK ADS  _(17.0MB, msg 99)_
+ 98. [2025-01-16] #F098 04 - AULA 04 - CRIANDO E CONFIGURANDO CONTA DE ANÚNCIO - By @iAzazelOfc ❤️‍🔥 |  | 23 - TRAFEGO PAGO - FACEBOOK ADS  _(48.0MB, msg 100)_
+ 99. [2025-01-16] #F099 05 - AULA 5 - PUBLICO PERSONALIZADO - By @iAzazelOfc ❤️‍🔥 |  | 23 - TRAFEGO PAGO - FACEBOOK ADS  _(86.9MB, msg 101)_
+100. [2025-01-16] #F100 06 - AULA 6 - PÚBLICOS SEMELHANTES - By @iAzazelOfc ❤️‍🔥 |  | 23 - TRAFEGO PAGO - FACEBOOK ADS  _(85.6MB, msg 102)_
+101. [2025-01-16] #F101 07 - AULA 7 - PÚBLICO DE INTERESSE - By @iAzazelOfc ❤️‍🔥 |  | 23 - TRAFEGO PAGO - FACEBOOK ADS  _(72.6MB, msg 103)_
+102. [2025-01-16] #F102 08 - AULA 8 - PÚBLICOS DE GEOLOALIZAÇÃO - By @iAzazelOfc ❤️‍🔥 |  | 23 - TRAFEGO PAGO - FACEBOOK ADS  _(17.6MB, msg 104)_
+103. [2025-01-16] #F103 09 - AULA 9 - PÚBLICO DADOS DEMOGRÁFICOS E COMPORTAMENTOS - By @iAzazelOfc ❤️‍🔥 |  | 23 - TRAFEGO PAGO - FACEBOOK ADS  _(10.2MB, msg 105)_
+104. [2025-01-16] #F104 AULA 1 - By @iAzazelOfc ❤️‍🔥 |  | 24 - GESTÃO DE PROJETOS  _(9.6MB, msg 106)_
+105. [2025-01-16] #F105 AULA 2 - By @iAzazelOfc ❤️‍🔥 |  | 24 - GESTÃO DE PROJETOS  _(18.5MB, msg 107)_
+106. [2025-01-16] #F106 AULA 3 - By @iAzazelOfc ❤️‍🔥 |  | 24 - GESTÃO DE PROJETOS  _(15.7MB, msg 108)_
+107. [2025-01-16] #F107 AULA 4 - By @iAzazelOfc ❤️‍🔥 |  | 24 - GESTÃO DE PROJETOS  _(9.8MB, msg 109)_
+108. [2025-01-16] #F108 AULA 5 - By @iAzazelOfc ❤️‍🔥 |  | 24 - GESTÃO DE PROJETOS  _(21.2MB, msg 110)_
+109. [2025-01-16] #F109 AULA 6 - By @iAzazelOfc ❤️‍🔥 |  | 24 - GESTÃO DE PROJETOS  _(3.4MB, msg 111)_
+110. [2025-01-16] #F110 Aula 01 - Visão geral da estratégia - By @iAzazelOfc ❤️‍🔥 |  | 25 - TIK TOK DARK  _(127.4MB, msg 112)_
+111. [2025-01-16] #F111 Aula 02 - Funil de vendas tiktok dark - By @iAzazelOfc ❤️‍🔥 |  | 25 - TIK TOK DARK  _(196.2MB, msg 113)_
+112. [2025-01-16] #F112 Aula 03 - Pontos importantes para o crescimento - By @iAzazelOfc ❤️‍🔥 |  | 25 - TIK TOK DARK  _(26.0MB, msg 114)_
+113. [2025-01-16] #F113 Aula 04 - Estruturando sua conta - By @iAzazelOfc ❤️‍🔥 |  | 25 - TIK TOK DARK  _(29.2MB, msg 115)_
+114. [2025-01-16] #F114 Aula 05 - Múltiplos links na biografia - By @iAzazelOfc ❤️‍🔥 |  | 25 - TIK TOK DARK  _(6.4MB, msg 116)_
+115. [2025-01-16] #F115 Aula 06 - Como funciona o algoritmo do tiktok - By @iAzazelOfc ❤️‍🔥 |  | 25 - TIK TOK DARK  _(27.3MB, msg 117)_
+116. [2025-01-16] #F116 Aula 07 - Fórmula viral - By @iAzazelOfc ❤️‍🔥 |  | 25 - TIK TOK DARK  _(48.3MB, msg 118)_
+117. [2025-01-16] #F117 Aula 08 - Modelo de vídeo viral - By @iAzazelOfc ❤️‍🔥 |  | 25 - TIK TOK DARK  _(79.0MB, msg 119)_
+118. [2025-01-16] #F118 Aula 09 - Criando seu vídeo viral - By @iAzazelOfc ❤️‍🔥 |  | 25 - TIK TOK DARK  _(74.8MB, msg 120)_
+119. [2025-01-16] #F119 Aula 10 - Editando seu vídeo viral - By @iAzazelOfc ❤️‍🔥 |  | 25 - TIK TOK DARK  _(41.6MB, msg 121)_
+120. [2025-01-16] #F120 Aula 11 - Publicando seu vídeo viral - By @iAzazelOfc ❤️‍🔥 |  | 25 - TIK TOK DARK  _(71.4MB, msg 122)_
+121. [2025-01-16] #F121 Aula 12 - Potencializando seu resultado com conta dark - By @iAzazelOfc ❤️‍🔥 |  | 25 - TIK TOK DARK  _(24.7MB, msg 123)_
+122. [2025-01-16] #F122 AULA 1 - Como criar os containers server e web no tagmaneger - By @iAzazelOfc ❤️‍🔥 |  | 26 - API E TRAQUEAMENTO  _(8.1MB, msg 124)_
+123. [2025-01-16] #F123 AULA 2 - Como criar e conectar a conta da Stape.io com o container server - By @iAzazelOfc ❤️‍🔥 |  | 26 - API E TRAQUEAMENTO  _(35.4MB, msg 125)_
+124. [2025-01-16] #F124 AULA 3- Como conectar o container web com seu site - By @iAzazelOfc ❤️‍🔥 |  | 26 - API E TRAQUEAMENTO  _(14.1MB, msg 126)_
+125. [2025-01-16] #F125 AULA 4 - Criação das tags FB PAGEVIEW e FB VIEWCONTENT do lado web - PARTE 2 - By @iAzazelOfc ❤️‍🔥 |  | 26 - API E TRAQUEAMENTO  _(14.5MB, msg 127)_
+126. [2025-01-16] #F126 AULA 4 - Preparando o container web (variaveis e modelos) - PARTE 1 - By @iAzazelOfc ❤️‍🔥 |  | 26 - API E TRAQUEAMENTO  _(28.0MB, msg 128)_
+127. [2025-01-16] #F127 AULA 5 - Criação das tags GAds rmkt e Vinculador de converões do lado web - By @iAzazelOfc ❤️‍🔥 |  | 26 - API E TRAQUEAMENTO  _(9.5MB, msg 129)_
+128. [2025-01-16] #F128 AULA 6 - Criação das tags GA4 PAGEVIEW e GA4 VIEWCONTENT do lado web - By @iAzazelOfc ❤️‍🔥 |  | 26 - API E TRAQUEAMENTO  _(30.1MB, msg 130)_
+129. [2025-01-16] #F129 AULA 7 - Criação das tags GA4 PAGEVIEW, GA4 VIEWCONTENT,FB PAGEVIEW E FB VIEWCONTENT PARTE 2 - By @iAzazelOfc ❤️‍🔥 |  | 26 - API E TRAQUEAMENTO  _(72.8MB, msg 131)_
+130. [2025-01-16] #F130 AULA 7 - Preparando o container server (variaveis e modelos) -PARTE 1 - By @iAzazelOfc ❤️‍🔥 |  | 26 - API E TRAQUEAMENTO  _(20.6MB, msg 132)_
+131. [2025-01-16] #F131 01 - ENCONTRO 01-06-2023 - By @iAzazelOfc ❤️‍🔥 |  | 27 - ENCONTROS AO VIVO  _(299.5MB, msg 133)_
+132. [2025-01-16] #F132 02 - ENCONTRO 06-06-2023 - By @iAzazelOfc ❤️‍🔥 |  | 27 - ENCONTROS AO VIVO  _(226.3MB, msg 134)_
+133. [2025-01-16] #F133 03 - ENCONTRO 22-06-2023 - By @iAzazelOfc ❤️‍🔥 |  | 27 - ENCONTROS AO VIVO  _(115.9MB, msg 135)_
+134. [2025-01-16] #F134 04 - ENCONTRO 09-05-2023 - By @iAzazelOfc ❤️‍🔥 |  | 27 - ENCONTROS AO VIVO  _(302.4MB, msg 136)_
+135. [2025-01-16] #F135 05 - ENCONTRO 30-11-2023 - By @iAzazelOfc ❤️‍🔥 |  | 27 - ENCONTROS AO VIVO  _(554.0MB, msg 137)_
+136. [2025-01-16] #F136 06 - ENCONTRO 04-12-2023 - By @iAzazelOfc ❤️‍🔥 |  | 27 - ENCONTROS AO VIVO  _(243.1MB, msg 138)_
+137. [2025-01-16] #F137 07 - ENCONTRO 04-01-2024 - By @iAzazelOfc ❤️‍🔥 |  | 27 - ENCONTROS AO VIVO  _(424.3MB, msg 139)_
+138. [2025-01-16] #F138 08 - ENCONTRO 09-03-2023 - By @iAzazelOfc ❤️‍🔥 |  | 27 - ENCONTROS AO VIVO  _(358.8MB, msg 140)_
+139. [2025-01-16] #F139 09 - AULA 11-03-2024 - WHATSAPP FLOW - By @iAzazelOfc ❤️‍🔥 |  | 27 - ENCONTROS AO VIVO  _(385.3MB, msg 141)_
+140. [2025-01-16] #F140 10 - AULA 13-03-2024 - By @iAzazelOfc ❤️‍🔥 |  | 27 - ENCONTROS AO VIVO  _(134.8MB, msg 142)_
+141. [2025-01-16] #F141 11 - INTEGRAÇÃO WA FLOW COM BOTCONVERSA - By @iAzazelOfc ❤️‍🔥 |  | 27 - ENCONTROS AO VIVO  _(62.4MB, msg 143)_
+142. [2025-01-16] #F142 12 - ATUALIZAÇÃO WHATSAPP - DISPARO EM MASSA MARKETING - By @iAzazelOfc ❤️‍🔥 |  | 27 - ENCONTROS AO VIVO  _(341.3MB, msg 144)_

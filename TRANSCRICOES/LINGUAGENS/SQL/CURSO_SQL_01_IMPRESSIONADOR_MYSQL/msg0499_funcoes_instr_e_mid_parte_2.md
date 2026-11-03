@@ -1,0 +1,17 @@
+# Funções INSTR e MID (Parte 2)
+
+- **curso:** I — canal `2144844308`
+- **msg_id:** `499`
+- **capitulo no curso:** 39
+- **modulos da grade que este video alimenta:** [4]
+- **origem:** transcrito por 36_transcrever_modulos.py
+- **transcrito em:** 2026-10-05 22:41
+
+> Texto original da mensagem: #F497 ext1
+
+39. [MySQL] Funções de Texto e Data no MySQL
+=8. Funções INSTR e MID (Parte 2)
+
+---
+
+Opa! Então, nessa aula, a gente vai ver mais um exemplo de como combinar as funções em S-T-R de mídia. Na verdade, a gente vai fazer um exemplo aqui na nossa tabela, ali do banco de dados, para ver um exemplo mais prático. Na verdade, eu já trouxe a solução a essa questão aqui. Está pedindo o seguinte, utilize as funções em S-T-R de mídia para retornar o idade de todos os e-mails da tabela clientes. Pelo exemplo que a gente fez na aula anterior, você já sabia fazer. Então, se você quiser, eu recomendo fortemente você ler uma pausa, tenta praticar aí, tenta fazer. Eu, inclusive, recomendo que você sempre, sempre que a gente tiver nesses momentos, assim, de exemplos, dá um pausa e tenta fazendo, sozinho. Que assim, você consegue praticar. Beleza, então vamos lá. Eu já trouxe aqui para a gente não perder tempo, porque o exemplo é muito semelhante, só que ele vai ser mais prático, voltado ali para uma situação prática. Então, eu já trouxe aqui a nossa solução. Primeiro, esse primeiro código aqui, ele vai identificar qual é a posição da rouba na coluna de e-mail que a gente tem lá na tabela de clientes. Toda só. Eu vou fazer um e-mail, vírgula, esse em S-T-R, para a gente ver, vai resultar. Então, contra o Enter, e aí olha só. A posição do a-ruba aqui no nosso, na nossa coluna de e-mail para cada e-mail vai estar disponível aqui. A posição da rouba vai ser 8, aqui vai ser 10, aqui vai ser 11, aqui vai ser 7, e assim vai. Essa posição variável do a-ruba vai ser muito útil para a gente conseguir descobrir o id de todos os e-mail, que formam bem automática, seguindo a lógica do que a gente viu na aula passada. Então, a solução que a gente vai querer vai ser essa daqui, eu vou dar um selecte e-mail. E para descobrir o id desses e-mail, eu vou usar omit na coluna de e-mail. Se eu quero fazer o id, eu vou começar na posição I e a quantidade caracteres, vai ser aquela mesma lógica, a posição do a-ruba, menos um. Só que repara a diferença. Lá no exercício anterior, eu tinha usado a variável aqui, eu já aproveitei essa variável que criei para colocar aqui, mas daria no mesmo seu pegasse este código aqui e jogar-se aqui. O pariu o trabalho de criar uma variável, então poderia fazer dessa forma, a gente não fez mais poderia. Então, é assim que está aqui nessa solução, mid na coluna de e-mail, eu quero começar na posição I e a quantidade caracteres vai ser a posição da roba, menos um. Só que vai dar exatamente o que eu preciso. Contro-enter e a gente vai ter lá como resultado, ois e-dês variáveis. Então, olha que legal, para que com duas funções combinares, a gente conseguiu fazer ali uma extração, uma manipulação de textos bem amassada. Perfeito? Então, isso aqui é muito comum, a gente utilizar essas duas funções combinadas, a função em str e a função mid, ela vai ser muito útil em vários casos. Perfeito? Então, isso foi mais um exemplo de como utilizar as funções em str mid, combinadas. Tá bom? Então, espero que tenha ficado claro se tiver qualquer dúvida deixe aqui embaixo na área de suporte que a equipe vai conseguir ajudar, beleza? Um grande abraço

@@ -1,7 +1,7 @@
 # Avaliação — Linguagens / Excel (etapa 1.2)
 
 > Gerada em 2026-09-02 a partir das ementas de `34_ementa_subarea.py`.
-> Etapa 1.2 do contrato (`areas.yaml > contrato_unificacao`): duplicidade + qualidade, **antes**
+> Etapa 1.2 do CONTRATO (`areas.yaml > contrato_unificacao`): duplicidade + qualidade, **antes**
 > de transcrever. Próximo passo é a `GRADE_excel.md` (etapa 1.3).
 
 **769 vídeos em 4 cursos.** Nenhum canal foi truncado — os 4 foram lidos por completo.
@@ -65,7 +65,7 @@ inquestionável.**
 ### 1.2 — `1914583658` "Curso Completo de Excel" — 209 vídeos, 17 capítulos
 
 Estrutura **projeto-orientada**, o oposto do Impressionador. Onde o Impressionador ensina função
-por função em blocos temáticos, este constrói 5 projetos completos ponta a ponta:
+por função em blocos temáticos, este constrói 5 PROJETOS completos ponta a ponta:
 
 | Cap | Nome | Vídeos |
 |---|---|---|
@@ -88,7 +88,7 @@ por função em blocos temáticos, este constrói 5 projetos completos ponta a p
 | 17 | **Projeto** — Gestão de investimentos em ações e FIIs | 18 |
 
 **91 dos 208 vídeos (44%) são projeto aplicado.** Isso é exatamente a matéria-prima dos
-"exemplos aplicados" que o contrato manda preservar por subtópico.
+"exemplos aplicados" que o CONTRATO manda preservar por subtópico.
 
 ⚠️ **1 vídeo a excluir:** o item #209 do canal não é aula — é **anúncio pago** ("HOJE OU NUNCA!
 Ative o DevShare Premium com 45% de desconto", 18.5MB, postado em 2025-11-14, dois anos depois
@@ -183,7 +183,7 @@ diferente"):
 - **Impressionador:** Funções Financeiras (16v) · Novas Funções Excel (23v) · Truques e
   Ferramentas (12v) · Atalhos como capítulo próprio (12v) · Ferramentas de Dados (23v) ·
   Power Query (21v) e Power Pivot (16v) — ver §4
-- **Curso Completo:** os 5 projetos aplicados end-to-end (91v), com destaque para Fluxo de Caixa
+- **Curso Completo:** os 5 PROJETOS aplicados end-to-end (91v), com destaque para Fluxo de Caixa
   (35v) · minigráficos (sparklines) · Perfil do Cliente · Gestão de investimentos
 - **João Paulo:** Projeto 8020 (22 sub-aulas) · Colar Especial destrinchado (2 aulas) · Definição
   de Nomes · Subtotal e Agrupar · Filtro Avançado e Classificação Avançada

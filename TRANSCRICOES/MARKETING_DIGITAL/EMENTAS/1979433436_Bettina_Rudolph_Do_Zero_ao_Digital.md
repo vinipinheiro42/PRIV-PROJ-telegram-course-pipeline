@@ -1,0 +1,169 @@
+# Bettina_Rudolph_Do_Zero_ao_Digital
+
+- canal_id: `1979433436`
+- videos encontrados: **160**
+- mensagens lidas: 178 (limite 1000)
+- area/subarea: `marketing_digital/geral`
+
+## Ementa (ordem cronologica = ordem do curso)
+
+  1. [2023-07-22] #F0  ELITEDOSCURSOS_COM_Aula_01_Boas_Vindas_À_Sua_Nova_Vida  _(179.7MB, msg 2)_
+  2. [2023-07-22] #F1  ELITEDOSCURSOS_COM_Aula_02_Como_O_Zd_Vai_Funcionar  _(82.0MB, msg 3)_
+  3. [2023-07-22] #F2  ELITEDOSCURSOS_COM_Aula_03_Como_Você_Vai_Ganhar_Dinheiro_Na_Internet  _(334.0MB, msg 4)_
+  4. [2023-07-22] #F3  ELITEDOSCURSOS_COM_Aula_04_Afinal_O_Que_É_Marketing  _(257.2MB, msg 5)_
+  5. [2023-07-22] #F4  ELITEDOSCURSOS_COM_Aula_05_Do_Zero_À_Escala_Na_Internet  _(309.0MB, msg 6)_
+  6. [2023-07-22] #F5  ELITEDOSCURSOS_COM_Aula_06_Resumo_Como_Aplicar_Tudo_Que_Vimos_Até_Aqui  _(59.7MB, msg 7)_
+  7. [2023-07-22] #F6  ELITEDOSCURSOS_COM_aula_Bônus_Recuperando_O_Investimento_No_Zd_Em_4_Simples_Stories  _(213.6MB, msg 8)_
+  8. [2023-07-22] #F7  ELITEDOSCURSOS_COM_Aula_01_O_Alinhamento_Dos_Astros  _(394.5MB, msg 9)_
+  9. [2023-07-22] #F8  ELITEDOSCURSOS_COM_Aula_02_Seu_Potencial_Cliente  _(569.9MB, msg 10)_
+ 10. [2023-07-22] #F9  ELITEDOSCURSOS_COM_Aula_03_Sua_Promessa  _(154.4MB, msg 11)_
+ 11. [2023-07-22] #F10  ELITEDOSCURSOS_COM_Aula_04_Seu_Infoproduto  _(266.7MB, msg 12)_
+ 12. [2023-07-22] #F11  ELITEDOSCURSOS_COM_Aula_05_Nomeando_Seu_Infoproduto  _(138.0MB, msg 13)_
+ 13. [2023-07-22] #F12  ELITEDOSCURSOS_COM_Aula_06_Precificando_Seu_Produto  _(471.7MB, msg 14)_
+ 14. [2023-07-22] #F13  ELITEDOSCURSOS_COM_Aula_07_Resumo_Como_Aplicar_Tudo_Que_Vimos_Até_Aqui  _(145.6MB, msg 15)_
+ 15. [2023-07-22] #F14  ELITEDOSCURSOS_COM_Aula_01_Os_10_Mandamentos_Do_Vendedor_Nato  _(410.7MB, msg 16)_
+ 16. [2023-07-22] #F15  ELITEDOSCURSOS_COM_Aula_02_Mão_Na_Massa_Autoavaliação_Plano_Prático  _(103.1MB, msg 17)_
+ 17. [2023-07-22] #F16  ELITEDOSCURSOS_COM_Aula_03_Níveis_De_Consciência  _(306.9MB, msg 18)_
+ 18. [2023-07-22] #F17  ELITEDOSCURSOS_COM_Aula_04_Prazer_Funil  _(276.7MB, msg 19)_
+ 19. [2023-07-22] #F18  ELITEDOSCURSOS_COM_Aula_05_Resumo_Como_Aplicar_Tudo_Que_Vimos_Até_Aqui  _(196.3MB, msg 20)_
+ 20. [2023-07-22] #F19  ELITEDOSCURSOS_COM_2_1_Mandamentos  _(248.1MB, msg 21)_
+ 21. [2023-07-22] #F20  ELITEDOSCURSOS_COM_2_2_Mandamentos  _(207.2MB, msg 22)_
+ 22. [2023-07-22] #F21  ELITEDOSCURSOS_COM_2_3_Mandamentos  _(299.6MB, msg 23)_
+ 23. [2023-07-22] #F22  ELITEDOSCURSOS_COM_2_4_Mandamentos  _(167.1MB, msg 24)_
+ 24. [2023-07-22] #F23  ELITEDOSCURSOS_COM_2_5_Mandamentos  _(67.3MB, msg 25)_
+ 25. [2023-07-22] #F24  ELITEDOSCURSOS_COM_2_6_Mandamentos  _(84.6MB, msg 26)_
+ 26. [2023-07-22] #F25  ELITEDOSCURSOS_COM_2_7_Mandamentos  _(354.4MB, msg 27)_
+ 27. [2023-07-22] #F26  ELITEDOSCURSOS_COM_2_8_Mandamentos  _(158.5MB, msg 28)_
+ 28. [2023-07-22] #F27  ELITEDOSCURSOS_COM_2_9_Mandamentos  _(119.8MB, msg 29)_
+ 29. [2023-07-22] #F28  ELITEDOSCURSOS_COM_2_10_Mandamentos  _(27.2MB, msg 30)_
+ 30. [2023-07-22] #F29  ELITEDOSCURSOS_COM_2_Inimigo_em_Comum  _(21.7MB, msg 31)_
+ 31. [2023-07-22] #F30  ELITEDOSCURSOS_COM_Aula_01_Os_11_Principais_Gatilhos_Mentais_Da_História  _(39.9MB, msg 32)_
+ 32. [2023-07-22] #F31  ELITEDOSCURSOS_COM_Aula_03_Escassez  _(22.8MB, msg 33)_
+ 33. [2023-07-22] #F32  ELITEDOSCURSOS_COM_Aula_04_Urgência  _(20.6MB, msg 34)_
+ 34. [2023-07-22] #F33  ELITEDOSCURSOS_COM_Aula_05_Novidade  _(17.6MB, msg 35)_
+ 35. [2023-07-22] #F34  ELITEDOSCURSOS_COM_Aula_06_Prova_Social  _(50.1MB, msg 36)_
+ 36. [2023-07-22] #F35  ELITEDOSCURSOS_COM_Aula_07_Autoridade  _(30.2MB, msg 37)_
+ 37. [2023-07-22] #F36  ELITEDOSCURSOS_COM_Aula_08_Reciprocidade  _(30.9MB, msg 38)_
+ 38. [2023-07-22] #F37  ELITEDOSCURSOS_COM_Aula_09_Os_Porques  _(19.6MB, msg 39)_
+ 39. [2023-07-22] #F38  ELITEDOSCURSOS_COM_Aula_10_Antecipação  _(13.2MB, msg 40)_
+ 40. [2023-07-22] #F39  ELITEDOSCURSOS_COM_Aula_11_Especificidade  _(16.4MB, msg 41)_
+ 41. [2023-07-22] #F40  ELITEDOSCURSOS_COM_Aula_12_Curiosidade  _(13.5MB, msg 42)_
+ 42. [2023-07-22] #F41  ELITEDOSCURSOS_COM_Aula_01_Copywriting_Enriqueça_Escrevendo_Textos  _(242.7MB, msg 43)_
+ 43. [2023-07-22] #F42  ELITEDOSCURSOS_COM_Aula_04_Mão_Na_Massa_O_Copy_Vencedor  _(333.9MB, msg 44)_
+ 44. [2023-07-22] #F43  ELITEDOSCURSOS_COM_Aula_05_Bigidea_A_Espinha_Dorsal_Por_Trás_Dos_Milhões_No_Digital  _(297.6MB, msg 45)_
+ 45. [2023-07-22] #F44  ELITEDOSCURSOS_COM_Aula_06_Tres_Regras_Para_A_Headline_Matadora  _(328.9MB, msg 46)_
+ 46. [2023-07-22] #F45  ELITEDOSCURSOS_COM_Aula_07_As_6_Formas_Mais_Fáceis_De_Começar_Qualquer  _(341.2MB, msg 47)_
+ 47. [2023-07-22] #F46  ELITEDOSCURSOS_COM_Aula_08_Prometa_O_Mundo_Mas_Prove_Que_É_Possível  _(274.7MB, msg 48)_
+ 48. [2023-07-22] #F47  ELITEDOSCURSOS_COM_Aula_09_Prepare_Seu_Cliente_Pra_Comprar_De_Você_Quebrando_Objeções  _(258.1MB, msg 49)_
+ 49. [2023-07-22] #F48  ELITEDOSCURSOS_COM_Aula_10_Criando_Ofertas_Irresistíveis_Em_6_Passos  _(62.6MB, msg 50)_
+ 50. [2023-07-22] #F49  ELITEDOSCURSOS_COM_Aula_11_Para_Envolver_Sua_Audiência_Você_Mestre_No_Storytelling  _(226.1MB, msg 51)_
+ 51. [2023-07-22] #F50  ELITEDOSCURSOS_COM_Aula_12_Como_Se_Tornar_Um_Excelente_Copy_Em_30dias  _(120.2MB, msg 52)_
+ 52. [2023-07-22] #F51  ELITEDOSCURSOS_COM_Aula_13_Resumo_Do_Módulo_Como_Aplicar_Tudo_Que_Vimos_Até_Aqui  _(81.9MB, msg 53)_
+ 53. [2023-07-22] #F52  ELITEDOSCURSOS_COM_Aula_14_Plano_Prático_Seu_Primeiro_Contrato_Como_Copy_Bela_Franceschini  _(301.1MB, msg 54)_
+ 54. [2023-07-22] #F53  ELITEDOSCURSOS_COM_Aula_01_Os_10_Mandamentos_Da_Influência  _(113.7MB, msg 55)_
+ 55. [2023-07-22] #F54  ELITEDOSCURSOS_COM_Aula_02_Conteúdo_É_A_Base_De_Tudo  _(302.8MB, msg 56)_
+ 56. [2023-07-22] #F55  ELITEDOSCURSOS_COM_Aula_03_Autopromoção_Gera_Autoridade  _(151.8MB, msg 57)_
+ 57. [2023-07-22] #F56  ELITEDOSCURSOS_COM_Aula_04_Ser_Autêntico_Vende  _(188.2MB, msg 58)_
+ 58. [2023-07-22] #F57  ELITEDOSCURSOS_COM_Aula_05_Redes_Sociais_São_Organismos_Vivos_Adapte_Se_Ou_Morra  _(166.4MB, msg 59)_
+ 59. [2023-07-22] #F58  ELITEDOSCURSOS_COM_Aula_06_Quem_Nasce_Perfeito_Nasce_Tarde  _(75.4MB, msg 60)_
+ 60. [2023-07-22] #F59  ELITEDOSCURSOS_COM_Aula_07_Quem_Não_É_Visto_Não_É_Lembrado_Constância_E_Frequência  _(168.0MB, msg 61)_
+ 61. [2023-07-22] #F60  ELITEDOSCURSOS_COM_Aula_08_Intencionalida_Vence_Engajamento  _(161.5MB, msg 62)_
+ 62. [2023-07-22] #F61  ELITEDOSCURSOS_COM_Aula_09_Seja_Um_Estrategista  _(384.2MB, msg 63)_
+ 63. [2023-07-22] #F62  ELITEDOSCURSOS_COM_Aula_10_Saiba_Com_Quem_Você_Quer_Falar  _(164.0MB, msg 64)_
+ 64. [2023-07-22] #F63  ELITEDOSCURSOS_COM_Aula_11_Saiba_Criar_Novelas  _(177.9MB, msg 65)_
+ 65. [2023-07-22] #F64  ELITEDOSCURSOS_COM_Mandamento_1_Nada_Importa_mais_que_a_atencao  _(116.9MB, msg 66)_
+ 66. [2023-07-22] #F65  ELITEDOSCURSOS_COM_Mandamento_2_A_Ordem_dos_Fatores  _(189.5MB, msg 67)_
+ 67. [2023-07-22] #F66  ELITEDOSCURSOS_COM_Mandamento_3_Todo_Produto_precisa_de_uma_oferta  _(170.5MB, msg 68)_
+ 68. [2023-07-22] #F67  ELITEDOSCURSOS_COM_Mandamento_4_Não_é_Futilidade  _(26.0MB, msg 69)_
+ 69. [2023-07-22] #F68  ELITEDOSCURSOS_COM_Mandamento_5_Use_menos_a_Palavra_Eu  _(35.3MB, msg 70)_
+ 70. [2023-07-22] #F69  ELITEDOSCURSOS_COM_Mandamento_6_Antes_de_Comecar_qualquer_sequencia  _(87.3MB, msg 71)_
+ 71. [2023-07-22] #F70  ELITEDOSCURSOS_COM_Mandamento_7_Venda_no_Emocional  _(47.7MB, msg 72)_
+ 72. [2023-07-22] #F71  ELITEDOSCURSOS_COM_Mandamento_8_Use_os_6_Gatilhos  _(254.5MB, msg 73)_
+ 73. [2023-07-22] #F72  ELITEDOSCURSOS_COM_Mandamento_9_Atencao_é_o_desafio  _(72.8MB, msg 74)_
+ 74. [2023-07-22] #F73  ELITEDOSCURSOS_COM_Mandamento_10_Sua_Sequencia_de_Stories  _(113.7MB, msg 75)_
+ 75. [2023-07-22] #F74  ELITEDOSCURSOS_COM_StoryCopy_Introdução  _(20.7MB, msg 76)_
+ 76. [2023-07-22] #F75  ELITEDOSCURSOS_COM_Aula_02_Funil_De_Conteúdo_Com_Quem_Você_Vai_Falar  _(292.3MB, msg 77)_
+ 77. [2023-07-22] #F76  ELITEDOSCURSOS_COM_Aula_03_Linha_Editorial_Como_E_Para_Que_Falar  _(582.9MB, msg 78)_
+ 78. [2023-07-22] #F77  ELITEDOSCURSOS_COM_Aula_04_No_Detalhe_Exemplos_De_Cada_Formato_De_Conteúdo  _(345.4MB, msg 79)_
+ 79. [2023-07-22] #F78  ELITEDOSCURSOS_COM_Aula_05_Como_Nunca_Ficar_Sem_Ideia_Do_Que_Postar  _(94.0MB, msg 80)_
+ 80. [2023-07-22] #F79  ELITEDOSCURSOS_COM_Aula_06_A_Melhor_Bio_Para_Atrair_Novos_Seguidores  _(228.4MB, msg 81)_
+ 81. [2023-07-22] #F80  ELITEDOSCURSOS_COM_Aula_07_Seus_Destaques_4_Modelos_Para_Replicar  _(245.6MB, msg 82)_
+ 82. [2023-07-22] #F81  ELITEDOSCURSOS_COM_Aula_08_Stories_Como_Engajar_Seu_Público  _(207.1MB, msg 83)_
+ 83. [2023-07-22] #F82  ELITEDOSCURSOS_COM_Aula_09_Primeiros_Posts_Intencionais  _(154.6MB, msg 84)_
+ 84. [2023-07-22] #F83  ELITEDOSCURSOS_COM_Aula_10_Fotos_Envolventes_E_Conversoras  _(177.0MB, msg 85)_
+ 85. [2023-07-22] #F84  ELITEDOSCURSOS_COM_Aula_01_Meus_Tipos_De_Sequencia_De_Stories  _(48.9MB, msg 86)_
+ 86. [2023-07-22] #F85  ELITEDOSCURSOS_COM_Aula_02_Tipo_1_Jornada_Do_Herói  _(200.1MB, msg 87)_
+ 87. [2023-07-22] #F86  ELITEDOSCURSOS_COM_Aula_03_Tipo_2_Histórias_Cotidianas  _(95.3MB, msg 88)_
+ 88. [2023-07-22] #F87  ELITEDOSCURSOS_COM_Aula_04_Tipo_3_Segredo  _(59.4MB, msg 89)_
+ 89. [2023-07-22] #F88  ELITEDOSCURSOS_COM_Aula_05_Tipo_4_Problema_Solução  _(46.3MB, msg 90)_
+ 90. [2023-07-22] #F89  ELITEDOSCURSOS_COM_Aula_06_Tipo_5_Promessa_Agressiva  _(63.0MB, msg 91)_
+ 91. [2023-07-22] #F90  ELITEDOSCURSOS_COM_Aula_07_Tipo_6_Oferta_11_Estrelas  _(54.4MB, msg 92)_
+ 92. [2023-07-22] #F91  ELITEDOSCURSOS_COM_Aula_01_4_Passos_Para_Montar_Sua_Sequência_De_Stories_Matadora  _(411.1MB, msg 93)_
+ 93. [2023-07-22] #F92  ELITEDOSCURSOS_COM_Aula_01_Como_Aplicar_Tudo_Que_Vimos_Até_Aqui  _(92.9MB, msg 94)_
+ 94. [2023-07-22] #F93  ELITEDOSCURSOS_COM_Mandamento_1_Nao_Brinque_de_Adivinhar_ao_lancar  _(28.4MB, msg 95)_
+ 95. [2023-07-22] #F94  ELITEDOSCURSOS_COM_Mandamento_2_Se_e_o_seu_primeiro_lancamento_comece_pequeno  _(26.4MB, msg 96)_
+ 96. [2023-07-22] #F95  ELITEDOSCURSOS_COM_Mandamento_3_No_mundos_dos_Lançamentos_uma_coisa_e_fundamental_organizacao  _(20.3MB, msg 97)_
+ 97. [2023-07-22] #F96  ELITEDOSCURSOS_COM_Mandamento_4_A_Saude_Mental_Precisa_estar_em_Dia  _(39.7MB, msg 98)_
+ 98. [2023-07-22] #F97  ELITEDOSCURSOS_COM_Mandamento_5_Entregue_muito_valor_para_sua_audiencia  _(39.2MB, msg 99)_
+ 99. [2023-07-22] #F98  ELITEDOSCURSOS_COM_Mandamento_6_Posicione_se_como_autoridade  _(28.0MB, msg 100)_
+100. [2023-07-22] #F99  ELITEDOSCURSOS_COM_Mandamento_7_Seja_Claro_na_conducao_dos_lancamento  _(29.5MB, msg 101)_
+101. [2023-07-22] #F100  ELITEDOSCURSOS_COM_Mandamento_8_Estresse_sua_base_e_hora_de_postar_todo_dia  _(31.6MB, msg 102)_
+102. [2023-07-22] #F101  ELITEDOSCURSOS_COM_Mandamento_9_De_um_Gostinho_gratuito_do_seu_produto_pago  _(22.9MB, msg 103)_
+103. [2023-07-22] #F102  ELITEDOSCURSOS_COM_Mandamento_10_O_Que_so_voce_e_mais_ninguem_pode_vender  _(40.5MB, msg 104)_
+104. [2023-07-22] #F103  ELITEDOSCURSOS_COM_Aula_01_Intro  _(41.2MB, msg 105)_
+105. [2023-07-22] #F104  ELITEDOSCURSOS_COM_Aula_02_Desenhar_O_Infoproduto  _(92.3MB, msg 106)_
+106. [2023-07-22] #F105  ELITEDOSCURSOS_COM_Aula_03_Desenhar_Promessa_E_Big_Idea  _(64.4MB, msg 107)_
+107. [2023-07-22] #F106  ELITEDOSCURSOS_COM_Aula_04_Estrutura_Do_Lançamento_E_Datas  _(36.3MB, msg 108)_
+108. [2023-07-22] #F107  ELITEDOSCURSOS_COM_Aula_05_Desenhar_Fluxo  _(90.6MB, msg 109)_
+109. [2023-07-22] #F108  ELITEDOSCURSOS_COM_Aula_06_Escrever_As_Comunicações  _(120.1MB, msg 110)_
+110. [2023-07-22] #F109  ELITEDOSCURSOS_COM_Aula_07_Landing_Page_E_Página_De_Vendas  _(46.0MB, msg 111)_
+111. [2023-07-22] #F110  ELITEDOSCURSOS_COM_Aula_08_Script_Da_Live  _(40.7MB, msg 112)_
+112. [2023-07-22] #F111  ELITEDOSCURSOS_COM_Aula_09_Organizar_Seu_Produto  _(19.3MB, msg 113)_
+113. [2023-07-22] #F112  ELITEDOSCURSOS_COM_Aula_10_Carrinho_Aberto  _(32.4MB, msg 114)_
+114. [2023-07-22] #F113  ELITEDOSCURSOS_COM_Aula_11_Overdelivery  _(19.9MB, msg 115)_
+115. [2023-07-22] #F114  ELITEDOSCURSOS_COM_Aula_01_Por_Que_Lançar_Seu_Produto  _(168.5MB, msg 116)_
+116. [2023-07-22] #F115  ELITEDOSCURSOS_COM_Aula_04_Seu_Primeiro_Lançamento_O_Que_Você_Vai_Precisar  _(494.6MB, msg 117)_
+117. [2023-07-22] #F116  ELITEDOSCURSOS_COM_Aula_05_Estratégias_De_Lançamento_Qual_É_A_Melhor_Para_Você  _(563.9MB, msg 118)_
+118. [2023-07-22] #F117  ELITEDOSCURSOS_COM_Bônus_Mentoria_bônus_com_duda_vieira_part0  _(227.5MB, msg 119)_
+119. [2023-07-22] #F118  ELITEDOSCURSOS_COM_Bônus_Mentoria_bônus_com_duda_vieira_part1  _(190.7MB, msg 120)_
+120. [2023-07-22] #F119  ELITEDOSCURSOS_COM_Bônus_Mentoria_bônus_com_duda_vieira_part2  _(203.4MB, msg 121)_
+121. [2023-07-22] #F120  ELITEDOSCURSOS_COM_Encontro_01_Como_seriam_meus_primeiros_passos_part0  _(180.0MB, msg 122)_
+122. [2023-07-22] #F121  ELITEDOSCURSOS_COM_Encontro_01_Como_seriam_meus_primeiros_passos_part1  _(180.1MB, msg 123)_
+123. [2023-07-22] #F122  ELITEDOSCURSOS_COM_Encontro_01_Como_seriam_meus_primeiros_passos_part2  _(17.3MB, msg 124)_
+124. [2023-07-22] #F123  ELITEDOSCURSOS_COM_Encontro_02_Camarote_da_Mentoria_com_Convidados_part0  _(435.4MB, msg 125)_
+125. [2023-07-22] #F124  ELITEDOSCURSOS_COM_Encontro_02_Camarote_da_Mentoria_com_Convidados_part1  _(260.8MB, msg 126)_
+126. [2023-07-22] #F125  ELITEDOSCURSOS_COM_Encontro_02_Camarote_da_Mentoria_com_Convidados_part2  _(218.4MB, msg 127)_
+127. [2023-07-22] #F126  ELITEDOSCURSOS_COM_Encontro_02_Camarote_da_Mentoria_com_Convidados_part3  _(273.3MB, msg 128)_
+128. [2023-07-22] #F127  ELITEDOSCURSOS_COM_Aula_01_Analisando_Meus_Copies_Blockbuster  _(303.5MB, msg 129)_
+129. [2023-07-22] #F128  ELITEDOSCURSOS_COM_Aula_02_Checklistão_Do_Copy_Vencedor_Revise_Seus_Copies_Com_Esse_Checklist  _(440.8MB, msg 130)_
+130. [2023-07-22] #F129  ELITEDOSCURSOS_COM_Aula_01_Como_Faturar_Com_Publiposts  _(304.2MB, msg 131)_
+131. [2023-07-22] #F130  ELITEDOSCURSOS_COM_Aula_02_Como_Montar_Seu_Mídia_Kit  _(100.9MB, msg 132)_
+132. [2023-07-22] #F131  ELITEDOSCURSOS_COM_Aula_03_Modelo_De_E_Mail_De_Prospecção  _(22.4MB, msg 133)_
+133. [2023-07-22] #F132  ELITEDOSCURSOS_COM_Aula_04_Montando_Seu_Orçamento  _(22.5MB, msg 134)_
+134. [2023-07-22] #F133  ELITEDOSCURSOS_COM_Aula_05_O_Segredo_Para_Vender_Mais_De_Uma_Vez_Para  _(20.4MB, msg 135)_
+135. [2023-07-22] #F134  01_Anunciar_É_A_Parte_Maisfácil_Mentalidade_Iniciante_Intermediário_E_Avançado  _(35.3MB, msg 136)_
+136. [2023-07-22] #F135  02_Tráfego_Pago_Do_Zero_O_Que_É_Tráfego  _(59.5MB, msg 137)_
+137. [2023-07-22] #F136  03_Porque_Tráfego_Pago_Pode_Ajudar_Você_E_Seu_Negócio  _(50.1MB, msg 138)_
+138. [2023-07-22] #F137  04_Tráfego_Sem_Copy  _(79.4MB, msg 139)_
+139. [2023-07-22] #F138  05_Linhas_De_Comunicação_E_Anúncios  _(85.1MB, msg 140)_
+140. [2023-07-22] #F139  06_Estrutura_De_Anúncios_De_Vídeo_E_Imagem  _(84.3MB, msg 141)_
+141. [2023-07-22] #F140  07_Como_Espionar_Anúncios_De_Seus_Concorrentes_E_Ter_Idéias  _(44.4MB, msg 142)_
+142. [2023-07-22] #F141  08_Como_Configurar_Instagram_Profissonal  _(21.0MB, msg 143)_
+143. [2023-07-22] #F142  09_Como_Criar_Uma_Página_No_Facebook_Obrigatório  _(47.6MB, msg 144)_
+144. [2023-07-22] #F143  10_Como_Conectar_Seu_Instagram_Na_Página_Do_Facebook  _(14.6MB, msg 145)_
+145. [2023-07-22] #F144  11_O_Segredo_Do_Botão_Impulsionar_No_Instagram  _(130.2MB, msg 146)_
+146. [2023-07-22] #F145  12_Pessoas_Certas_Para_Seu_Instagram_Públicos  _(159.6MB, msg 147)_
+147. [2023-07-22] #F146  13_Pessoas_Certas_Para_Seu_Instagram_Na_Prática  _(83.1MB, msg 148)_
+148. [2023-07-22] #F147  14_Quanto_Investir_De_Tráfego_Pago_Por_Dia  _(58.1MB, msg 149)_
+149. [2023-07-22] #F148  15_Meus_Anúncios_Estão_Em_Análise_E_Agora  _(102.9MB, msg 150)_
+150. [2023-07-22] #F149  17_Quando_Investir_Em_Tráfego_Pago  _(63.3MB, msg 151)_
+151. [2023-07-22] #F150  18_Aumentando_Suas_Vendas_Com_Anúncios_Online  _(64.8MB, msg 152)_
+152. [2023-07-22] #F151  19_Tráfego_Pago_Iniciante_Intermediário_E_Avançado  _(121.0MB, msg 153)_
+153. [2023-07-22] #F152  20_Tráfego_No_Facebook_Instagram_Ou_Google  _(102.2MB, msg 154)_
+154. [2023-07-22] #F153  21_Profissão_Gestor_De_Tráfego_Ser_Ou_Não_Ser_Minha_História  _(386.7MB, msg 155)_
+155. [2023-07-22] #F154  22_Maiores_Erros_De_Um_Gestor_De_Tráfego  _(112.4MB, msg 156)_
+156. [2023-07-22] #F155  23_Como_Saber_Se_Seu_Gestor_De_Tráfego_Está_Fazendo_Um_Bom_Trabalho  _(109.4MB, msg 157)_
+157. [2023-07-22] #F156  ELITEDOSCURSOS_COM_Aula_01_Falar_Bonito_Vende_Com_A_Fonoaudióloga_Carol_Newman  _(469.4MB, msg 158)_
+158. [2023-07-22] #F157  ELITEDOSCURSOS_COM_Aula_02_O_Visual_Milionário_Com_A_Consultora_De_Imagem_Luana_Nolasco  _(491.5MB, msg 159)_
+159. [2023-07-22] #F158  ELITEDOSCURSOS_COM_Aula_03_Como_Dominar_O_Chatgpt_Com_Igor_Silveira  _(187.6MB, msg 160)_
+160. [2023-07-22] #F159  ELITEDOSCURSOS_COM_Aula_04_Como_Escrever_Bons_Textos_Para_Os_Seus_Stories_Icaro_De_Carvalho  _(632.6MB, msg 161)_

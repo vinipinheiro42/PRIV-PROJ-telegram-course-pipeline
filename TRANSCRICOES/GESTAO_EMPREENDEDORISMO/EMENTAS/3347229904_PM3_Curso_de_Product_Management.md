@@ -1,0 +1,161 @@
+# PM3 - Curso de Product Management
+
+- canal_id: `3347229904`
+- videos encontrados: **152**
+- mensagens lidas: 156 (limite 1000)
+- area/subarea: `gestao_empreendedorismo/geral`
+
+## Ementa (ordem cronologica = ordem do curso)
+
+  1. [2026-06-03] #F001 01 - O que é gestão de produtos - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.1 - Introdução e Fundamentos de Product Management  _(52.8MB, msg 3)_
+  2. [2026-06-03] #F002 02 - Gestão de produto x marketing de produto - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.1 - Introdução e Fundamentos de Product Management  _(20.2MB, msg 4)_
+  3. [2026-06-03] #F003 03 - Tipos de empresa e produto - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.1 - Introdução e Fundamentos de Product Management  _(114.0MB, msg 5)_
+  4. [2026-06-03] #F004 04 - Ciclo de vida de um produto - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.1 - Introdução e Fundamentos de Product Management  _(77.3MB, msg 6)_
+  5. [2026-06-03] #F005 01 - Principais caracteristicas e habilidades - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.2 - Habilidades Esperadas de um Product Manager  _(56.0MB, msg 7)_
+  6. [2026-06-03] #F006 02 - Responsabilidades do PM - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.2 - Habilidades Esperadas de um Product Manager  _(104.9MB, msg 8)_
+  7. [2026-06-03] #F007 03 - Dicas de liderança - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.2 - Habilidades Esperadas de um Product Manager  _(33.6MB, msg 9)_
+  8. [2026-06-03] #F008 04 - Relação com outras áreas - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.2 - Habilidades Esperadas de um Product Manager  _(124.1MB, msg 10)_
+  9. [2026-06-03] #F009 01 - Introdução a times de produto - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.3 - Estrutura de Times de Produto  _(99.7MB, msg 11)_
+ 10. [2026-06-03] #F010 02 - Papeis dentro de um time de produto - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.3 - Estrutura de Times de Produto  _(62.7MB, msg 12)_
+ 11. [2026-06-03] #F011 03 - Diferentes maneiras de organizar o time de produto - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.3 - Estrutura de Times de Produto  _(44.3MB, msg 13)_
+ 12. [2026-06-03] #F012 04 - Escalando times de produto - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.3 - Estrutura de Times de Produto  _(123.4MB, msg 14)_
+ 13. [2026-06-03] #F013 01 - Quem é a liderança de produto - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.4 Papel da Liderança de Produto  _(60.8MB, msg 15)_
+ 14. [2026-06-03] #F014 02 - Principais valores - parte 1 - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.4 Papel da Liderança de Produto  _(106.3MB, msg 16)_
+ 15. [2026-06-03] #F015 03 - Principais valores - parte 2 - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.4 Papel da Liderança de Produto  _(74.7MB, msg 17)_
+ 16. [2026-06-03] #F016 04 - Principais responsabilidades - definir e evoluir visão - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.4 Papel da Liderança de Produto  _(71.9MB, msg 18)_
+ 17. [2026-06-03] #F017 05 - Organização de times e desenvolvimento de pessoas - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.4 Papel da Liderança de Produto  _(90.2MB, msg 19)_
+ 18. [2026-06-03] #F018 06 - Ferramentas para liderar times de produto - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.4 Papel da Liderança de Produto  _(107.0MB, msg 20)_
+ 19. [2026-06-03] #F019 07 - Gestão de relacionamento e combinados - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management | =1.4 Papel da Liderança de Produto  _(58.4MB, msg 21)_
+ 20. [2026-06-03] #F020 01 - O que você vai ver no modulo 1 - By @xEistibus ❤️‍🔥 |  | Módulo 1 - Fundamentos de Product Management  _(9.9MB, msg 22)_
+ 21. [2026-06-03] #F021 01 - Passo a passo do business model canvas - By @xEistibus ❤️‍🔥 |  | Módulo 2 - Product Market Fit | =2.1 - Business Model Canvas & Proposta de Valor  _(66.5MB, msg 23)_
+ 22. [2026-06-03] #F022 02 - Riscos - By @xEistibus ❤️‍🔥 |  | Módulo 2 - Product Market Fit | =2.1 - Business Model Canvas & Proposta de Valor  _(18.1MB, msg 24)_
+ 23. [2026-06-03] #F023 03 - Proposta de valor - By @xEistibus ❤️‍🔥 |  | Módulo 2 - Product Market Fit | =2.1 - Business Model Canvas & Proposta de Valor  _(56.2MB, msg 25)_
+ 24. [2026-06-03] #F024 01 - Introdução - By @xEistibus ❤️‍🔥 |  | Módulo 2 - Product Market Fit | =2.2 - Os Fits de Produto  _(94.2MB, msg 26)_
+ 25. [2026-06-03] #F025 02 - Por onde começar - By @xEistibus ❤️‍🔥 |  | Módulo 2 - Product Market Fit | =2.2 - Os Fits de Produto  _(100.5MB, msg 27)_
+ 26. [2026-06-03] #F026 03 - Como atacar o problema - By @xEistibus ❤️‍🔥 |  | Módulo 2 - Product Market Fit | =2.2 - Os Fits de Produto  _(92.1MB, msg 28)_
+ 27. [2026-06-03] #F027 04 - Como medir PMF - By @xEistibus ❤️‍🔥 |  | Módulo 2 - Product Market Fit | =2.2 - Os Fits de Produto  _(82.8MB, msg 29)_
+ 28. [2026-06-03] #F028 05 - E se der errado - By @xEistibus ❤️‍🔥 |  | Módulo 2 - Product Market Fit | =2.2 - Os Fits de Produto  _(69.5MB, msg 30)_
+ 29. [2026-06-03] #F029 01 - Risco de valor - By @xEistibus ❤️‍🔥 |  | Módulo 2 - Product Market Fit | =2.3 Exemplos de estratégias de mitigação de risco  _(125.8MB, msg 31)_
+ 30. [2026-06-03] #F030 02 - Risco de negócio - By @xEistibus ❤️‍🔥 |  | Módulo 2 - Product Market Fit | =2.3 Exemplos de estratégias de mitigação de risco  _(150.3MB, msg 32)_
+ 31. [2026-06-03] #F031 03 - Risco de usabilidade - By @xEistibus ❤️‍🔥 |  | Módulo 2 - Product Market Fit | =2.3 Exemplos de estratégias de mitigação de risco  _(106.8MB, msg 33)_
+ 32. [2026-06-03] #F032 04 - Risco de viabilidade - By @xEistibus ❤️‍🔥 |  | Módulo 2 - Product Market Fit | =2.3 Exemplos de estratégias de mitigação de risco  _(87.4MB, msg 34)_
+ 33. [2026-06-03] #F033 01 - O que você vai ver no modulo 2 - By @xEistibus ❤️‍🔥 |  | Módulo 2 - Product Market Fit  _(7.9MB, msg 35)_
+ 34. [2026-06-03] #F034 Bonus marketplace - By @xEistibus ❤️‍🔥 |  | Módulo 2 - Product Market Fit | =Extra - Dinâmica de negócio de marketplaces  _(55.4MB, msg 36)_
+ 35. [2026-06-03] #F035 01 - O que é experiência - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.1 Fundamentos da Experiência do Usuário  _(43.1MB, msg 37)_
+ 36. [2026-06-03] #F036 02 - Elementos e metodologias para o desgin da experiencia - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.1 Fundamentos da Experiência do Usuário  _(48.0MB, msg 38)_
+ 37. [2026-06-03] #F037 01 - O papel do profissional de UX - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.2 - Como um PM e UX trabalham juntos  _(24.0MB, msg 39)_
+ 38. [2026-06-03] #F038 02 - Case creditas - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.2 - Como um PM e UX trabalham juntos  _(86.9MB, msg 40)_
+ 39. [2026-06-03] #F039 03 - Contribuições para o delivery e casos de uso para inspiração - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.2 - Como um PM e UX trabalham juntos  _(46.0MB, msg 41)_
+ 40. [2026-06-03] #F040 01 - O que é produto - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.3 - Explorar Problemas & Descobrir Oportunidades  _(35.9MB, msg 42)_
+ 41. [2026-06-03] #F041 02 - Definir - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.3 - Explorar Problemas & Descobrir Oportunidades  _(54.6MB, msg 43)_
+ 42. [2026-06-03] #F042 03 - Pesquisar - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.3 - Explorar Problemas & Descobrir Oportunidades  _(117.3MB, msg 44)_
+ 43. [2026-06-03] #F043 04 - Sintetizar - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.3 - Explorar Problemas & Descobrir Oportunidades  _(41.4MB, msg 45)_
+ 44. [2026-06-03] #F044 01 - Ideação e difinição de solução - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.4 - Ideação & Definição da Solução  _(75.1MB, msg 46)_
+ 45. [2026-06-03] #F045 02 - Técnicas de definição e prototipagem - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.4 - Ideação & Definição da Solução  _(58.1MB, msg 47)_
+ 46. [2026-06-03] #F046 01 - Validação, iteração e dicas finais - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.5 - Validação, Iteração & Dicas Finais  _(118.6MB, msg 48)_
+ 47. [2026-06-03] #F047 01 - Jornada do cliente - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.6 - Jornada do Usuário  _(69.2MB, msg 49)_
+ 48. [2026-06-03] #F048 02 - Encontre a jornada - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.6 - Jornada do Usuário  _(129.8MB, msg 50)_
+ 49. [2026-06-03] #F049 03 - Onboarding - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.6 - Jornada do Usuário  _(53.8MB, msg 51)_
+ 50. [2026-06-03] #F050 04 - Dicas para desenhar o onboarding - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =3.6 - Jornada do Usuário  _(39.5MB, msg 52)_
+ 51. [2026-06-03] #F051 01 - O que você vai ver no modulo 3 - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design  _(7.9MB, msg 53)_
+ 52. [2026-06-03] #F052 exemplo_teste_usabilidade - By @xEistibus ❤️‍🔥 |  | Módulo 3 - Product Discovery and Design | =materiais  _(151.5MB, msg 54)_
+ 53. [2026-06-03] #F053 01 - Estratégia vs visão - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.1 Estratégia e Visão de Produto  _(55.7MB, msg 55)_
+ 54. [2026-06-03] #F054 02 - Estratégia boa vs ruim - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.1 Estratégia e Visão de Produto  _(55.3MB, msg 56)_
+ 55. [2026-06-03] #F055 03 - passo a passo da estratégia - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.1 Estratégia e Visão de Produto  _(62.1MB, msg 57)_
+ 56. [2026-06-03] #F056 01 - O que é um roadmap - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.2 - Roadmap de Produto  _(32.1MB, msg 58)_
+ 57. [2026-06-03] #F057 02 - Desenvolvendo um roadmap - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.2 - Roadmap de Produto  _(50.5MB, msg 59)_
+ 58. [2026-06-03] #F058 03 - Tipos de Roadmap - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.2 - Roadmap de Produto  _(43.0MB, msg 60)_
+ 59. [2026-06-03] #F059 04 - Planejar orientado a resultados - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.2 - Roadmap de Produto  _(27.4MB, msg 61)_
+ 60. [2026-06-03] #F060 01 - Conceito e quem participa - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.3 - Release Planning  _(82.5MB, msg 62)_
+ 61. [2026-06-03] #F061 02 - Planning e priorização - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.3 - Release Planning  _(73.5MB, msg 63)_
+ 62. [2026-06-03] #F062 03 - Tamanho - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.3 - Release Planning  _(78.0MB, msg 64)_
+ 63. [2026-06-03] #F063 01 - O que é market research - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.4 Market Research  _(52.1MB, msg 65)_
+ 64. [2026-06-03] #F064 02 - Estruturando a pesquisa - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.4 Market Research  _(39.8MB, msg 66)_
+ 65. [2026-06-03] #F065 03 - Estimando o mercado - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.4 Market Research  _(60.3MB, msg 67)_
+ 66. [2026-06-03] #F066 04 - Analise SWOT - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.4 Market Research  _(24.8MB, msg 68)_
+ 67. [2026-06-03] #F067 05 - Analise competitiva - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.4 Market Research  _(53.7MB, msg 69)_
+ 68. [2026-06-03] #F068 06 - Fechando a analise - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.4 Market Research  _(43.0MB, msg 70)_
+ 69. [2026-06-03] #F069 07 - Case Soccer Punch - parte 1 - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.4 Market Research  _(77.3MB, msg 71)_
+ 70. [2026-06-03] #F070 08 - Case Soccer Punch - parte 2 - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.4 Market Research  _(101.1MB, msg 72)_
+ 71. [2026-06-03] #F071 01 - Mapeamento e Comunicação - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.5 - Como gerenciar stakeholders  _(64.4MB, msg 73)_
+ 72. [2026-06-03] #F072 02 - Co-criação e buy-in - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.5 - Como gerenciar stakeholders  _(98.1MB, msg 74)_
+ 73. [2026-06-03] #F073 03 - Demandas não planejadas - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto | =4.5 - Como gerenciar stakeholders  _(58.4MB, msg 75)_
+ 74. [2026-06-03] #F074 01 - O que você vai ver no modulo 4 - By @xEistibus ❤️‍🔥 |  | Módulo 4 - Estratégia de Produto  _(6.2MB, msg 76)_
+ 75. [2026-06-03] #F075 01 - Introdução a metricas - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.1 Lidando com métricas de negócio e produto  _(53.7MB, msg 77)_
+ 76. [2026-06-03] #F076 02 - Principais métricas - parte 1 - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.1 Lidando com métricas de negócio e produto  _(66.0MB, msg 78)_
+ 77. [2026-06-03] #F077 03 - Principais métricas - parte 2 - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.1 Lidando com métricas de negócio e produto  _(35.2MB, msg 79)_
+ 78. [2026-06-03] #F078 04 - Framework de métricas - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.1 Lidando com métricas de negócio e produto  _(23.7MB, msg 80)_
+ 79. [2026-06-03] #F079 05 - Métricas no dia a dia - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.1 Lidando com métricas de negócio e produto  _(47.1MB, msg 81)_
+ 80. [2026-06-03] #F080 01 - Papel do Business Inteligence - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.2 - Como usar dados para tomar decisões  _(70.2MB, msg 82)_
+ 81. [2026-06-03] #F081 02 - Web Analytics + Data warehousing - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.2 - Como usar dados para tomar decisões  _(82.5MB, msg 83)_
+ 82. [2026-06-03] #F082 03 - Case ordenação da loja de pedidos - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.2 - Como usar dados para tomar decisões  _(61.5MB, msg 84)_
+ 83. [2026-06-03] #F083 04 - Estrutura e perfil do time de dados - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.2 - Como usar dados para tomar decisões  _(43.8MB, msg 85)_
+ 84. [2026-06-03] #F084 01 - Sou PM. Precio saber SQL - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.3 - Sql para análise de dados  _(48.3MB, msg 86)_
+ 85. [2026-06-03] #F085 02 - Anatomia de uma query - SELECT e WHERE - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.3 - Sql para análise de dados  _(45.7MB, msg 87)_
+ 86. [2026-06-03] #F086 03 - Anatomia de uma query - GROUP BY até subqueries - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.3 - Sql para análise de dados  _(58.1MB, msg 88)_
+ 87. [2026-06-03] #F087 04 - Funções de manipulação de strings e datas - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.3 - Sql para análise de dados  _(30.0MB, msg 89)_
+ 88. [2026-06-03] #F088 01 - Introdução - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.4 - Testes AB  _(57.3MB, msg 90)_
+ 89. [2026-06-03] #F089 02 - Etapas de um teste AB - Parte 1 - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.4 - Testes AB  _(64.7MB, msg 91)_
+ 90. [2026-06-03] #F090 03 - Etapas de um teste AB - parte 2 - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.4 - Testes AB  _(45.6MB, msg 92)_
+ 91. [2026-06-03] #F091 04 - Boas praticas para o seu teste AB - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.4 - Testes AB  _(38.8MB, msg 93)_
+ 92. [2026-06-03] #F092 05 - Como interpretar e comunicar resultados - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics | =5.4 - Testes AB  _(30.0MB, msg 94)_
+ 93. [2026-06-03] #F093 01 - O que você vai ver no modulo 5 - By @xEistibus ❤️‍🔥 |  | Módulo 5 - Dados e Analytics  _(7.7MB, msg 95)_
+ 94. [2026-06-03] #F094 01 - Por onde começar - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.1 - Técnicas de priorização  _(47.6MB, msg 96)_
+ 95. [2026-06-03] #F095 02 - Framework de priorização Moscow - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.1 - Técnicas de priorização  _(44.4MB, msg 97)_
+ 96. [2026-06-03] #F096 03 - Framework de priorização portfolio de investimentos - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.1 - Técnicas de priorização  _(30.6MB, msg 98)_
+ 97. [2026-06-03] #F097 04 - Framework de priorização matriz Pick - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.1 - Técnicas de priorização  _(23.6MB, msg 99)_
+ 98. [2026-06-03] #F098 05 - Framework de priorização ICE e Rice Score - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.1 - Técnicas de priorização  _(26.1MB, msg 100)_
+ 99. [2026-06-03] #F099 06 - Framework de priorização Kanbo Model - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.1 - Técnicas de priorização  _(43.8MB, msg 101)_
+100. [2026-06-03] #F100 07- - Priorização de hipotese ou dores do usuário - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.1 - Técnicas de priorização  _(48.9MB, msg 102)_
+101. [2026-06-03] #F101 08 - Boas práticas de priorização - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.1 - Técnicas de priorização  _(76.4MB, msg 103)_
+102. [2026-06-03] #F102 01 - Working backward - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.2 - Especificações de requerimentos e rollout  _(73.2MB, msg 104)_
+103. [2026-06-03] #F103 02 - Specs - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.2 - Especificações de requerimentos e rollout  _(79.8MB, msg 105)_
+104. [2026-06-03] #F104 03 - Pos release - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.2 - Especificações de requerimentos e rollout  _(33.4MB, msg 106)_
+105. [2026-06-03] #F105 04 - Lançamento - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.2 - Especificações de requerimentos e rollout  _(39.1MB, msg 107)_
+106. [2026-06-03] #F106 01 - Introdução - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.3 - Metodologias Ágeis  _(76.8MB, msg 108)_
+107. [2026-06-03] #F107 02 - Scrum - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.3 - Metodologias Ágeis  _(83.4MB, msg 109)_
+108. [2026-06-03] #F108 03 - Kanban - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.3 - Metodologias Ágeis  _(73.6MB, msg 110)_
+109. [2026-06-03] #F109 04 - Agilidade na pratica - parte 1 - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.3 - Metodologias Ágeis  _(63.5MB, msg 111)_
+110. [2026-06-03] #F110 05 - Agilidade na pratica - parte 2 - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.3 - Metodologias Ágeis  _(85.0MB, msg 112)_
+111. [2026-06-03] #F111 06 - Fechamento - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.3 - Metodologias Ágeis  _(30.6MB, msg 113)_
+112. [2026-06-03] #F112 01 - Introdução - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.4 - Ágil no dia a dia  _(50.5MB, msg 114)_
+113. [2026-06-03] #F113 02 - Pensamento sistêmico - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.4 - Ágil no dia a dia  _(38.2MB, msg 115)_
+114. [2026-06-03] #F114 03 - Eficácia - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.4 - Ágil no dia a dia  _(101.6MB, msg 116)_
+115. [2026-06-03] #F115 04 - Eficiencia - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.4 - Ágil no dia a dia  _(56.3MB, msg 117)_
+116. [2026-06-03] #F116 05 - Fechamento - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto | =6.4 - Ágil no dia a dia  _(37.9MB, msg 118)_
+117. [2026-06-03] #F117 01 - O que você vai ver no modulo 6 - By @xEistibus ❤️‍🔥 |  | Módulo 6 - Dia a dia de Produto  _(8.0MB, msg 119)_
+118. [2026-06-03] #F118 01 - Principios de bons time de produto - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.1 Princípios de bons times de produto  _(49.9MB, msg 120)_
+119. [2026-06-03] #F119 02 - Case creditas - mudando a cultura de produto - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.1 Princípios de bons times de produto  _(55.5MB, msg 121)_
+120. [2026-06-03] #F120 03 - Times ruins vs rimes bons de produto - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.1 Princípios de bons times de produto  _(36.5MB, msg 122)_
+121. [2026-06-03] #F121 01 - Introdução a area de Product Operations - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.2 - Product Operations  _(54.1MB, msg 123)_
+122. [2026-06-03] #F122 02 - Os 3 pilares - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.2 - Product Operations  _(36.5MB, msg 124)_
+123. [2026-06-03] #F123 03 - A voz do cliente - Exemplo 1 - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.2 - Product Operations  _(56.6MB, msg 125)_
+124. [2026-06-03] #F124 04 - A voz do cliente - Exemplos 2 e 3 - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.2 - Product Operations  _(35.8MB, msg 126)_
+125. [2026-06-03] #F125 05 - Dados do produto - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.2 - Product Operations  _(67.5MB, msg 127)_
+126. [2026-06-03] #F126 06 - Ferramentas e processos - Exemplo 1 - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.2 - Product Operations  _(48.0MB, msg 128)_
+127. [2026-06-03] #F127 07 - Ferramentas e processos - Exemplo 2 e 3 - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.2 - Product Operations  _(44.8MB, msg 129)_
+128. [2026-06-03] #F128 08 - Quando e quando começar - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.2 - Product Operations  _(69.7MB, msg 130)_
+129. [2026-06-03] #F129 09 - Mais sobre perfil e carreira em Ops - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.2 - Product Operations  _(39.5MB, msg 131)_
+130. [2026-06-03] #F130 10 - Como medir sucesso - Case da OLX - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.2 - Product Operations  _(70.6MB, msg 132)_
+131. [2026-06-03] #F131 11 - Medindo sucesso - indicadores - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.2 - Product Operations  _(37.5MB, msg 133)_
+132. [2026-06-03] #F132 12 - Modelos de maturidade - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.2 - Product Operations  _(52.6MB, msg 134)_
+133. [2026-06-03] #F133 01 - Introduzindo uma cultura forte de produto - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.3 Estabelecendo uma cultura forte de produto  _(56.0MB, msg 135)_
+134. [2026-06-03] #F134 02 - Por dentro das squads do Nubank - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.3 Estabelecendo uma cultura forte de produto  _(32.1MB, msg 136)_
+135. [2026-06-03] #F135 03 - Os valores de uma empresa que tem uma cultura forte - parte 1 - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.3 Estabelecendo uma cultura forte de produto  _(53.8MB, msg 137)_
+136. [2026-06-03] #F136 04 - Os valores de uma empresa que tem uma cultura forte - parte 2 - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =7.3 Estabelecendo uma cultura forte de produto  _(57.8MB, msg 138)_
+137. [2026-06-03] #F137 01 - O que você vai ver no modulo 7 - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto  _(7.1MB, msg 139)_
+138. [2026-06-03] #F138 01 - Papel do PM e problemas da organização - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =Bônus - Erros e acertos mais comuns  _(38.9MB, msg 140)_
+139. [2026-06-03] #F139 02 - O produto - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =Bônus - Erros e acertos mais comuns  _(52.5MB, msg 141)_
+140. [2026-06-03] #F140 03 - Priorização - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =Bônus - Erros e acertos mais comuns  _(42.3MB, msg 142)_
+141. [2026-06-03] #F141 04 - Entrega - parte 1 - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =Bônus - Erros e acertos mais comuns  _(71.5MB, msg 143)_
+142. [2026-06-03] #F142 05 - Entrega - parte 2 - By @xEistibus ❤️‍🔥 |  | Módulo 7 - Cultura de Produto | =Bônus - Erros e acertos mais comuns  _(31.9MB, msg 144)_
+143. [2026-06-03] #F143 01 - Mindset do Growth Hacker - By @xEistibus ❤️‍🔥 |  | Modulo 8 Bonus | =1 - Usando Growth Hacking para atingir metas  _(48.7MB, msg 145)_
+144. [2026-06-03] #F144 02 - Ferramentas - Parte 1 - By @xEistibus ❤️‍🔥 |  | Modulo 8 Bonus | =1 - Usando Growth Hacking para atingir metas  _(52.9MB, msg 146)_
+145. [2026-06-03] #F145 03 - Ferramentas - parte 2 - By @xEistibus ❤️‍🔥 |  | Modulo 8 Bonus | =1 - Usando Growth Hacking para atingir metas  _(56.1MB, msg 147)_
+146. [2026-06-03] #F146 04 - Estratégia - By @xEistibus ❤️‍🔥 |  | Modulo 8 Bonus | =1 - Usando Growth Hacking para atingir metas  _(6.5MB, msg 148)_
+147. [2026-06-03] #F147 05 - ICE score e growth meeting - By @xEistibus ❤️‍🔥 |  | Modulo 8 Bonus | =1 - Usando Growth Hacking para atingir metas  _(26.9MB, msg 149)_
+148. [2026-06-03] #F148 06 - Case Verios - By @xEistibus ❤️‍🔥 |  | Modulo 8 Bonus | =1 - Usando Growth Hacking para atingir metas  _(58.9MB, msg 150)_
+149. [2026-06-03] #F149 01 - O que é transformação digital - By @xEistibus ❤️‍🔥 |  | Modulo 8 Bonus | =2 - Transformação Digital e a Cultura de Produto  _(32.8MB, msg 151)_
+150. [2026-06-03] #F150 02 - Criando um plano com case centauro - By @xEistibus ❤️‍🔥 |  | Modulo 8 Bonus | =2 - Transformação Digital e a Cultura de Produto  _(31.7MB, msg 152)_
+151. [2026-06-03] #F151 03 - Criando um plano com case tok stok - By @xEistibus ❤️‍🔥 |  | Modulo 8 Bonus | =2 - Transformação Digital e a Cultura de Produto  _(36.7MB, msg 153)_
+152. [2026-06-03] #F152 04 - Desafios e erros comuns - By @xEistibus ❤️‍🔥 |  | Modulo 8 Bonus | =2 - Transformação Digital e a Cultura de Produto  _(10.3MB, msg 154)_

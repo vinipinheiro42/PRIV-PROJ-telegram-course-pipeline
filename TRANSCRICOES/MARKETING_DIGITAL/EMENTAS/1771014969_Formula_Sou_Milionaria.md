@@ -1,0 +1,197 @@
+# Fórmula Sou Milionária
+
+- canal_id: `1771014969`
+- videos encontrados: **188**
+- mensagens lidas: 193 (limite 1000)
+- area/subarea: `marketing_digital/geral`
+
+## Ementa (ordem cronologica = ordem do curso)
+
+  1. [2022-07-25] #F001 1. AULA 1 - INTRODUÇÃO revisada |  | -0. BOAS VINDAS - Comece por aqui | 0. Oque é, e para quem é - introdução  _(38.3MB, msg 3)_
+  2. [2022-07-25] #F002 1. AULAS 2 - AVISOS revisada |  | -0. BOAS VINDAS - Comece por aqui | 1. EXPECTATIVAS DO MERCADO  _(50.4MB, msg 4)_
+  3. [2022-07-25] #F003 1. AULA 3 - SUPORTE revisada |  | -0. BOAS VINDAS - Comece por aqui | 2. COMO FUNCIONARÁ, PLATAFORMAS + ACESSOS +  _(14.2MB, msg 5)_
+  4. [2022-07-25] #F004 1. AULA 4 - SEGUIDORA VIP |  | -0. BOAS VINDAS - Comece por aqui | 3. SEJA VIP NO MEU INSTAGRAM  _(11.4MB, msg 6)_
+  5. [2022-07-25] #F005 1. AULA 5 - MENTALIDADE revisada |  | -1. MINDSET MILIONÁRIO | 1. MENTALIDADE  _(23.0MB, msg 7)_
+  6. [2022-07-25] #F006 1. AULA 6 - OBSTACULOS revisada |  | -1. MINDSET MILIONÁRIO | 2. OBSTÁCULOS  _(25.4MB, msg 8)_
+  7. [2022-07-25] #F007 1. AULA 7 - CRÍTICAS revisada |  | -1. MINDSET MILIONÁRIO | 3. CRÍTICAS  _(43.2MB, msg 9)_
+  8. [2022-07-25] #F008 1. AULA 8 - NINGUEM TE DEVE NADA revisada |  | -1. MINDSET MILIONÁRIO | 4. NINGUEM TE DEVE NADA  _(64.8MB, msg 10)_
+  9. [2022-07-25] #F009 1. AULA 9 - 7 PILARES revisada |  | -1. MINDSET MILIONÁRIO | 5. 7 PILARES  _(81.0MB, msg 11)_
+ 10. [2022-07-25] #F010 1. AULA 10 - O PODER DA AÇÃO revisada |  | -1. MINDSET MILIONÁRIO | 6. O PODER DA AÇÃO  _(33.8MB, msg 12)_
+ 11. [2022-07-25] #F011 1. AULA 11- ASSUMA AS CONSEQUENCIAS revisada |  | -1. MINDSET MILIONÁRIO | 7. ASSUMA AS CONSEQUÊNCIAS  _(42.4MB, msg 13)_
+ 12. [2022-07-25] #F012 1. AULA 12 - SEJA SUA PROPRIA INSPIRAÇÃO revisada |  | -1. MINDSET MILIONÁRIO | 8. SEJA SUA PROPRIA INSPIRAÇÃO  _(21.4MB, msg 14)_
+ 13. [2022-07-25] #F013 1. AULA 13 - TODOS COMEÇAM DO ZERO |  | -1. MINDSET MILIONÁRIO | 9. TODOS COMEÇAM DO ZERO  _(68.3MB, msg 15)_
+ 14. [2022-07-25] #F014 1. AULA 14 - CUIDADO COM O MEDO revisada |  | -1. MINDSET MILIONÁRIO | 10. CUIDADO COM O MEDO  _(42.6MB, msg 16)_
+ 15. [2022-07-25] #F015 1. AULA 15 - AMBIÇÃO revisada |  | -1. MINDSET MILIONÁRIO | 11. AMBIÇÃO  _(31.4MB, msg 17)_
+ 16. [2022-07-25] #F016 1. AULA 16 - NÃO SE COMPARE |  | -1. MINDSET MILIONÁRIO | 12. NÃO SE COMPARA  _(40.2MB, msg 18)_
+ 17. [2022-07-25] #F017 1. AULA 17 |  | -2. COMEÇANDO MEU NEGÓCIO ONLINE | 1. AFILIADO DE SUCESSO  _(33.5MB, msg 19)_
+ 18. [2022-07-25] #F018 1. AULA 18 - O QUE É MARKETING DE AFILIADOS revisada |  | -2. COMEÇANDO MEU NEGÓCIO ONLINE | 2. MARKETING DE AFILIADOS, O QUE E  _(45.5MB, msg 20)_
+ 19. [2022-07-25] #F019 1. AULA 22 |  | -2. COMEÇANDO MEU NEGÓCIO ONLINE | 3. QUAIS SÃO OS NICHOS DO MERCADO DIGITAL  _(63.6MB, msg 21)_
+ 20. [2022-07-25] #F020 1. AULA 23 |  | -2. COMEÇANDO MEU NEGÓCIO ONLINE | 4. COMO ESCOLHER UM NICHO  _(56.4MB, msg 22)_
+ 21. [2022-07-25] #F021 1. AULA 18 |  | -2. COMEÇANDO MEU NEGÓCIO ONLINE | 5. LINGUAGENS DO MARKETING DIGITAL  _(24.3MB, msg 23)_
+ 22. [2022-07-25] #F022 1. AULA 20 |  | -2. COMEÇANDO MEU NEGÓCIO ONLINE | 6. SUAS COMISSÕES  _(10.7MB, msg 24)_
+ 23. [2022-07-25] #F023 1. AULA 21 |  | -2. COMEÇANDO MEU NEGÓCIO ONLINE | 7. PLATAFORMAS  _(51.9MB, msg 25)_
+ 24. [2022-07-25] #F024 1. TELA EDUZZ LINK DE AFILIADO |  | -2. COMEÇANDO MEU NEGÓCIO ONLINE | 8. SEJA NOSSA PARCEIRA  _(3.6MB, msg 26)_
+ 25. [2022-07-25] #F025 1. LINK AFILIADO KIWIFI |  | -2. COMEÇANDO MEU NEGÓCIO ONLINE | 9. AFILIAÇÃO NA KIWIFI, BEM MELHOR QUE EDUZZ, EU TESTEI TUDO LÁ  _(1.7MB, msg 27)_
+ 26. [2022-07-25] #F026 1. SE AFILIE AO CURSO AULA revisada |  | -2. COMEÇANDO MEU NEGÓCIO ONLINE | 10. AFILIE-SE  _(16.9MB, msg 28)_
+ 27. [2022-07-25] #F027 1. 24 |  | -3. MINHA PRIMEIRA VENDA | 1. PRIMEIROS PASSOS PARA VENDER  _(38.9MB, msg 29)_
+ 28. [2022-07-25] #F028 1. AULA 25 |  | -3. MINHA PRIMEIRA VENDA | 2. RECUPERAR O INVESTIMENTO  _(79.0MB, msg 30)_
+ 29. [2022-07-25] #F029 1. 26 |  | -3. MINHA PRIMEIRA VENDA | 3. RECUPERAÇÃO DE INVESTIMENTO  _(70.4MB, msg 31)_
+ 30. [2022-07-25] #F030 1. 28 |  | -3. MINHA PRIMEIRA VENDA | 4. OBJEÇÕES  _(37.0MB, msg 32)_
+ 31. [2022-07-25] #F031 1. 29 |  | -3. MINHA PRIMEIRA VENDA | 5. DOR DO CLIENTE  _(48.9MB, msg 33)_
+ 32. [2022-07-25] #F032 1. AULA 30 |  | -3. MINHA PRIMEIRA VENDA | 6. O QUE DIZER  _(36.5MB, msg 34)_
+ 33. [2022-07-25] #F033 1. AULA 31 |  | -3. MINHA PRIMEIRA VENDA | 7. GATILHO MENTAL  _(23.2MB, msg 35)_
+ 34. [2022-07-25] #F034 1. AULA 32 |  | -3. MINHA PRIMEIRA VENDA | 8. QUEBRA DE OBJEÇÕES  _(38.8MB, msg 36)_
+ 35. [2022-07-25] #F035 1. AULA 33 |  | -3. MINHA PRIMEIRA VENDA | 9. PORQUE VENDER NA INTERNET  _(36.6MB, msg 37)_
+ 36. [2022-07-25] #F036 1. 27 |  | -4. WHATSAPP LUCRATIVO | 0. REMARKETING  _(314.9MB, msg 38)_
+ 37. [2022-07-25] #F037 1. AULA 43 |  | -4. WHATSAPP LUCRATIVO | 1. 4 PASSOS PARA UMA CONEXÃO PODEROSA  _(27.5MB, msg 39)_
+ 38. [2022-07-25] #F038 1. AULA 59 |  | -4. WHATSAPP LUCRATIVO | 2. DICAS DE COMO CONVERSAR COM O CLIENTE  _(71.8MB, msg 40)_
+ 39. [2022-07-25] #F039 1. 27 |  | -4. WHATSAPP LUCRATIVO | 3. PASSO A PASSO CONVERSANDO COM O CLIENTE  _(314.9MB, msg 41)_
+ 40. [2022-07-25] #F040 1. POWER ZAP revisada |  | -4. WHATSAPP LUCRATIVO | 4. COMO USAR O POWER ZAP  _(35.0MB, msg 42)_
+ 41. [2022-07-25] #F041 1. AULA 45 |  | -5. INSTAGRAM MILIONÁRIO | 0. FUNIL DE VENDAS  _(31.4MB, msg 43)_
+ 42. [2022-07-25] #F042 1. AULA 44 |  | -5. INSTAGRAM MILIONÁRIO | 1. PASSO A PASSO DAS VENDAS  _(104.5MB, msg 44)_
+ 43. [2022-07-25] #F043 1. AULA 51 |  | -5. INSTAGRAM MILIONÁRIO | 2. VENDENDO SEM APARECER COM AVATAR  _(43.7MB, msg 45)_
+ 44. [2022-07-25] #F044 1. AULA 52 |  | -5. INSTAGRAM MILIONÁRIO | 3. VENDENDO SEM APARECER NO INSTAGRAM  _(98.9MB, msg 46)_
+ 45. [2022-07-25] #F045 1. AULA 53 |  | -5. INSTAGRAM MILIONÁRIO | 4. PASSO A PASSO DA ESTRUTURA DO MEU INSTAGRAM  _(158.2MB, msg 47)_
+ 46. [2022-07-25] #F046 1. AULA 76 |  | -5. INSTAGRAM MILIONÁRIO | 5. IDEIAS DE CONTEÚDO PARA INSTAGRAM  _(52.2MB, msg 48)_
+ 47. [2022-07-25] #F047 1. AULA 46 |  | -6. MINHA HISTORIA | 1. COMO EU FATUREI MEU PRIMEIRO MILHÃO  _(48.2MB, msg 49)_
+ 48. [2022-07-25] #F048 1. AULA 47 |  | -6. MINHA HISTORIA | 2. O QUE EU COMECEI VENDENDO NO MERCADO DIGITAL  _(33.3MB, msg 50)_
+ 49. [2022-07-25] #F049 1. AULA 48 |  | -6. MINHA HISTORIA | 3. ESTRATÉGIA QUE ME FEZ VENDER MUITO  _(38.6MB, msg 51)_
+ 50. [2022-07-25] #F050 1. AULA 49 |  | -6. MINHA HISTORIA | 4. POSTAGENS EM GRUPOS DE VENDAS NO FACEBOOK  _(20.8MB, msg 52)_
+ 51. [2022-07-25] #F051 1. AULA 50 |  | -6. MINHA HISTORIA | 5. VENDA EM MASSA DENTRO DA RENDA EXTRA  _(56.1MB, msg 53)_
+ 52. [2022-07-25] #F052 1. AULA 34 |  | -7. DICAS INFALIVEIS | 0. A SUA VIRADA DE CHAVE  _(20.9MB, msg 54)_
+ 53. [2022-07-25] #F053 1. AULA 35 |  | -7. DICAS INFALIVEIS | 1. O QUE FAZER SE NÃO TIVER RESULTADOS  _(38.9MB, msg 55)_
+ 54. [2022-07-25] #F054 1. AULA 36 |  | -7. DICAS INFALIVEIS | 2. COMO VENDER NOS STORIES DE FORMA NATURAL  _(45.9MB, msg 56)_
+ 55. [2022-07-25] #F055 1. AULA 37 |  | -7. DICAS INFALIVEIS | 3. DICA DE OURO  _(46.6MB, msg 57)_
+ 56. [2022-07-25] #F056 1. AULA 38 |  | -7. DICAS INFALIVEIS | 4. COMO VENDER COM ISCAS DIGITAIS  _(55.6MB, msg 58)_
+ 57. [2022-07-25] #F057 1. AULA 56 |  | -7. DICAS INFALIVEIS | 5. SEJA ESPECIALISTA NO QUE VOCÊ VENDE  _(47.9MB, msg 59)_
+ 58. [2022-07-25] #F058 1. AULA 57 |  | -7. DICAS INFALIVEIS | 6. TENHA CLAREZA DO QUE VOCÊ QUER  _(61.5MB, msg 60)_
+ 59. [2022-07-25] #F059 1. AULA 58 |  | -7. DICAS INFALIVEIS | 7. ANCORAGEM E OFERTA IRRESISTÍVEL  _(45.5MB, msg 61)_
+ 60. [2022-07-25] #F060 1. AULA 60 |  | -7. DICAS INFALIVEIS | 8. CARACTERÍSTICAS DE UM AFILIADO DE SUCESSO  _(36.3MB, msg 62)_
+ 61. [2022-07-25] #F061 1. AULA 61 |  | -7. DICAS INFALIVEIS | 9. COMO UMA COPY FUNCIONA NA PRÁTICA  _(34.2MB, msg 63)_
+ 62. [2022-07-25] #F062 1. AULA 39 |  | -8. RENDA EXTRA | 1. COMO GANHAR DE 500 REAIS ATÉ 6 MIL REAIS POR MÊS  _(74.7MB, msg 64)_
+ 63. [2022-07-25] #F063 1. AULA 41 |  | -8. RENDA EXTRA | 2. ESTRÁTEGIA PARA SUA PRIMEIRA VENDA  _(43.0MB, msg 65)_
+ 64. [2022-07-25] #F064 1. AULA 55 |  | -8. RENDA EXTRA | 3. ESTRATÉGIA DE CAPTAÇÃO DE CLIENTES  _(84.8MB, msg 66)_
+ 65. [2022-07-25] #F065 1. AULA 77 |  | -8. RENDA EXTRA | 4. VENDENDO NA OLX  _(35.9MB, msg 67)_
+ 66. [2022-07-25] #F066 1. AULA 54 |  | -8. RENDA EXTRA | 5. VENDENDO NO LINKEDIN  _(41.9MB, msg 68)_
+ 67. [2022-07-25] #F067 1. AULA 78 |  | -8. RENDA EXTRA | 6. ESTRATÉGIA DE VENDAS NO LINKEDIN  _(18.9MB, msg 69)_
+ 68. [2022-07-25] #F068 1. AULA 79 |  | -8. RENDA EXTRA | 7. VENDENDO PELO FACEBOOK SEM APARECER  _(65.5MB, msg 70)_
+ 69. [2022-07-25] #F069 1. AULA 80 |  | -8. RENDA EXTRA | 8. VENDENDO PRODUTOS FÍSICOS SEM TER ESTOQUE  _(62.9MB, msg 71)_
+ 70. [2022-07-25] #F070 1. AULA 81 |  | -8. RENDA EXTRA | 9. SITE PARA CRIAR STORIES CRIATIVOS  _(33.3MB, msg 72)_
+ 71. [2022-07-25] #F071 1. AULA 40 |  | -8. RENDA EXTRA | 10. ESTRÁTEGIA PARA VENDER COM TRÁFEGO ORGÂNICO  _(30.3MB, msg 73)_
+ 72. [2022-07-25] #F072 1. AULA 67 |  | -9. TRÁFEGO DE INFLUENCER | 1. COMO ABORDAR UM INFLUENCIADOR DIGITAL  _(29.9MB, msg 74)_
+ 73. [2022-07-25] #F073 1. AULA 68 |  | -9. TRÁFEGO DE INFLUENCER | 2. ANALISANDO SUA PARCERIA PÓS DIVULGAÇÃO  _(15.1MB, msg 75)_
+ 74. [2022-07-25] #F074 1. AULA 62 ESTRATEGIA DE VENDAS COM INFLUENCER (1) |  | -9. TRÁFEGO DE INFLUENCER | 3. PORQUE FECHAR UMA PARCERIA  _(47.0MB, msg 76)_
+ 75. [2022-07-25] #F075 1. AULA 63 |  | -9. TRÁFEGO DE INFLUENCER | 4. TIPOS DE PARCERIAS COM INFLUENCERS  _(57.9MB, msg 77)_
+ 76. [2022-07-25] #F076 1. AULA 64 |  | -9. TRÁFEGO DE INFLUENCER | 5. COMO ENCONTRAR OS MELHORES INFLUENCIADORES  _(63.7MB, msg 78)_
+ 77. [2022-07-25] #F077 1. AULA 65 |  | -9. TRÁFEGO DE INFLUENCER | 6. ANALISANDO O ENGAJAMENTO  _(42.6MB, msg 79)_
+ 78. [2022-07-25] #F078 1. AULA 62 |  | -9. TRÁFEGO DE INFLUENCER | 7. ESTRATÉGIA DE VENDAS COM INFLUENCER  _(55.3MB, msg 80)_
+ 79. [2022-07-25] #F079 1. AULA 69 |  | -10. LEI DA ATRAÇÃO | 0. LEI DA ATRAÇÃO E SUA IMPORTÂNCIA  _(29.3MB, msg 81)_
+ 80. [2022-07-25] #F080 1. AULA 70 |  | -10. LEI DA ATRAÇÃO | 1. O PODER DA SUA MENTE  _(43.0MB, msg 82)_
+ 81. [2022-07-25] #F081 1. AULA PLANEJAMENTO POST IT revisada |  | -10. LEI DA ATRAÇÃO | 2. COMO FAZER METAS DIARIAS  _(45.0MB, msg 83)_
+ 82. [2022-07-25] #F082 1. QUADRO DOS SONHOS |  | -10. LEI DA ATRAÇÃO | 3. QUADRO DOS SONHOS  _(48.9MB, msg 84)_
+ 83. [2022-07-25] #F083 1. AULA 71 |  | -10. LEI DA ATRAÇÃO | 4. MANTRAS E AFIRMAÇÕES DIÁRIAS  _(57.2MB, msg 85)_
+ 84. [2022-07-25] #F084 1. AULA 72 |  | -10. LEI DA ATRAÇÃO | 5. LIVROS E SÉRIES QUE ME AJUDARAM  _(48.0MB, msg 86)_
+ 85. [2022-07-25] #F085 1. AULA 75 |  | -10. LEI DA ATRAÇÃO | 6. MEU CADERNO DA GRATIDÃO  _(52.9MB, msg 87)_
+ 86. [2022-07-25] #F086 1. AULA 73 |  | -11. LUCRANDO COM TIK TOK | 1. COMO VENDER COM O TIK TOK  _(74.3MB, msg 88)_
+ 87. [2022-07-25] #F087 1. AULA 74 |  | -11. LUCRANDO COM TIK TOK | 2. ESTRATÉGIA PARA ALAVANCAR SEU TIK TOK  _(50.4MB, msg 89)_
+ 88. [2022-07-25] #F088 1. HASHTAGS TIKTOK |  | -11. LUCRANDO COM TIK TOK | 3. Hashtags no TikTok  _(42.9MB, msg 90)_
+ 89. [2022-07-25] #F089 1. COMO VENDER UM EBOOK DE LEI DA ATRAÇÃO |  | -12. VENDENDO QUALQUER NICHO NA INTERNET | 1. COMO VENDER UM E-BOOK SOBRE LEI DA ATRAÇÃO  _(31.2MB, msg 91)_
+ 90. [2022-07-25] #F090 1. VENDER EBOOK EMAGRECIMENTO |  | -12. VENDENDO QUALQUER NICHO NA INTERNET | 2. COMO VENDER UM E-BOOK SOBRE EMAGRECIMENTO  _(63.9MB, msg 92)_
+ 91. [2022-07-25] #F091 1. AULA 01 - INTRODUÇÃO |  | -13. BÔNUS LANÇAMENTO | 1. AULA 01 - INTRO  _(33.2MB, msg 93)_
+ 92. [2022-07-25] #F092 1. AULA 02 - O PODER DAS LISTAS |  | -13. BÔNUS LANÇAMENTO | 2. AULA 02 - O PODER DAS LISTAS  _(37.6MB, msg 94)_
+ 93. [2022-07-25] #F093 1. AULA 03 - PREPARAÇÃO |  | -13. BÔNUS LANÇAMENTO | 3. AULA 03 - PREPARAÇÃO  _(66.3MB, msg 95)_
+ 94. [2022-07-25] #F094 1. AULA 04 - O LANÇAMENTO |  | -13. BÔNUS LANÇAMENTO | 4. AULA 04 - O LANÇAMENTO  _(48.8MB, msg 96)_
+ 95. [2022-07-25] #F095 1. 1 (1) |  | -14. BÔNUS INSTAGRAM | 1. AULA - 01  _(284.3MB, msg 97)_
+ 96. [2022-07-25] #F096 1. 2 (1) |  | -14. BÔNUS INSTAGRAM | 2. AULA - 02  _(287.0MB, msg 98)_
+ 97. [2022-07-25] #F097 1. Apresentação  |  | -15. BÔNUS PINTEREST | 1. APRESENTAÇÃO  _(27.6MB, msg 99)_
+ 98. [2022-07-25] #F098 1. Aula 01 - Criando conta de forma correta |  | -15. BÔNUS PINTEREST | 2. CRIANDO CONTA DE FORMA CORRETA  _(19.1MB, msg 100)_
+ 99. [2022-07-25] #F099 1. Aula 02 - Configurando conta  |  | -15. BÔNUS PINTEREST | 3. CONFIGURANDO CONTA  _(11.0MB, msg 101)_
+100. [2022-07-25] #F100 1. Aula 3 - Como encontrar palavras chaves |  | -15. BÔNUS PINTEREST | 4. COMO ENCONTRAR PALAVRAS CHAVES  _(15.3MB, msg 102)_
+101. [2022-07-25] #F101 1. Aula 04 - Criando pastas otimizadas  |  | -15. BÔNUS PINTEREST | 5. CRIANDO PASTAS OTIMIZADAS  _(7.2MB, msg 103)_
+102. [2022-07-25] #F102 1. Aula 05 Criando pins Otimizados e Postando |  | -15. BÔNUS PINTEREST | 6. CRIANDO PINS  _(15.6MB, msg 104)_
+103. [2022-07-25] #F103 1. Aula 06 - Camuflando link  |  | -15. BÔNUS PINTEREST | 7. CAMUFLANDO LINK  _(16.2MB, msg 105)_
+104. [2022-07-25] #F104 1. Aula 07 - Chuva de tráfego do Pinterest para seu Instagram  |  | -15. BÔNUS PINTEREST | 8. CHUVA DE TRÁFEGO DO PINTEREST  _(13.9MB, msg 106)_
+105. [2022-07-25] #F105 1. Aula 08 - Estratégia para o nicho de renda extra  |  | -15. BÔNUS PINTEREST | 9. EXTRATÉGIAS PARA O NICHO DE RENDAS EXTRA  _(15.3MB, msg 107)_
+106. [2022-07-25] #F106 1. Encerramento |  | -15. BÔNUS PINTEREST | 10. ENCERRAMENTO  _(31.4MB, msg 108)_
+107. [2022-07-25] #F107 1. 0 VÍDEO PAGINA DE VENDA |  | -16. BÔNUS SHOPEE | 2. COMECE AQUI  _(32.5MB, msg 109)_
+108. [2022-07-25] #F108 1. Aula 1 Apresentação do Curso |  | -16. BÔNUS SHOPEE | 3. AULA 1 APRESENTAÇÂO DO CURSO  _(47.6MB, msg 110)_
+109. [2022-07-25] #F109 1. Aula 2 Trajetória na Shopee |  | -16. BÔNUS SHOPEE | 4. AULA 2 TRAGETÓRIA NA SHOPEE  _(94.6MB, msg 111)_
+110. [2022-07-25] #F110 1. Aula 3 Criando sua conta |  | -16. BÔNUS SHOPEE | 5. AULA 3 CRIANDO SUA CONTA  _(31.6MB, msg 112)_
+111. [2022-07-25] #F111 1. Aula 4 Devo ter duas contas |  | -16. BÔNUS SHOPEE | 6. AULA 4 DEVO TER DUAS CONTAS  _(66.2MB, msg 113)_
+112. [2022-07-25] #F112 1. Aula 5 Definição de nicho |  | -16. BÔNUS SHOPEE | 7. AULA 5 DEFINIÇÂO DE NICHO  _(162.2MB, msg 114)_
+113. [2022-07-25] #F113 1. Aula 6 Apresentação do módulo |  | -16. BÔNUS SHOPEE | 8. AULA 6 APRESENTAÇÂO DO MÓDULO  _(14.7MB, msg 115)_
+114. [2022-07-25] #F114 1. Aula 7 Tudo sobre palavras chave |  | -16. BÔNUS SHOPEE | 9. AULA 7 TUDO SOBRE PALAVRAS CHAVE  _(116.5MB, msg 116)_
+115. [2022-07-25] #F115 1. Aula 8 Tudo sobre a foto do anúncio |  | -16. BÔNUS SHOPEE | 10. AULA 8 TUDO SOBRE A FOTO DO ANÚNCIO  _(56.2MB, msg 117)_
+116. [2022-07-25] #F116 1. Aula 9 Tudo sobre a descrição |  | -16. BÔNUS SHOPEE | 11. AULA 9 TUDO SOBRE A DESCRIÇÃO  _(33.0MB, msg 118)_
+117. [2022-07-25] #F117 1. Aula 10 Como precificar o seu produto |  | -16. BÔNUS SHOPEE | 12. AULA 10 COMO PRECIFICAR SEU PRODUTO  _(97.4MB, msg 119)_
+118. [2022-07-25] #F118 1. Aula 11 Planilha de acompanhamento |  | -16. BÔNUS SHOPEE | 13. AULA 11 PLANILHA DE ACOMPANHAMENTO  _(41.5MB, msg 120)_
+119. [2022-07-25] #F119 1. AULA 12 MEXENDO NA CENTRAL |  | -16. BÔNUS SHOPEE | 14. AULA 12 MEXENDO NA CENTRAL  _(59.2MB, msg 121)_
+120. [2022-07-25] #F120 1. AULA 13 GANHE TEMPO NO CHAT |  | -16. BÔNUS SHOPEE | 15. AULA 13 GANHE TEMPO NO CHAT  _(40.5MB, msg 122)_
+121. [2022-07-25] #F121 1. Aula 14  Tudo sobre a central de marketing |  | -16. BÔNUS SHOPEE | 16. AULA 14 TUDO SOBRE A CENTRAL DE MARKETING  _(181.2MB, msg 123)_
+122. [2022-07-25] #F122 1. Aula 15 Combo |  | -16. BÔNUS SHOPEE | 17. AULA 15 COMBO  _(17.7MB, msg 124)_
+123. [2022-07-25] #F123 1. Aula 16 Cupons do Vendedor |  | -16. BÔNUS SHOPEE | 18. AULA 17 CUPONS DO VENDEDOR  _(27.3MB, msg 125)_
+124. [2022-07-25] #F124 1. Aula 18 Oferta Relâmpago |  | -16. BÔNUS SHOPEE | 19. AULA 18 OFERTA RELÂMPAGO  _(19.2MB, msg 126)_
+125. [2022-07-25] #F125 1. Aula 19 Prêmio da Loja |  | -16. BÔNUS SHOPEE | 20. AULA 19 PRÊMIO DA LOJA  _(9.8MB, msg 127)_
+126. [2022-07-25] #F126 1. Aula 20 Promoções e Leve mais por menos |  | -16. BÔNUS SHOPEE | 21. AULA 20 PROMOÇÕES E LEVE MAIS POR MENOS  _(18.6MB, msg 128)_
+127. [2022-07-25] #F127 1. Aula 21 Recompensa Seguidor e Principais Escolhas |  | -16. BÔNUS SHOPEE | 22. AULA 21 RECOMPENSA SEGUIDOR E PRINCIPAIS ESCOLHAS  _(29.9MB, msg 129)_
+128. [2022-07-25] #F128 1. Aula 22 Transmissão por chat |  | -16. BÔNUS SHOPEE | 23. AULA 22 TRANSMISSÃO POR CHAT  _(17.6MB, msg 130)_
+129. [2022-07-25] #F129 1. DIEGAO (1) |  | -17. BÔNUS TRÁFEGO PAGO | 1. TRÁFEGO COM DIEGÃO  _(49.4MB, msg 131)_
+130. [2022-07-25] #F130 1. 1 |  | -18. BÔNUS VENDENDO SEM APARECER | 1. AULA 1  _(1.8MB, msg 132)_
+131. [2022-07-25] #F131 1. 2 |  | -18. BÔNUS VENDENDO SEM APARECER | 2. AULA 2  _(7.4MB, msg 133)_
+132. [2022-07-25] #F132 1. 3 |  | -18. BÔNUS VENDENDO SEM APARECER | 3. AULA 3  _(8.0MB, msg 134)_
+133. [2022-07-25] #F133 1. AULA PALOMA COMPLETA |  | -19. BÔNUS NICHO DE BELEZA | 1. AULA COMPLETA  _(108.1MB, msg 135)_
+134. [2022-07-25] #F134 1. M1A1 |  | -20. BONUS DROPSHIPPING | 1. Introdução  _(15.5MB, msg 136)_
+135. [2022-07-25] #F135 1. M1A2 |  | -20. BONUS DROPSHIPPING | 2. A regra do 8020  _(30.2MB, msg 137)_
+136. [2022-07-25] #F136 1. M1A3 |  | -20. BONUS DROPSHIPPING | 3. Afinal, o que é dropshipping  _(28.7MB, msg 138)_
+137. [2022-07-25] #F137 1. M1A4 |  | -20. BONUS DROPSHIPPING | 4. Quanto eu preciso investir  _(43.2MB, msg 139)_
+138. [2022-07-25] #F138 1. M2 A1 |  | -20. BONUS DROPSHIPPING | 5. Loja genérica ou loja nichada  _(51.5MB, msg 140)_
+139. [2022-07-25] #F139 1. M2 A2 |  | -20. BONUS DROPSHIPPING | 6. Escolhendo o nome da sua loja  _(41.2MB, msg 141)_
+140. [2022-07-25] #F140 1. M2 A3 |  | -20. BONUS DROPSHIPPING | 7. Criando sua loja virtual  _(28.1MB, msg 142)_
+141. [2022-07-25] #F141 1. M2 A4 |  | -20. BONUS DROPSHIPPING | 8. Configurações essenciais  _(35.2MB, msg 143)_
+142. [2022-07-25] #F142 1. M2 A5 |  | -20. BONUS DROPSHIPPING | 9. Comprando e configurando um domínio  _(28.7MB, msg 144)_
+143. [2022-07-25] #F143 1. M2 A6 |  | -20. BONUS DROPSHIPPING | 10. Logo e banner em tempo recorde  _(38.5MB, msg 145)_
+144. [2022-07-25] #F144 1. M2 A7 |  | -20. BONUS DROPSHIPPING | 11. Configuração completa do tema  _(77.1MB, msg 146)_
+145. [2022-07-25] #F145 1. M2 A8 |  | -20. BONUS DROPSHIPPING | 12. Configurando a Yampi como checkout  _(29.1MB, msg 147)_
+146. [2022-07-25] #F146 1. M2 A9 |  | -20. BONUS DROPSHIPPING | 13. Integrando o mercado pago na Yampi  _(12.3MB, msg 148)_
+147. [2022-07-25] #F147 1. M2 A10 |  | -20. BONUS DROPSHIPPING | 14. Aplicativos e extensões que você irá precisar  _(31.0MB, msg 149)_
+148. [2022-07-25] #F148 1. M3 A1 - Produto vencedor |  | -20. BONUS DROPSHIPPING | 15. Pilares de um produto vencedor  _(47.6MB, msg 150)_
+149. [2022-07-25] #F149 1. M3 A2 - Produtos para não vender |  | -20. BONUS DROPSHIPPING | 16. O que não vender de jeito nenhum  _(46.9MB, msg 151)_
+150. [2022-07-25] #F150 1. M3 A3 - Qual fornecedor |  | -20. BONUS DROPSHIPPING | 17. Qual fornecedor usar  _(76.7MB, msg 152)_
+151. [2022-07-25] #F151 1. M3 A4 - Onde encontrar os produtos |  | -20. BONUS DROPSHIPPING | 18. Criando sua esteira de produtos no Trello  _(92.4MB, msg 153)_
+152. [2022-07-25] #F152 1. M3 A5 - Como encontrar produtos vencedores |  | -20. BONUS DROPSHIPPING | 19. Como encontrar produtos vencedores (na prática)  _(74.2MB, msg 154)_
+153. [2022-07-25] #F153 1. M3 A6 - Como importar um produto para sua loja |  | -20. BONUS DROPSHIPPING | 20. Como importar produtos para sua loja em segundos  _(14.1MB, msg 155)_
+154. [2022-07-25] #F154 1. M3 A7 - Como precificar um produto |  | -20. BONUS DROPSHIPPING | 21. Como precificar um produto  _(57.0MB, msg 156)_
+155. [2022-07-25] #F155 1. M3 A8 - Onde encontrar bons criativos |  | -20. BONUS DROPSHIPPING | 22. Onde encontrar criativos bons  _(37.2MB, msg 157)_
+156. [2022-07-25] #F156 1. M3 A9 - Copywriting para dropshipping |  | -20. BONUS DROPSHIPPING | 23. Copywriting para Dropshipping  _(88.9MB, msg 158)_
+157. [2022-07-25] #F157 1. M3 A11 - vendi. e agora |  | -20. BONUS DROPSHIPPING | 24. Vendi E agora  _(38.4MB, msg 159)_
+158. [2022-07-25] #F158 1. M4 - A1 |  | -20. BONUS DROPSHIPPING | 25. O poder do TikTok ADS  _(19.3MB, msg 160)_
+159. [2022-07-25] #F159 1. M4 - A2 |  | -20. BONUS DROPSHIPPING | 26. Mineração de produtos no TikTok  _(31.8MB, msg 161)_
+160. [2022-07-25] #F160 1. M4 - A3 |  | -20. BONUS DROPSHIPPING | 27. Como baixar vídeos para usar no TikTok ADS  _(19.2MB, msg 162)_
+161. [2022-07-25] #F161 1. M4 - A4 |  | -20. BONUS DROPSHIPPING | 28. Criando conta no TikTok e configurando pixel  _(21.0MB, msg 163)_
+162. [2022-07-25] #F162 1. M4 - A5 |  | -20. BONUS DROPSHIPPING | 29. Criando sua primeira campanha  _(72.0MB, msg 164)_
+163. [2022-07-25] #F163 1. M4 - A6 |  | -20. BONUS DROPSHIPPING | 30. Otimizações e métricas  _(39.9MB, msg 165)_
+164. [2022-07-25] #F164 1. M4 - A7 |  | -20. BONUS DROPSHIPPING | 31. Cartões recusados  _(67.8MB, msg 166)_
+165. [2022-07-25] #F165 1. FinalVideo_1650291574.974273 |  | -21. BÔNUS - MÉTODO MAGALU | 1. Apresentação  _(56.7MB, msg 167)_
+166. [2022-07-25] #F166 1. O que é o parceiro magalu |  | -21. BÔNUS - MÉTODO MAGALU | 2. O que é parceiro Magalu  _(48.7MB, msg 168)_
+167. [2022-07-25] #F167 1. Restrições  |  | -21. BÔNUS - MÉTODO MAGALU | 3. Restrições  _(55.8MB, msg 169)_
+168. [2022-07-25] #F168 1. Aula 1 - como criar sua loja |  | -21. BÔNUS - MÉTODO MAGALU | 4. Como criar sua loja (aula 1)  _(6.5MB, msg 170)_
+169. [2022-07-25] #F169 1. Aula 02 - como criar sua loja |  | -21. BÔNUS - MÉTODO MAGALU | 5. Como criar sua loja (aula 2)  _(44.3MB, msg 171)_
+170. [2022-07-25] #F170 1. Aula 01 - Comissões  |  | -21. BÔNUS - MÉTODO MAGALU | 6. Comissões (aula 1)  _(43.3MB, msg 172)_
+171. [2022-07-25] #F171 1. Aula 02 - comissões |  | -21. BÔNUS - MÉTODO MAGALU | 7. Comissões (aula 2)  _(11.3MB, msg 173)_
+172. [2022-07-25] #F172 1. Aula 03 - comissões |  | -21. BÔNUS - MÉTODO MAGALU | 8. Comissões (aula 3)  _(68.2MB, msg 174)_
+173. [2022-07-25] #F173 1. Canais oficiais  |  | -21. BÔNUS - MÉTODO MAGALU | 9. Canais oficiais  _(26.5MB, msg 175)_
+174. [2022-07-25] #F174 1. O que posso e não posso fazer  |  | -21. BÔNUS - MÉTODO MAGALU | 10. O que posso e não posso fazer como parceiro  _(52.9MB, msg 176)_
+175. [2022-07-25] #F175 1. aula 01 - Divulgação na prática |  | -21. BÔNUS - MÉTODO MAGALU | 11. Divulgação na prática (aula 1)  _(20.9MB, msg 177)_
+176. [2022-07-25] #F176 1. Aula 02 - divulgação na prática  |  | -21. BÔNUS - MÉTODO MAGALU | 12. Divulgação na prática (aula 2)  _(45.9MB, msg 178)_
+177. [2022-07-25] #F177 1. baixandoapp |  | -22. BÔNUS - MÉTODO AVATAR | 1. Aula 01  _(8.0MB, msg 179)_
+178. [2022-07-25] #F178 1. criaçãoavatar |  | -22. BÔNUS - MÉTODO AVATAR | 2. Aula 02  _(87.6MB, msg 180)_
+179. [2022-07-25] #F179 1. conta-redefinir |  | -22. BÔNUS - MÉTODO AVATAR | 3. Aula 03  _(17.2MB, msg 181)_
+180. [2022-07-25] #F180 1. escolhendoposes |  | -22. BÔNUS - MÉTODO AVATAR | 4. Aula 04  _(34.8MB, msg 182)_
+181. [2022-07-25] #F181 1. fundopng |  | -22. BÔNUS - MÉTODO AVATAR | 5. Aula 05  _(37.7MB, msg 183)_
+182. [2022-07-25] #F182 1. fundoimagem |  | -22. BÔNUS - MÉTODO AVATAR | 6. Aula 06  _(30.3MB, msg 184)_
+183. [2022-07-25] #F183 1. cenarios |  | -22. BÔNUS - MÉTODO AVATAR | 7. Aula 07  _(57.5MB, msg 185)_
+184. [2022-07-25] #F184 1. diamantefundo |  | -22. BÔNUS - MÉTODO AVATAR | 8. Aula 08  _(30.6MB, msg 186)_
+185. [2022-07-25] #F185 1. posefavorita |  | -22. BÔNUS - MÉTODO AVATAR | 9. Aula 09  _(16.3MB, msg 187)_
+186. [2022-07-25] #F186 1. missaoitem |  | -22. BÔNUS - MÉTODO AVATAR | 10. Aula 10  _(39.5MB, msg 188)_
+187. [2022-07-25] #F187 1. look-trajes |  | -22. BÔNUS - MÉTODO AVATAR | 11. Aula 11  _(70.2MB, msg 189)_
+188. [2022-07-25] #F188 1. apresentando |  | -22. BÔNUS - MÉTODO AVATAR | 12. Aula 12  _(38.9MB, msg 190)_

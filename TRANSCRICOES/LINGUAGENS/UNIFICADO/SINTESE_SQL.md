@@ -1,3 +1,9 @@
+> ⚠️ **LEGADO (congelado em 2026-09-09).** Este documento é do método antigo ("Top 10 cursos",
+> pré-realinhamento de 02/09/2026) e cobre só 5 cursos, sem a estrutura de `GRADE_sql.md`
+> (módulos por subtópico, MySQL como espinha dorsal). Não usar como fonte de estudo atual —
+> ver `SINTESE_SQL_MODULOS_1_3.md` para a versão vigente. Mantido só como referência histórica
+> e banco de frases já fundidas que pode ser reaproveitado ao escrever a versão nova.
+
 # LINGUAGENS — SQL: Curso Único Sintetizado
 
 > **Nota de metodologia:** este material funde o conteúdo dos 5 cursos do Top 10 de Linguagens (SQL Impressionador-Hashtag, Banco de Dados Relacional SQL-IFPB, Python and SQL Essentials for Data/AI/ML, Master Modern SQL and PostgreSQL, Real-World SQL Projects). Onde 2+ cursos explicavam o mesmo conceito, o texto abaixo funde os ângulos complementares numa única explicação — sem repetir a mesma ideia duas vezes. Onde um curso trouxe algo que os outros não cobriram (ex: modelo entidade-relacionamento do IFPB, tipos de dados com tamanho em bytes do Essentials, DROP vs TRUNCATE do Master, consultas avançadas do Real-World SQL Projects), esse conteúdo foi preservado e incorporado. Cada seção indica entre parênteses de qual(is) curso(s) veio a base.

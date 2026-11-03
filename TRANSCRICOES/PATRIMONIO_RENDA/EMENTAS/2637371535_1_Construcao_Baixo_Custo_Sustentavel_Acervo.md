@@ -1,0 +1,96 @@
+# ##1 🔥Construção Baixo Custo Sustentável - Acervo
+
+- canal_id: `2637371535`
+- videos encontrados: **87**
+- mensagens lidas: 94 (limite 1000)
+- area/subarea: `patrimonio_renda/reforma_construcao`
+
+## Ementa (ordem cronologica = ordem do curso)
+
+  1. [2025-03-23] #F01 APRESENTAÇÃO - By @xEistibus ❤️‍🔥 |  | 00.1 INTRODUÇÃO | =1. APRESENTAÇÃO  _(91.7MB, msg 6)_
+  2. [2025-03-23] #F02 1.1 Características do Terreno - By @xEistibus ❤️‍🔥 |  | 01.0 TERRENO | =1.1 Características do Terreno  _(130.5MB, msg 7)_
+  3. [2025-03-23] #F03 1.2 Topografia - Geometria do terreno - By @xEistibus ❤️‍🔥 |  | 01.0 TERRENO | =1.2 Topografia - Geometria do terreno  _(74.0MB, msg 8)_
+  4. [2025-03-23] #F04 Projeto Quando e Por quê - By @xEistibus ❤️‍🔥 |  | 02.0 PROJETO | =1. Projeto Quando e Por quê  _(85.4MB, msg 9)_
+  5. [2025-03-23] #F05 Tipos de projetos - By @xEistibus ❤️‍🔥 |  | 02.0 PROJETO | =2. Tipos de projetos  _(202.1MB, msg 10)_
+  6. [2025-03-23] #F06 Ambientes - By @xEistibus ❤️‍🔥 |  | 02.0 PROJETO | =3. Ambientes  _(78.6MB, msg 11)_
+  7. [2025-03-23] #F07 Ergonomia e Tamanhos - By @xEistibus ❤️‍🔥 |  | 02.0 PROJETO | =4. Ergonomia e Tamanhos  _(66.9MB, msg 12)_
+  8. [2025-03-23] #F08 Usando o Sol e o Vento a seu favor - By @xEistibus ❤️‍🔥 |  | 02.0 PROJETO | =5. Usando o Sol e o Vento a seu favor  _(56.6MB, msg 13)_
+  9. [2025-03-23] #F09 Etapas da Obra - By @xEistibus ❤️‍🔥 |  | 03.0 SERVIÇOS PRELIMINARES | =1. Etapas da Obra  _(52.7MB, msg 14)_
+ 10. [2025-03-23] #F10 Serviços Preliminares - By @xEistibus ❤️‍🔥 |  | 03.0 SERVIÇOS PRELIMINARES | =2. Serviços Preliminares  _(45.2MB, msg 15)_
+ 11. [2025-03-23] #F11 Fundações - By @xEistibus ❤️‍🔥 |  | 04.0 INFRAESTRUTURA | =1. Fundações  _(123.4MB, msg 16)_
+ 12. [2025-03-23] #F12 Convencional Concreto Armado In-Loco e Al - By @xEistibus ❤️‍🔥 |  | 05.0 SUPERESTRUTURA | =1. Convencional Concreto Armado In-Loco e Alvenaria de Bloco Cerâmico 8 Furos (Baiano)  _(95.4MB, msg 17)_
+ 13. [2025-03-23] #F13 Alvenaria Estrutural - By @xEistibus ❤️‍🔥 |  | 05.0 SUPERESTRUTURA | =2. Alvenaria Estrutural  _(86.9MB, msg 18)_
+ 14. [2025-03-23] #F14 Tijolo Ecológico - By @xEistibus ❤️‍🔥 |  | 05.0 SUPERESTRUTURA | =3. Tijolo Ecológico  _(82.6MB, msg 19)_
+ 15. [2025-03-23] #F15 Light Steel Frame + Wood Frame + Drywall - By @xEistibus ❤️‍🔥 |  | 05.0 SUPERESTRUTURA | =6. Light Steel Frame + Wood Frame + Drywall  _(70.6MB, msg 20)_
+ 16. [2025-03-23] #F16 Casa de Isopor (EPS) - By @xEistibus ❤️‍🔥 |  | 05.0 SUPERESTRUTURA | =7. Casa de Isopor (EPS)  _(55.8MB, msg 21)_
+ 17. [2025-03-23] #F17 Casa Container - By @xEistibus ❤️‍🔥 |  | 05.0 SUPERESTRUTURA | =8. Casa Container  _(89.6MB, msg 22)_
+ 18. [2025-03-23] #F18 Lajes - By @xEistibus ❤️‍🔥 |  | 05.0 SUPERESTRUTURA | =9. Lajes  _(119.8MB, msg 23)_
+ 19. [2025-03-23] #F19 Lajes 2 - By @xEistibus ❤️‍🔥 |  | 05.0 SUPERESTRUTURA | =10. Lajes 2  _(59.9MB, msg 24)_
+ 20. [2025-03-23] #F20 Pré-Moldados - By @xEistibus ❤️‍🔥 |  | 05.0 SUPERESTRUTURA | =11. Pré-Moldados  _(410.0MB, msg 25)_
+ 21. [2025-03-23] #F21 Concreto Celular - By @xEistibus ❤️‍🔥 |  | 05.0 SUPERESTRUTURA | =13. Concreto Celular  _(238.4MB, msg 26)_
+ 22. [2025-03-23] #F22 Comparativo com Outros Blocos - By @xEistibus ❤️‍🔥 |  | 05.1 TIJOLO ECOLÓGICO | =1. Comparativo com Outros Blocos  _(130.5MB, msg 27)_
+ 23. [2025-03-23] #F23 Projetos e Ligações em Outras Estruturas - part1 - By @xEistibus ❤️‍🔥 |  | 05.1 TIJOLO ECOLÓGICO | =2. Projetos e Ligações em Outras Estruturas  _(71.1MB, msg 28)_
+ 24. [2025-03-23] #F24 Projetos e Ligações em Outras Estruturas - part2 - By @xEistibus ❤️‍🔥 |  | 05.1 TIJOLO ECOLÓGICO | =2. Projetos e Ligações em Outras Estruturas  _(328.2MB, msg 29)_
+ 25. [2025-03-23] #F25 Fabricação, Normas e Comprovação Científica - By @xEistibus ❤️‍🔥 |  | 05.1 TIJOLO ECOLÓGICO | =3. Fabricação, Normas e Comprovação Científica  _(324.1MB, msg 30)_
+ 26. [2025-03-23] #F26 Treinamento em Execução e Autoconstrução - By @xEistibus ❤️‍🔥 |  | 05.1 TIJOLO ECOLÓGICO | =4. Treinamento em Execução e Autoconstrução  _(294.2MB, msg 31)_
+ 27. [2025-03-23] #F27 Treinamento em Execução e Autoconstrução - By @xEistibus ❤️‍🔥 |  | 05.1 TIJOLO ECOLÓGICO | =4. Treinamento em Execução e Autoconstrução  _(285.1MB, msg 32)_
+ 28. [2025-03-23] #F28 Acabamentos, Compra e Patologias - By @xEistibus ❤️‍🔥 |  | 05.1 TIJOLO ECOLÓGICO | =6. Acabamentos, Compra e Patologias  _(236.8MB, msg 33)_
+ 29. [2025-03-23] #F29 Acabamentos, Compra e Patologias - By @xEistibus ❤️‍🔥 |  | 05.1 TIJOLO ECOLÓGICO | =6. Acabamentos, Compra e Patologias  _(222.7MB, msg 34)_
+ 30. [2025-03-23] #F30 Instalações Elétricas e Hidráulicas - By @xEistibus ❤️‍🔥 |  | 06.0 INSTALAÇÕES RESIDENCIAIS | =1. Instalações Elétricas e Hidráulicas  _(120.9MB, msg 35)_
+ 31. [2025-03-23] #F31 Iluminação - By @xEistibus ❤️‍🔥 |  | 06.0 INSTALAÇÕES RESIDENCIAIS | =2. Iluminação  _(75.0MB, msg 36)_
+ 32. [2025-03-23] #F32 Coberturas - By @xEistibus ❤️‍🔥 |  | 07.0 COBERTURAS | =1. Coberturas  _(144.5MB, msg 37)_
+ 33. [2025-03-23] #F33 Coberturas 2 - By @xEistibus ❤️‍🔥 |  | 07.0 COBERTURAS | =2. Coberturas 2  _(101.4MB, msg 38)_
+ 34. [2025-03-23] #F34 Telhado Verde e Telha Sanduiche - By @xEistibus ❤️‍🔥 |  | 07.0 COBERTURAS | =3. Telhado Verde e Telha Sanduiche  _(50.9MB, msg 39)_
+ 35. [2025-03-23] #F35 Esquadrias - By @xEistibus ❤️‍🔥 |  | 08.0 ABERTURAS E ESQUADRIAS | =1. Esquadrias  _(149.8MB, msg 40)_
+ 36. [2025-03-23] #F36 Aberturas - By @xEistibus ❤️‍🔥 |  | 08.0 ABERTURAS E ESQUADRIAS | =2. Aberturas  _(59.7MB, msg 41)_
+ 37. [2025-03-23] #F37 Forros - By @xEistibus ❤️‍🔥 |  | 09.0 ACABAMENTOS | =1. Forros  _(81.0MB, msg 42)_
+ 38. [2025-03-23] #F38 Pisos - By @xEistibus ❤️‍🔥 |  | 09.0 ACABAMENTOS | =2. Pisos  _(120.4MB, msg 43)_
+ 39. [2025-03-23] #F39 Pisos 2 - By @xEistibus ❤️‍🔥 |  | 09.0 ACABAMENTOS | =3. Pisos 2  _(213.1MB, msg 44)_
+ 40. [2025-03-23] #F40 Pisos 3 - By @xEistibus ❤️‍🔥 |  | 09.0 ACABAMENTOS | =4. Pisos 3  _(199.6MB, msg 45)_
+ 41. [2025-03-23] #F41 Parede - By @xEistibus ❤️‍🔥 |  | 09.0 ACABAMENTOS | =5. Parede  _(65.7MB, msg 46)_
+ 42. [2025-03-23] #F42 Paredes Baixo Custo - By @xEistibus ❤️‍🔥 |  | 09.0 ACABAMENTOS | =6. Paredes Baixo Custo  _(319.2MB, msg 47)_
+ 43. [2025-03-23] #F43 Paredes Preços - By @xEistibus ❤️‍🔥 |  | 09.0 ACABAMENTOS | =7. Paredes Preços  _(93.2MB, msg 48)_
+ 44. [2025-03-23] #F44 Bancadas - By @xEistibus ❤️‍🔥 |  | 09.0 ACABAMENTOS | =8. Bancadas  _(143.5MB, msg 49)_
+ 45. [2025-03-23] #F45 Metais, Louças e Cubas - By @xEistibus ❤️‍🔥 |  | 09.0 ACABAMENTOS | =9. Metais, Louças e Cubas  _(191.5MB, msg 50)_
+ 46. [2025-03-23] #F46 Parede Difereciada - By @xEistibus ❤️‍🔥 |  | 09.0 ACABAMENTOS | =10. Parede Difereciada  _(41.2MB, msg 51)_
+ 47. [2025-03-23] #F47 Estilos - By @xEistibus ❤️‍🔥 |  | 10.0 MOBILIÁRIO E DECORAÇÃO | =1. Estilos  _(303.1MB, msg 52)_
+ 48. [2025-03-23] #F48 ORÇAMENTOS CUSTOS INDIRETOS, COMPRA DE FÁBRICA, QUADRO DE - By @xEistibus ❤️‍🔥 |  | 11.0 ORÇAMENTO | =1. ORÇAMENTOS CUSTOS INDIRETOS, COMPRA DE FÁBRICA, QUADRO DE CONCORRENCIA  _(278.0MB, msg 53)_
+ 49. [2025-03-23] #F49 ORÇAMENTO ESTIMATIVA INICIAL AO EXECUTIVO - By @xEistibus ❤️‍🔥 |  | 11.0 ORÇAMENTO | =2. ORÇAMENTO ESTIMATIVA INICIAL AO EXECUTIVO  _(318.6MB, msg 54)_
+ 50. [2025-03-23] #F50 ORÇAMENTO ESTIMATIVA INICIAL AO EXECUTIVO - By @xEistibus ❤️‍🔥 |  | 11.0 ORÇAMENTO | =2. ORÇAMENTO ESTIMATIVA INICIAL AO EXECUTIVO  _(404.3MB, msg 55)_
+ 51. [2025-03-23] #F51 Introdução - By @xEistibus ❤️‍🔥 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =1. Introdução  _(237.7MB, msg 56)_
+ 52. [2025-03-23] #F52 Estudo do Solo - By @xEistibus ❤️‍🔥 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =2. Estudo do Solo  _(387.2MB, msg 57)_
+ 53. [2025-03-23] #F53 Materiais Naturais para Construção 1 - By @xEistibus ❤️‍🔥 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =3. Materiais Naturais para Construção 1  _(236.1MB, msg 58)_
+ 54. [2025-03-23] #F54 Materiais Naturais para Construção 2 - By @xEistibus ❤️‍🔥 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =4. Materiais Naturais para Construção 2  _(252.0MB, msg 59)_
+ 55. [2025-03-23] #F55 Materiais Naturais para Construção 3 - By @xEistibus ❤️‍🔥 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =5. Materiais Naturais para Construção 3  _(205.8MB, msg 60)_
+ 56. [2025-03-23] #F56 Técnicas de Bioconstrução - By @xEistibus ❤️‍🔥 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =6. Técnicas de Bioconstrução  _(261.9MB, msg 61)_
+ 57. [2025-03-23] #F57 Pau a Pique e Taipa de Pilão - By @xEistibus ❤️‍🔥 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =7. Pau a Pique e Taipa de Pilão  _(202.2MB, msg 62)_
+ 58. [2025-03-23] #F58 COB - By @xEistibus ❤️‍🔥 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =8. COB  _(220.5MB, msg 63)_
+ 59. [2025-03-23] #F59 Telhado Verde - By @xEistibus ❤️‍🔥 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =9. Telhado Verde  _(353.5MB, msg 64)_
+ 60. [2025-03-23] #F60 Paredes e muros de arrimo com pneus - By @xEistibus ❤️‍🔥 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =10. Paredes e muros de arrimo com pneus  _(347.0MB, msg 65)_
+ 61. [2025-03-23] #F61 Pisos e argamassas de solo cimento - By @xEistibus ❤️‍🔥 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =11. Pisos e argamassas de solo cimento  _(370.1MB, msg 66)_
+ 62. [2025-03-23] #F62 Reboco natural, calfitice, sistema cobra e geotintas - By @xEistibus ❤️‍🔥 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =12. Reboco natural, calfitice, sistema cobra e geotintas  _(518.0MB, msg 67)_
+ 63. [2025-03-23] #F63 Manejo de Águas - By @xEistibus ❤️‍🔥 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =13. Manejo de Águas  _(375.8MB, msg 68)_
+ 64. [2025-03-23] #F64 Manejo de Águas - By @xEistibus ❤️‍🔥 |  | 12.0 BIOCONSTRUÇÃO E AUTOCONSTRUÇÃO | =13. Manejo de Águas  _(402.4MB, msg 69)_
+ 65. [2025-03-23] #F65 Encontro com Alunos #11 Janeiro 2022 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =1. Encontro com Alunos #11 Janeiro 2022  _(373.7MB, msg 70)_
+ 66. [2025-03-23] #F66 Encontro com Alunos #12 Fevereiro 2022 - part1 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =2. Encontro com Alunos #12 Fevereiro 2022  _(249.3MB, msg 71)_
+ 67. [2025-03-23] #F67 Encontro com Alunos #12 Fevereiro 2022 - part2 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =2. Encontro com Alunos #12 Fevereiro 2022  _(414.3MB, msg 72)_
+ 68. [2025-03-23] #F68 Encontro com Alunos #15 Maio 2022 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =3. Encontro com Alunos #15 Maio 2022  _(401.3MB, msg 73)_
+ 69. [2025-03-23] #F69 Encontro com Alunos #16 Junho 2022 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =4. Encontro com Alunos #16 Junho 2022  _(127.6MB, msg 74)_
+ 70. [2025-03-23] #F70 4º WorkShop Dia 1 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =5. 4º WorkShop Dia 1  _(191.0MB, msg 75)_
+ 71. [2025-03-23] #F71 4º WorkShop Dia 1 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =5. 4º WorkShop Dia 1  _(176.1MB, msg 76)_
+ 72. [2025-03-23] #F72 4º Workshop Dia 2 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =6. 4º Workshop Dia 2  _(147.0MB, msg 77)_
+ 73. [2025-03-23] #F73 4º Workshop Dia 2 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =6. 4º Workshop Dia 2  _(154.8MB, msg 78)_
+ 74. [2025-03-23] #F74 4º Workshop Dia 3 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =7. 4º Workshop Dia 3  _(185.4MB, msg 79)_
+ 75. [2025-03-23] #F75 4º Workshop Dia 3 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =7. 4º Workshop Dia 3  _(195.9MB, msg 80)_
+ 76. [2025-03-23] #F76 5º Workshop Dia 1 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =8. 5º Workshop Dia 1  _(138.8MB, msg 81)_
+ 77. [2025-03-23] #F77 5º Workshop Dia 1 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =8. 5º Workshop Dia 1  _(140.1MB, msg 82)_
+ 78. [2025-03-23] #F78 5º Workshop Dia 2 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =9. 5º Workshop Dia 2  _(175.6MB, msg 83)_
+ 79. [2025-03-23] #F79 5º Workshop Dia 2 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =9. 5º Workshop Dia 2  _(189.0MB, msg 84)_
+ 80. [2025-03-23] #F80 5º Workshop Dia 3 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =9. 5º Workshop Dia 3  _(215.3MB, msg 85)_
+ 81. [2025-03-23] #F81 5º Workshop Dia 3 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =9. 5º Workshop Dia 3  _(215.4MB, msg 86)_
+ 82. [2025-03-23] #F82 MINI CURSO MAIO DIA 1 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =10. MINI CURSO MAIO DIA 1  _(200.7MB, msg 87)_
+ 83. [2025-03-23] #F83 MINI CURSO MAIO DIA 1 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =10. MINI CURSO MAIO DIA 1  _(187.8MB, msg 88)_
+ 84. [2025-03-23] #F84 MINI CURSO MAIO DIA 2 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =11. MINI CURSO MAIO DIA 2  _(522.1MB, msg 89)_
+ 85. [2025-03-23] #F85 MINI CURSO MAIO DIA 2 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =11. MINI CURSO MAIO DIA 2  _(598.1MB, msg 90)_
+ 86. [2025-03-23] #F86 Encontro com Alunos #17 Julho 2022 - part1 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =12. Encontro com Alunos #17 Julho 2022  _(207.7MB, msg 91)_
+ 87. [2025-03-23] #F87 Encontro com Alunos #17 Julho 2022 - part2 - By @xEistibus ❤️‍🔥 |  | 16.0 GRAVAÇÃO DOS EVENTOS | =12. Encontro com Alunos #17 Julho 2022  _(67.6MB, msg 92)_
