@@ -20,7 +20,7 @@ API_ID   = int(os.getenv("TELEGRAM_API_ID"))
 API_HASH = os.getenv("TELEGRAM_API_HASH")
 
 async def listar_canais():
-    async with TelegramClient(str(SESSIONS_DIR / "bit42"), API_ID, API_HASH) as client:
+    async with TelegramClient(str(SESSIONS_DIR / "bit42_mod1"), API_ID, API_HASH) as client:
         print("Conectado!\n")
         print(f"{'ID':<15} {'Tipo':<10} {'Nome'}")
         print("-" * 70)

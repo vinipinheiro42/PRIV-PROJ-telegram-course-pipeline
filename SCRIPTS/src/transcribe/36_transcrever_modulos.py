@@ -55,6 +55,72 @@ load_dotenv()
 MODELO_WHISPER = "base"
 SESSION = "bit42_mod1"
 
+# IDIOMA POR CURSO — NUNCA global.
+# Licao cara (2026-10-07): fixei IDIOMA="pt" global assumindo que o corpus todo era PT-BR.
+# Errado: metade dos cursos de SQL e em ingles. Forcar "pt" sobre audio em ingles produz
+# transcricao MUITO pior que nao passar idioma nenhum — o decoder entra em loop
+# ("o que e do que e do que e...") e inventa palavras ("expandimento", "prisionecer").
+# Regra: so declarar o idioma de um curso depois de CONFERIR o audio/transcricao dele.
+# Curso ausente deste dict -> None -> autodeteccao do Whisper (comportamento original, seguro).
+IDIOMA_CURSO = {
+    "I":    "pt",   # SQL Impressionador-Hashtag (BR) — conferido
+    "IFPB": "pt",   # Banco de Dados Relacional IFPB (BR) — conferido
+    "M":    "en",   # Master Modern SQL and PostgreSQL — conferido 2026-10-07
+    "RW":   "en",   # Real-World SQL Projects — conferido 2026-10-07
+    "E":    "en",   # Python and SQL Essentials
+    "B":    "en",   # The Complete SQL and Power BI Bootcamp
+    "GA4":  "en",   # Query GA4 Data In Google BigQuery
+}
+
+# initial_prompt: "aquece" o decoder com o vocabulario do dominio antes de transcrever.
+# Sem isso, termos tecnicos viram ruido fonetico — casos reais medidos no modulo 12 de SQL
+# (2026-10-06): "brModelo"->"bermodeiro", "ator"->"a torre", "generos"->"chaneros",
+# "auto-relacionamento"->"alto relacionamento". Custo zero de tempo.
+# Indexado por (subarea, idioma) — o prompt TEM que estar no mesmo idioma do audio,
+# senao ele puxa o decoder pro idioma errado (mesma armadilha do IDIOMA global).
+PROMPT_DOMINIO = {
+    ("sql", "pt"): (
+        "Aula de banco de dados e SQL em portugues. Vocabulario: SQL, MySQL, PostgreSQL, "
+        "SQL Server, Oracle, brModelo, modelo entidade-relacionamento, DER, entidade, atributo, "
+        "cardinalidade, chave primaria, chave estrangeira, normalizacao, forma normal, "
+        "dependencia funcional, algebra relacional, tupla, SELECT, WHERE, GROUP BY, HAVING, "
+        "ORDER BY, INNER JOIN, LEFT JOIN, subquery, consulta aninhada, view, visao materializada, "
+        "stored procedure, function, trigger, cursor, PL/pgSQL, transacao, commit, rollback, ACID."
+    ),
+    ("sql", "en"): (
+        "Database and SQL lecture. Vocabulary: SQL, MySQL, PostgreSQL, SQL Server, Oracle, "
+        "entity-relationship model, ERD, entity, attribute, cardinality, primary key, foreign key, "
+        "normalization, normal form, functional dependency, relational algebra, tuple, SELECT, "
+        "WHERE, GROUP BY, HAVING, ORDER BY, INNER JOIN, LEFT JOIN, subquery, CTE, view, "
+        "materialized view, stored procedure, function, trigger, cursor, PL/pgSQL, window function, "
+        "transaction, commit, rollback, ACID."
+    ),
+    ("excel", "pt"): (
+        "Aula de Excel em portugues. Vocabulario: Excel, planilha, celula, intervalo, "
+        "PROCV, PROCX, SE, SOMASE, CONT.SE, tabela dinamica, formatacao condicional, "
+        "validacao de dados, referencia absoluta, referencia relativa, macro, VBA."
+    ),
+    ("excel", "en"): (
+        "Excel lecture. Vocabulary: Excel, spreadsheet, cell, range, VLOOKUP, XLOOKUP, IF, "
+        "SUMIF, COUNTIF, pivot table, conditional formatting, data validation, "
+        "absolute reference, relative reference, macro, VBA."
+    ),
+}
+# Fallback por idioma quando a subarea nao tem vocabulario proprio cadastrado.
+PROMPT_DEFAULT = {
+    "pt": "Aula tecnica de tecnologia da informacao, em portugues do Brasil.",
+    "en": "Technical lecture on information technology.",
+}
+
+
+def config_audio(subarea: str, curso: str):
+    """Devolve (idioma, initial_prompt) para um video. idioma None = autodeteccao."""
+    idioma = IDIOMA_CURSO.get(curso)
+    if idioma is None:
+        return None, None  # curso nao conferido: nao arriscar, deixa o Whisper decidir
+    prompt = PROMPT_DOMINIO.get((subarea, idioma)) or PROMPT_DEFAULT.get(idioma)
+    return idioma, prompt
+
 # diretorios onde procurar transcricoes pre-existentes para migrar
 DIRS_LEGADO = [TRANSCRICOES / "ANALISE_DADOS", TRANSCRICOES / "ANALISE_DE_DADOS"]
 
@@ -157,7 +223,9 @@ def indexar_legado(cod2msg):
 
 
 # ---------------------------------------------------------------- transcricao
-async def baixar_e_transcrever(client, canal_id, msg_id, model, tmp: Path):
+async def baixar_e_transcrever(client, canal_id, msg_id, model, tmp: Path, logf: Path = None,
+                                tentativas_download: int = 5, prompt_dominio: str = None,
+                                idioma: str = None):
     msgs = await client.get_messages(canal_id, ids=[msg_id])
     if not msgs or msgs[0] is None:
         raise RuntimeError(f"msg {msg_id} nao encontrada no canal {canal_id}")
@@ -166,13 +234,46 @@ async def baixar_e_transcrever(client, canal_id, msg_id, model, tmp: Path):
         raise RuntimeError(f"msg {msg_id} nao tem media")
     mime = getattr(msg.media.document, "mime_type", "") or ""
     ext = mimetypes.guess_extension(mime) or ".mp4"
+    tamanho_esperado = getattr(msg.media.document, "size", None)
     caminho = tmp / f"{msg_id}{ext}"
-    await client.download_media(msg, file=str(caminho))
-    mb = caminho.stat().st_size / 1024 / 1024
-    segments, _info = model.transcribe(str(caminho), beam_size=5)
-    texto = " ".join(seg.text.strip() for seg in segments)
+
+    ultimo_erro = None
+    for tentativa in range(1, tentativas_download + 1):
+        if tentativa > 1:
+            espera = 5 * (2 ** (tentativa - 2))  # 5, 10, 20, 40s
+            if logf:
+                log(f"    retry download em {espera}s (tentativa {tentativa}/{tentativas_download})...", logf)
+            await asyncio.sleep(espera)
+            if not client.is_connected():
+                await client.connect()
+        caminho.unlink(missing_ok=True)
+        await client.download_media(msg, file=str(caminho))
+        tamanho_real = caminho.stat().st_size
+        if tamanho_esperado and tamanho_real != tamanho_esperado:
+            ultimo_erro = (
+                f"download truncado: {tamanho_real} de {tamanho_esperado} bytes "
+                f"esperados (tentativa {tentativa}/{tentativas_download})"
+            )
+            if logf:
+                log(f"    {ultimo_erro}", logf)
+            continue
+        try:
+            segments, _info = model.transcribe(
+                str(caminho),
+                beam_size=5,
+                language=idioma,
+                initial_prompt=prompt_dominio,
+            )
+            texto = " ".join(seg.text.strip() for seg in segments)
+        except Exception as e:
+            ultimo_erro = f"{type(e).__name__} ao decodificar (tentativa {tentativa}/{tentativas_download}): {e}"
+            continue
+        mb = tamanho_real / 1024 / 1024
+        caminho.unlink(missing_ok=True)
+        return (msg.text or "").strip(), texto, mb
+
     caminho.unlink(missing_ok=True)
-    return (msg.text or "").strip(), texto, mb
+    raise RuntimeError(ultimo_erro or "falha desconhecida no download")
 
 
 def escrever(destino: Path, v, texto_bruto_msg, transcricao, origem):
@@ -192,12 +293,22 @@ def escrever(destino: Path, v, texto_bruto_msg, transcricao, origem):
 
 async def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("subarea", choices=["excel"])
+    ap.add_argument("subarea", choices=["excel", "sql"])
     ap.add_argument("--area", default="LINGUAGENS")
     ap.add_argument("--timeout-video", type=int, default=2700, help="segundos por video (default 45min)")
     ap.add_argument("--so-migrar", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--modulos", default=None,
+                    help="subconjunto dos modulos do mapa, separado por virgula (ex: 7,8,9,10,11,13). "
+                         "Default: todos os do mapa. Use quando parte dos modulos for coberta por "
+                         "documentacao em vez de transcricao.")
+    ap.add_argument("--pular-modulos", default=None,
+                    help="modulos do mapa a NAO transcrever, separado por virgula (ex: 12). "
+                         "Mutuamente exclusivo com --modulos.")
     args = ap.parse_args()
+
+    if args.modulos and args.pular_modulos:
+        sys.exit("ERRO: use --modulos OU --pular-modulos, nao os dois.")
 
     area_dir = TRANSCRICOES / args.area
     mapa_arq = area_dir / "UNIFICADO" / f"MAPA_MODULOS_{args.subarea}.yaml"
@@ -206,6 +317,16 @@ async def main():
     mapa = yaml.safe_load(mapa_arq.read_text(encoding="utf-8"))
     videos = mapa["videos"]
 
+    mods_ativos = mapa["modulos_mapeados"]
+    if args.modulos:
+        querido = {int(m) for m in args.modulos.split(",") if m.strip()}
+        videos = [v for v in videos if querido & set(v["modulos"])]
+        mods_ativos = sorted(querido)
+    elif args.pular_modulos:
+        pular = {int(m) for m in args.pular_modulos.split(",") if m.strip()}
+        videos = [v for v in videos if not (set(v["modulos"]) <= pular)]
+        mods_ativos = [m for m in mods_ativos if m not in pular]
+
     LOG_DIR.mkdir(parents=True, exist_ok=True)
     logf = LOG_DIR / f"transcrever_modulos_{args.subarea}.log"
 
@@ -213,7 +334,10 @@ async def main():
     cod2msg = indexar_codigos_ementa(area_dir)
     legado = indexar_legado(cod2msg)
 
-    log(f"=== ETAPA 1.4 — {args.subarea} — modulos {mapa['modulos_mapeados']} ===", logf)
+    if args.modulos or args.pular_modulos:
+        log(f"FILTRO DE MODULOS ativo: transcrevendo {mods_ativos} "
+            f"(mapa completo: {mapa['modulos_mapeados']}) -> {len(videos)} de {len(mapa['videos'])} videos", logf)
+    log(f"=== ETAPA 1.4 — {args.subarea} — modulos {mods_ativos} ===", logf)
     log(f"mapa: {len(videos)} videos | codigos de ementa: {len(cod2msg)} | legado indexado: {len(legado)}", logf)
 
     a_migrar, a_transcrever, ja_ok = [], [], []
@@ -268,6 +392,8 @@ async def main():
     try:
         log(f"carregando Whisper '{MODELO_WHISPER}' (cpu/int8)...", logf)
         model = WhisperModel(MODELO_WHISPER, device="cpu", compute_type="int8")
+        _idiomas = {c: IDIOMA_CURSO.get(c) or "auto" for c in sorted({v["curso"] for v in a_transcrever})}
+        log(f"idioma POR CURSO: {_idiomas} | initial_prompt casado com o idioma de cada um", logf)
         client = TelegramClient(
             str(SESSIONS_DIR / SESSION), int(api_id), api_hash,
             connection_retries=10, retry_delay=5, request_retries=5, timeout=30,
@@ -277,8 +403,10 @@ async def main():
                 tmp = Path(tempfile.mkdtemp(prefix="mod_"))
                 try:
                     log(f"[{i}/{len(a_transcrever)}] [{v['curso']}] msg{v['msg_id']:04d} mods{v['modulos']} {v['titulo'][:44]}", logf)
+                    _idioma, _prompt = config_audio(args.subarea, v["curso"])
                     bruto, texto, mb = await asyncio.wait_for(
-                        baixar_e_transcrever(client, v["canal_id"], v["msg_id"], model, tmp),
+                        baixar_e_transcrever(client, v["canal_id"], v["msg_id"], model, tmp, logf,
+                                             prompt_dominio=_prompt, idioma=_idioma),
                         timeout=args.timeout_video,
                     )
                     escrever(v["_destino"], v, bruto, texto, "transcrito por 36_transcrever_modulos.py")

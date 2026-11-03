@@ -116,7 +116,7 @@ async def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("area")
     ap.add_argument("subarea")
-    ap.add_argument("--limit", type=int, default=600, help="mensagens lidas por canal")
+    ap.add_argument("--limit", type=int, default=1000, help="mensagens lidas por canal")
     ap.add_argument(
         "--session",
         default=SESSION_DEFAULT,
@@ -187,15 +187,19 @@ async def main():
                 indice.append(f"| {i} | {nome} | {cid} | ERRO | — |")
                 continue
 
+            truncado = total_msgs >= args.limit
             arq = dest / f"{cid}_{slug(nome)}.md"
             linhas = [
                 f"# {nome}",
                 "",
                 f"- canal_id: `{cid}`",
                 f"- videos encontrados: **{len(videos)}**",
-                f"- mensagens lidas: {total_msgs} (limite {args.limit})",
+                f"- mensagens lidas: {total_msgs} (limite {args.limit})"
+                + (" ⚠️ **TRUNCADO — bateu no limite, canal tem mais mensagens que nao foram lidas. Rode de novo com --limit maior.**" if truncado else ""),
                 f"- area/subarea: `{args.area}/{args.subarea}`",
             ]
+            if truncado:
+                print(f"    ⚠️  TRUNCADO: leu exatamente {total_msgs} msgs (== limite). Rode com --limit maior — as mensagens mais antigas (inicio do curso) provavelmente ficaram de fora.")
             if curso.get("observacao"):
                 linhas.append(f"- observacao (areas.yaml): {curso['observacao']}")
             if curso.get("status"):

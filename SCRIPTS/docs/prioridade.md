@@ -318,7 +318,7 @@ ligada.
 
 ## Realinhamento 2026-09-02 — Top 10 eliminado, unidade = subárea × módulo, .ipynb vira documento vivo
 
-Pedido explícito do Luiz. Três mudanças estruturais no contrato de trabalho, mais a Fase 0 de
+Pedido explícito do Luiz. Três mudanças estruturais no CONTRATO de trabalho, mais a Fase 0 de
 mapeamento executada na mesma sessão.
 
 ### (a) O "Top 10" morreu
@@ -394,6 +394,119 @@ Regras que vão junto:
   (N.M) para o Luiz não perder a referência do que já estudou. Subtópico novo no meio usa sufixo
   (2.2a) em vez de renumerar tudo.
 
+### Reforço de estratégia (2026-10-06) — doc/repo como fonte PRIMÁRIA, não só gap-fill
+
+Pedido explícito do Luiz: quando documentação oficial ou repositório GitHub já cobre um conceito
+com qualidade, **essa é a fonte preferida** — não é preciso esperar o curso transcrito pra
+escrever o subtópico, e não vale manter uma explicação fraca só porque "veio de curso" quando a
+doc cobre melhor o mesmo ponto. Baixar/transcrever vídeo fraco deixa de ser passo obrigatório
+quando a doc/repo já resolve o conceito com qualidade igual ou superior.
+
+Isso **não desvaloriza** o conteúdo do curso: quando o curso tem algo que a doc não tem — um
+exemplo prático aplicado a um contexto específico (ex.: um caso de uso num contexto legal, um
+cenário de negócio real) — esse material é insubstituível e entra do mesmo jeito, combinando as
+duas fontes no mesmo subtópico (teoria pela doc/repo + exemplo prático do curso). Regra geral:
+**nunca perder conteúdo bom pela dificuldade de combinar fontes** — priorizar ser funcional e
+prático na montagem do subtópico, mesmo que isso signifique mesclar doc oficial e transcrição no
+mesmo bloco de texto, em vez de descartar um lado por complexidade de integração.
+
+Isso não substitui o contrato de procedência da seção acima — toda fonte continua precisando ser
+citada, gap-fill continua exigindo origem verificável. Só reordena a prioridade entre fontes
+quando mais de uma está disponível para o mesmo subtópico: **doc/repo primeiro, curso sempre que
+tiver algo exclusivo (prático/contextual) que a doc não cobre.**
+
+### Triagem doc-vs-transcrição — PASSO OBRIGATÓRIO antes de todo run (2026-10-07)
+
+Operacionaliza a regra acima. **Toda transcrição, de qualquer subárea, passa por esta triagem
+antes de disparar o run** — pedido explícito do Luiz em 2026-10-07, depois que a triagem de SQL
+cortou 67 de 146 vídeos (~14h de CPU) sem perder conteúdo.
+
+**Quando fazer:** logo depois de `35_mapa_modulos.py` gerar o `MAPA_MODULOS_<subarea>.yaml`,
+antes de qualquer Whisper. É leitura de títulos, custo zero.
+
+**Como classificar cada módulo do mapa:**
+
+| Classificação | Critério | Destino |
+|---|---|---|
+| **DOC** | teoria canônica, padronizada, coberta por livro-texto reconhecido ou doc oficial; conceito não muda por SGBD/versão | escrever na síntese a partir da doc, com `origem:` verificável. **Não transcrever.** |
+| **TRANSCREVER** | exemplo aplicado em contexto específico (negócio, jurídico, dataset real); walkthrough de ferramenta onde a ferramenta importa; raciocínio de trade-off do instrutor; sintaxe demonstrada rodando | transcrever normalmente |
+| **MISTO** | módulo com os dois tipos | transcrever só os vídeos de exemplo; teoria vai pra doc |
+
+**Regra de segurança:** na dúvida entre DOC e TRANSCREVER, transcreve. O custo de transcrever
+algo que a doc cobria é tempo; o custo de cortar um exemplo exclusivo é perda permanente de
+conteúdo — assimetria que justifica o viés.
+
+**Como executar o corte:** `36_transcrever_modulos.py` aceita `--pular-modulos 12` ou
+`--modulos 7,8,9` (mutuamente exclusivos). A semântica de `--pular-modulos` é conservadora:
+só pula o vídeo se **todos** os módulos dele estiverem na lista — vídeo que alimenta o módulo
+cortado **e** um módulo ativo continua sendo transcrito.
+
+**Registrar sempre:** qual módulo virou DOC e por quê, para a etapa de síntese saber que aquele
+conteúdo precisa ser escrito a partir de fonte citável (e não assumir que "faltou transcrever").
+
+#### Decisão SQL (2026-10-07): módulo 12 → DOC
+
+Módulo 12 (Modelagem: MER, mapeamento relacional, dependência funcional, normalização
+1FN/2FN/3FN/BCNF, álgebra relacional) — 67 vídeos, 100% do curso IFPB — **não será transcrito
+por inteiro**. Transcritos antes do corte e mantidos: `msg0010`–`msg0037` (inclui os exemplos
+práticos `Exemplo1`, `Exemplo2`, `Dicionário de Dados`, `Refinamento - Exemplo 1`, que são
+exercícios guiados de modelagem no brModelo — conteúdo aplicado, não teoria).
+
+Justificativa do corte dos 39 restantes: é o conteúdo **mais padronizado que existe** em banco
+de dados, e o próprio curso do IFPB segue Elmasri & Navathe (*Fundamentals of Database Systems*)
+— a doc não só substitui, é **superior**, porque a transcrição corrompe os termos técnicos
+(ver seção de qualidade de transcrição abaixo). Os ~10 que não eram teoria pura eram repetição
+do mesmo padrão de exercício já capturado.
+
+Fonte a usar na síntese do módulo 12: Elmasri & Navathe (capítulos de modelagem ER,
+mapeamento ER→relacional, dependência funcional e normalização) + documentação oficial do
+PostgreSQL/MySQL onde houver sintaxe envolvida.
+
+### Qualidade da transcrição — `language` e `initial_prompt` (2026-10-07)
+
+Achado ao auditar o conteúdo real de `msg0017_exemplo1.md`: o Whisper estava corrompendo
+sistematicamente todo termo técnico, porque o script chamava `model.transcribe()` **sem
+`language` e sem `initial_prompt`**. Casos reais medidos:
+
+| Dito | Transcrito |
+|---|---|
+| brModelo | "BR mode", "bermodeiro" |
+| ator | "a torre", "aturo" |
+| auto-relacionamento | "alto relacionamento" |
+| gêneros | "châneros", "jêneros" |
+| triângulo amoroso | "triago amoroso" |
+
+#### ⚠️ Correção no mesmo dia — idioma é POR CURSO, nunca global
+
+A primeira versão desta correção fixou `language="pt"` **global**, assumindo que o corpus todo
+era PT-BR. **Estava errado e saiu caro:** metade dos cursos de SQL é em inglês (M, RW, E, B,
+GA4). Forçar `pt` sobre áudio em inglês produz transcrição **muito pior** do que não passar
+idioma nenhum — o decoder entra em loop (`"o que é do que é do que é..."` repetindo por
+parágrafos) e inventa palavras (`expenditure`→"expandimento", `expensive`→"prisionecer").
+
+10 arquivos (7 do curso M, 3 do RW) tiveram que ser apagados e refeitos. Os 14 do IFPB
+(português) do mesmo run ficaram corretos e foram preservados.
+
+Implementação final em `36_transcrever_modulos.py`:
+- **`IDIOMA_CURSO`** — dict sigla→idioma. **Curso ausente do dict cai em `None` = autodetecção
+  do Whisper**, que é o comportamento original e seguro. Só declarar o idioma de um curso
+  depois de **conferir o áudio/transcrição dele**.
+- **`PROMPT_DOMINIO` indexado por `(subárea, idioma)`** — o prompt tem que estar no **mesmo
+  idioma do áudio**, senão cai na mesma armadilha e puxa o decoder pro idioma errado.
+  `PROMPT_DEFAULT` cobre subárea sem vocabulário próprio cadastrado.
+- Helper `config_audio(subarea, curso)` devolve `(idioma, prompt)` casados.
+
+**Ambos têm custo zero de tempo de processamento.** Ao abrir subárea ou curso novo: conferir o
+idioma do áudio primeiro, só então cadastrar em `IDIOMA_CURSO` e `PROMPT_DOMINIO`. Na dúvida,
+deixar fora do dict — autodetecção erra menos que idioma forçado errado.
+
+**Lição geral:** validar a premissa ("o corpus é todo PT") antes de aplicar otimização global.
+Teria sido pego em 1 minuto abrindo um arquivo de cada curso antes de rodar.
+
+**Decisão em aberto (não implementada):** subir `MODELO_WHISPER` de `base` para `small` melhora
+bastante PT técnico, mas custa ~2x o tempo por vídeo. Não foi feito — depende de decisão do Luiz
+sobre o trade-off tempo×qualidade, dado o prazo de 30/10.
+
 ### Fase 0 — mapeamento total dos canais técnicos (executada 2026-09-02)
 
 Motivo de existir: a pergunta do Luiz era "continuo pedindo top 10, ou mapeio tudo primeiro?".
@@ -461,7 +574,7 @@ Achados que mudam decisões, não só inventário:
    certa e 4 cursos de Linux básico redundantes — consolidar na etapa de ementa antes de
    transcrever qualquer um.
 
-Blocos novos no `areas.yaml`: `contrato_unificacao` (contrato de trabalho executável),
+Blocos novos no `areas.yaml`: `contrato_unificacao` (CONTRATO de trabalho executável),
 `descartados_triagem` (agrupado por motivo, auditável), `_a_escanear` (17 canais de nome genérico
 resolvíveis lendo títulos, sem precisar do Luiz) e `decisoes_pendentes` (5 decisões que só o Luiz
 pode tomar — a Fase 1 não começa sem elas).
@@ -486,3 +599,42 @@ sucesso o módulo 1 dos 7 cursos pendentes. Confirmado por checagem de processo 
 **falso positivo** — `33_telegram_healthcheck.py` checa se existe algum `python.exe` vivo, não se
 o script de transcrição específico está rodando. Corrigir essa checagem (comparar PID/linha de
 comando) antes de confiar no healthcheck para decisão automática.
+
+---
+
+## Realinhamento 2026-10-05 — assinatura Claude encerra em 30/10/2026
+
+Pedido explícito do Luiz: maximizar transcrição até o prazo, com 3 mudanças de arquitetura.
+
+1. **Sem cap de módulo/janela deslizante.** `contrato_unificacao.janela_deslizante` fica
+   obsoleto para a etapa de transcrição — transcrever o curso inteiro, não só 3 módulos à
+   frente. A unificação/síntese continua depois, sem pressa, desacoplada do ritmo de
+   transcrição ("depois vamos unificando").
+2. **Tier 2 do corpus virou `areas:` de verdade** em `config/areas.yaml` (estava só planejado
+   em `tiers_do_corpus`, nunca populado): `ecommerce_importacao`, `marketing_digital`,
+   `vendas_negociacao`, `gestao_empreendedorismo`, `producao_midia_ferramentas` — gerados a
+   partir de `data/canais_classificados.json` (categorias 08/09/10/11/13). Ainda sem
+   ementa/grade — gerar antes de transcrever, mesmo fluxo do Tier 1 na Fase 0.
+3. **Rescan por conteúdo de renda ativa/passiva fora do radar.** Achado: categoria 12
+   (Finanças) misturava finança pessoal genérica com leilão de imóveis e renda fixa/FIIs
+   (subáreas `imoveis_leiloes` e `investimentos`, que já existiam em
+   `canais_classificados.json` mas estavam em Tier 3 "menos rigor"); categoria 19 (Hobby)
+   tinha um cluster de reforma/construção/pedreiro com sinergia direta com leilão de imóvel
+   (comprar barato, reformar, revender/alugar). Os dois clusters viraram a área nova
+   `patrimonio_renda` em `areas.yaml`, no mesmo rigor do Tier 2. **Hobby/pessoal genérico
+   (milhas, finanças pessoais, o resto da cat 19) continua sem prioridade nenhuma** — só
+   entra se sobrar tempo com tudo o mais transcrito.
+
+**Prioridade final (ordem de execução):** Tier 1 (continuar a fila já em andamento: SQL
+módulos 4-6, Python, Go, computacao/linguagens_diversas, depois o resto do Tier 1) →
+Tier 2 + `patrimonio_renda` → hobby/pessoal (sem prioridade).
+
+**Nova regra operacional:** ao atingir 100% dos vídeos reais de um curso, sair do canal/grupo
+no Telegram (leave via Telethon — reversível, não apaga nada de terceiro). Só depois de
+confirmar que os `.md` estão de fato gravados em disco.
+
+**Aviso de capacidade:** Whisper roda local (CPU, modelo `base`, sem custo de API) e o
+processo é serial (uma sessão Telethon só, não pode rodar em paralelo). O corpus de
+renda (Tier 1 + Tier 2 + patrimonio_renda) soma ~700+ canais — não é realista transcrever
+tudo literalmente em 25 dias rodando numa única máquina. A meta é "o máximo que der" dentro
+do prazo, na ordem de prioridade acima — não 100% de cobertura garantida.

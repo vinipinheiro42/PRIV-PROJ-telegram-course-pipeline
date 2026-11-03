@@ -54,7 +54,7 @@ tiers_do_corpus:
       pra consumir pouca coisa daqui". Interpretacao operacional: grade mais rasa (topico, nao
       subtopico), sem os 15 exemplos de codigo do PADRAO_AULA_DOCUMENTACAO, sem mini projeto.
     categorias_propostas_confirmar:
-      - {cat: "12", nome: "Financas & Investimentos", n: 56, motivo: "financas pessoais e vida pessoal, nao projeto de monetizacao dele (os projetos sao loja ML/ecommerce/conteudo). Excecao: a subarea `matematica_financeira` poderia ir para ia_maths."}
+      - {cat: "12", nome: "Financas & Investimentos", n: 56, motivo: "financas pessoais e vida pessoal, nao projeto de monetizacao dele (os PROJETOS sao loja ML/ecommerce/conteudo). Excecao: a subarea `matematica_financeira` poderia ir para ia_maths."}
       - {cat: "14", nome: "Carreira & Concursos", n: 15, motivo: "LinkedIn/curriculo/entrevista/nomade digital servem a meta 'vaga no exterior' - por isso tier 3 e nao tier 4. Se a meta apertar, sobe."}
       - {cat: "18", nome: "Comportamento/Psicologia", n: 27, motivo: "neurociencia/inteligencia emocional/comunicacao. Nao e hobby: 'comunicacao objetiva' e um dos 4 pontos de senioridade do feedback do Guilherme."}
 
@@ -147,7 +147,7 @@ contrato_unificacao:
       - {tipo: "livro", formato: "<titulo> — cap. N, secao", exemplo: "Fluent Python — cap. 17, Concurrency Models"}
       - {tipo: "repo_github", formato: "<owner/repo> — <caminho do arquivo>", exemplo: "pandas-dev/pandas — doc/source/user_guide/merging.rst"}
       - {tipo: "artigo", formato: "<titulo> — <URL> (<autor/veiculo>)"}
-    proibido: "escrever de memoria sem origem verificavel. Se nao houver fonte para citar, o subtopico fica com TODO e vai para a lista de perguntas ao Luiz - nao inventar."
+    proibido: "escrever de MEMORIA sem origem verificavel. Se nao houver fonte para citar, o subtopico fica com TODO e vai para a lista de perguntas ao Luiz - nao inventar."
     ciclo_de_validacao: "Claude escreve marcado -> Luiz le e valida -> remove o marcador (a linha de origem PERMANECE, vira fonte permanente do subtopico)."
   procedencia_obrigatoria: true
   formato_procedencia: |
@@ -184,11 +184,14 @@ prioridade_areas:
 ordem_execucao_fase1:
   # Decisao do Luiz 2026-09-02: a Fase 1 roda a area `linguagens` na ordem pedagogica do canal,
   # nao subarea isolada. Cada etapa completa o ciclo 1.1->1.5 antes de passar para a proxima.
+  # Extensao decidida em 2026-09-07: depois de Go, a fila segue para `computacao/linguagens_diversas`
+  # (Kotlin/C#/Java/C/C++/Lua/ASP etc, ex-`outras_linguagens`) e so entao para `analise_dados`.
   1: linguagens/excel
   2: linguagens/sql
   3: linguagens/python
   4: linguagens/go
-  # `outras_linguagens` (ordem 5) fica fora deste ciclo - prioridade minima, nao entra no canal.
+  5: computacao/linguagens_diversas   # ex-linguagens/outras_linguagens, movida em 2026-09-07
+  6: analise_dados                    # escopo: ver `scopo_visualizacao` na area analise_dados
 
 areas:
 
@@ -284,7 +287,7 @@ areas:
   linguagens:
     prioridade: 3
     motivo: "Pre-requisito para criar conteudo de dados: linguagem antes da tecnica de analise. Excel entra aqui tambem (nao e linguagem de programacao, mas fica classificado junto de linguagens por decisao do Luiz)."
-    scopo_visualizacao: "Nao trabalhar com Power BI, Qlik, Metabase nem qualquer ferramenta de visualizacao produtizada/BI - qualquer grafico/visualizacao usa apenas matplotlib, seaborn e visualizacoes feitas em codigo. Cursos que mencionam essas ferramentas (ex: 'The Complete SQL and Power BI Bootcamp') sao transcritos so pela parte de SQL/linguagem, sem cobrir a parte de BI."
+    scopo_visualizacao: "Nao trabalhar com Power BI, Qlik, Metabase nem qualquer ferramenta de visualizacao produtizada/BI - qualquer grafico/visualizacao usa apenas matplotlib, seaborn e visualizacoes feitas em codigo. Cursos que mencionam essas FERRAMENTAS (ex: 'The Complete SQL and Power BI Bootcamp') sao transcritos so pela parte de SQL/linguagem, sem cobrir a parte de BI."
     regra_unificacao: "2026-09-01, pedido explicito do Luiz: dentro de Linguagens, cada linguagem (excel/sql/python/etc) e transcrita e SINTETIZADA separadamente primeiro (SINTESE_EXCEL.md, SINTESE_SQL.md, SINTESE_PYTHON.md) - nao criar uma unica sintese misturando as 3. So depois de cada uma ter sua sintese propria e que o notebook final de Linguagens organiza a sequencia pedagogica do canal."
     ordem_pedagogica_canal: "Sequencia definida pelo Luiz pro conteudo inicial do canal dele: 1) Ensina Excel > 2) usando Excel como suporte, ensina SQL > 3) usando Excel e SQL como suporte, ensina Python. Essa e a ordem de apresentacao no canal, nao necessariamente a ordem de transcricao/prioridade de trabalho (subareas abaixo refletem essa sequencia via campo 'ordem')."
     subareas:
@@ -380,7 +383,7 @@ areas:
         ordem: 3
         descricao: "Terceiro da sequencia pedagogica do canal (usa Excel e SQL como suporte). Canais confirmados pelo Luiz em 2026-09-01 apos varredura do corpus classificado. Fase 0 (2026-09-02) varreu tambem a cat 03 (Eng. Software, 44 canais nao mapeados) e achou apenas 1 curso de Python novo - a lista estava quase completa."
         canais:
-          - {id: 1583635425, nome: "Python 3 do Basico Ao Avancado, com projetos reais - Luiz Otavio Miranda-2022"}
+          - {id: 1583635425, nome: "Python 3 do Basico Ao Avancado, com PROJETOS reais - Luiz Otavio Miranda-2022"}
           - {id: 3862849432, nome: "#10 Python Fundamentos - Comunidade Bruce Fonseca"}
           - {id: 3741980892, nome: "#10 [TRILHA] Python Office - Automacoes com Python"}
           - {id: 1726484056, nome: "100 Days of Code - The Complete Python Pro Bootcamp"}
@@ -401,30 +404,11 @@ areas:
           - {id: 3368343206, nome: "ZerotoMastery - Golang for Beginners", adicionado_em: "2026-09-02"}
           - {id: 1913114632, nome: "Udemy - Backend Master Class - Golang Postgres Kubernetes gRPC (2023)", adicionado_em: "2026-09-02", observacao: "secundaria 04 - metade do curso e infra (Postgres/K8s/gRPC), nao Go puro"}
           - {id: 3039396683, nome: "Go", adicionado_em: "2026-09-02", status: "escanear - nome generico, nao da pra saber nivel/ementa sem ler os titulos"}
-      outras_linguagens:
-        ordem: 5
-        descricao: "Linguagens fora da trilha Excel->SQL->Python->Go do canal (ex: Kotlin, C#, logica de programacao generica). Prioridade baixa por decisao do Luiz (2026-09-01) - nao sao comuns em area de dados. Fase 0 (2026-09-02) acrescentou 11 canais da cat 03."
-        canais:
-          - {id: 2298837576, nome: "#n4 Kotlin Fundamentos da Programacao para Leigos - Marco Aurelio Dias de Oliveira", reclassificado_em: "2026-09-01", motivo_reclassificacao: "estava sem subarea no corpus (categoria 03, generico), reclassificado para linguagens por pedido explicito do Luiz"}
-          - {id: 1500591333, nome: "C# POO + Logica de Programacao Aplicada"}
-          - {id: 2618190614, nome: "Formacao em Logica de programacao - Andre Noel"}
-          - {id: 1784389227, nome: "Curso Logica de Programacao"}
-          - {id: 2812546263, nome: "C Sharp", adicionado_em: "2026-09-02"}
-          - {id: 2156253026, nome: "C# - Basico ao Avancado - Cod3r", adicionado_em: "2026-09-02"}
-          - {id: 2583292455, nome: "Curso de Desenvolvimento de APIs com C#", adicionado_em: "2026-09-02"}
-          - {id: 1715096460, nome: "Sistema de Comercio com C#", adicionado_em: "2026-09-02"}
-          - {id: 1649022297, nome: "Carreira Desenvolvedor Backend .NET", adicionado_em: "2026-09-02"}
-          - {id: 1937158902, nome: "Java - SoftBlue - Professor Carlos Tosin", adicionado_em: "2026-09-02"}
-          - {id: 1532121330, nome: "[Pack] Linguagem C e C++", adicionado_em: "2026-09-02", observacao: "secundaria 05 (CS Fundamentos) - util se a trilha de computacao for ativada"}
-          - {id: 3637685481, nome: "The Complete Lua Crash Course - Step-by-Step For Beginner", adicionado_em: "2026-09-02"}
-          - {id: 1578526838, nome: "Mobile Development: Kotlin, Swift, React Native, Flutter, Dart, Expo, Capacitor", adicionado_em: "2026-09-02"}
-          - {id: 1987098853, nome: "Formacao ASP", adicionado_em: "2026-09-02", status: "escanear - confianca 0.35 na classificacao original"}
-        descartados:
-          - {id: 2265373028, nome: "Evento NLW Connect: C#, FullStack, Java, Python, NodeJS", motivo: "evento multi-linguagem/multi-palestrante - nao e curso estruturado, nao serve para grade de topicos"}
 
   analise_dados:
     prioridade: 4
     motivo: "Depois de estatistica e linguagem, aplica a tecnica de analise ponta a ponta"
+    scopo_visualizacao: "Decisao do Luiz (2026-09-07), mesma regra ja aplicada em `linguagens`: nao trabalhar com FERRAMENTAS de BI produtizadas (Power BI, Qlik, Looker, Tableau, Metabase). Qualquer grafico/visualizacao usa apenas matplotlib, seaborn e FERRAMENTAS de codigo usadas em data science. Cursos que mencionem essas FERRAMENTAS sao transcritos so pela parte de analise/codigo, sem cobrir a parte de BI produtizado."
     subareas:
       analise_dados:
         canais:
@@ -498,8 +482,31 @@ areas:
 
   computacao:
     prioridade: 7
-    motivo: "Conquista pessoal (formado em Ciencia da Computacao, nunca atuou na area) - so quando houver maturidade em Dados/IA"
+    motivo: "Conquista pessoal (formado em Ciencia da Computacao, nunca atuou na area) - so quando houver maturidade em Dados/IA. EXCECAO: a subarea `linguagens_diversas` roda logo apos `linguagens/go` (decisao do Luiz, 2026-09-07) - ver `ordem_execucao_fase1`. As demais subareas (algoritmos_estruturas, baixo_nivel) mantem a prioridade baixa original."
     subareas:
+      linguagens_diversas:
+        ordem: 5
+        movida_de: "linguagens/outras_linguagens"
+        movida_em: "2026-09-07"
+        motivo_mudanca: "Pedido explicito do Luiz: depois da sequencia Excel->SQL->Python->Go, classificar o restante (Kotlin, C#, Java, C/C++, Lua, ASP etc) em `computacao` em vez de manter como 'linguagens' de baixa prioridade - e reflete melhor a natureza do conteudo (linguagens de proposito geral fora da trilha de dados do canal). Roda logo apos Go, antes de avancar para analise_dados."
+        descricao: "Linguagens fora da trilha Excel->SQL->Python->Go do canal (ex: Kotlin, C#, logica de programacao generica). Fase 0 (2026-09-02) acrescentou 11 canais da cat 03."
+        canais:
+          - {id: 2298837576, nome: "#n4 Kotlin Fundamentos da Programacao para Leigos - Marco Aurelio Dias de Oliveira", reclassificado_em: "2026-09-01", motivo_reclassificacao: "estava sem subarea no corpus (categoria 03, generico), reclassificado para linguagens por pedido explicito do Luiz"}
+          - {id: 1500591333, nome: "C# POO + Logica de Programacao Aplicada"}
+          - {id: 2618190614, nome: "Formacao em Logica de programacao - Andre Noel"}
+          - {id: 1784389227, nome: "Curso Logica de Programacao"}
+          - {id: 2812546263, nome: "C Sharp", adicionado_em: "2026-09-02"}
+          - {id: 2156253026, nome: "C# - Basico ao Avancado - Cod3r", adicionado_em: "2026-09-02"}
+          - {id: 2583292455, nome: "Curso de Desenvolvimento de APIs com C#", adicionado_em: "2026-09-02"}
+          - {id: 1715096460, nome: "Sistema de Comercio com C#", adicionado_em: "2026-09-02"}
+          - {id: 1649022297, nome: "Carreira Desenvolvedor Backend .NET", adicionado_em: "2026-09-02"}
+          - {id: 1937158902, nome: "Java - SoftBlue - Professor Carlos Tosin", adicionado_em: "2026-09-02"}
+          - {id: 1532121330, nome: "[Pack] Linguagem C e C++", adicionado_em: "2026-09-02", observacao: "secundaria 05 (CS Fundamentos) - util se a trilha de computacao for ativada"}
+          - {id: 3637685481, nome: "The Complete Lua Crash Course - Step-by-Step For Beginner", adicionado_em: "2026-09-02"}
+          - {id: 1578526838, nome: "Mobile Development: Kotlin, Swift, React Native, Flutter, Dart, Expo, Capacitor", adicionado_em: "2026-09-02"}
+          - {id: 1987098853, nome: "Formacao ASP", adicionado_em: "2026-09-02", status: "escanear - confianca 0.35 na classificacao original"}
+        descartados:
+          - {id: 2265373028, nome: "Evento NLW Connect: C#, FullStack, Java, Python, NodeJS", motivo: "evento multi-linguagem/multi-palestrante - nao e curso estruturado, nao serve para grade de topicos"}
       algoritmos_estruturas:
         descricao: "Adicionada na Fase 0 (2026-09-02). Era 'geral' com 0 canais - a taxonomia ja apontava que o material de CS estava disperso na cat 03/05."
         canais:
@@ -632,6 +639,513 @@ areas:
 # DESCARTADOS NA TRIAGEM DA FASE 0 (2026-09-02) - agrupados por motivo
 # Mantidos aqui para auditoria: se o Luiz discordar de um descarte, e so mover para a area.
 # ==========================================================================================
+  ecommerce_importacao:
+    prioridade: 11
+    motivo: "TIER 2 (projeto paralelo) — adicionado em 2026-10-05, pedido do Luiz: assinatura Claude encerra em 30/10/2026, maximizar transcricao de tudo que tiver potencial de renda ativa/passiva antes do prazo. Mercado Livre/Shopee/Shein, ecommerce e importacao. Mapeado a partir de canais_classificados.json (categoria 08), ainda sem ementa/grade - gerar antes de transcrever, mesmo fluxo do Tier 1."
+    subareas:
+      dropshipping:
+        canais:
+          - {id: 1901507791, nome: "O Renascimento do Drop - Neto do Drop"}
+          - {id: 2413258646, nome: "Profissao Dropshipper - Rafael Martins"}
+          - {id: 1830442327, nome: "Mapa do Dropshiping - Jota Fiúza"}
+          - {id: 2905687667, nome: "Universidade DropTool - DropTool"}
+          - {id: 1815414559, nome: "Zerando o Drop-Thiago Hora-2023"}
+      geral:
+        canais:
+          - {id: 2764413992, nome: "#A00 E-com 360º - Ralph"}
+          - {id: 3111553019, nome: "##A00 Profissão E-commerce [2022] - Bruno Gontijo"}
+          - {id: 3198581267, nome: "#A00 MÉTODO E-Commerce 360 Do início a Escala"}
+          - {id: 3055673016, nome: "#A00 Clothing Brand Blueprint By Jack Griffin"}
+          - {id: 3062897092, nome: "#A00 Amazon & Ai Passive Income Strategy"}
+          - {id: 3434142406, nome: "##A00 EDP - E-commerce de Performance - Diego Santana - 2025"}
+          - {id: 3392243891, nome: "##1 Acelerando o Faturamento de Lojas - Dino Gueno"}
+          - {id: 3442787744, nome: "Evolve — Master E-commerce & Facebook Ads"}
+          - {id: 3496838637, nome: "Dominando o ERP Bling 2"}
+          - {id: 3154690688, nome: "E-commerce Mentoring – E-commerce Wayfinder"}
+          - {id: 3089242471, nome: "Mentoria Lucrando com a Ton 2.0 – Eduardo Rachwal"}
+          - {id: 2731449036, nome: "Achadinhos VIP – Rafaele Monteiro"}
+          - {id: 2515002374, nome: "Mentoria Varejo do Futuro - Rafael Munhoz"}
+          - {id: 2460136511, nome: "Vendas Globais Sem Estoque (Europa) – Matheus Davila"}
+          - {id: 2448223841, nome: "Ecommerce de Moda Masculina – Matheus Almeida"}
+          - {id: 2189289951, nome: "Como Criar Sua Marca na Amazon"}
+          - {id: 2055511908, nome: "Print On Demand-2024-Daniel Penin"}
+          - {id: 2060616310, nome: "Sistema Vendas SaaS Loja de Roupas-Hugo Cursos-2022"}
+      importacao:
+        canais:
+          - {id: 2104553712, nome: "Academia do Importador (ATUALIZADO)"}
+          - {id: 1534822497, nome: "Importação da China - China Link Trading"}
+          - {id: 1656586825, nome: "Sheik Da Importação - Andre Victor"}
+          - {id: 2475968468, nome: "Alibaba Sem Segredos – Rodrigo Giraldelli"}
+      loja_propria:
+        canais:
+          - {id: 2315660422, nome: "Jornada da Loja de Sucesso - Joyce Dinalli"}
+          - {id: 1615798717, nome: "Programa Acelerando Faturamento de Loja"}
+          - {id: 2461409132, nome: "Ecommerce do Zero 5.0 – Bruno de Oliveira"}
+          - {id: 1797407397, nome: "Meu E commerce no Ar-Sabrina Nunes-2020"}
+      marketplace:
+        canais:
+          - {id: 1986344217, nome: "Mercado Livre Descomplicado - CAMILA FERNANDES DE CARVALHO"}
+          - {id: 3888904468, nome: "Mercado Livre sem estoque"}
+          - {id: 1873118369, nome: "Mercado_Livre_Sem_Estoque"}
+          - {id: 1591368481, nome: "Desafio 0 a 30 mil no Mercado Livre-Alex Moro"}
+          - {id: 2298475051, nome: "Marketplace Shopee – Edson ELI"}
+          - {id: 2399022762, nome: "Shein – Edson Ornelas"}
+          - {id: 2252660716, nome: "Mercado Livre – Edson Ornelas"}
+          - {id: 2245320042, nome: "Shopee Nível Hard 2.0 – Starti Digital"}
+          - {id: 2191332688, nome: "Mercado Livre do Zero 3.0 – Bruno de Oliveira"}
+
+  marketing_digital:
+    prioridade: 12
+    motivo: "TIER 2 — maior volume do corpus (213 canais, categoria 09). Inclui trafego pago, organico/social, funis de lancamento, copywriting, afiliados, SEO/GMN. ATENCAO: ha um cluster grande de subarea 'dark_faceless' e 'gringa_dolar' com nomes tipicos de curso de renda rapida/metodo magico (varios sem subarea atribuida, confianca de classificacao baixa) - rodar ementa primeiro para filtrar o que e tecnica real (trafego pago, copy, SEO) do que e so hype/golpe de lancamento antes de investir Whisper neles."
+    subareas:
+      afiliados:
+        canais:
+          - {id: 2302114348, nome: "Método Tráfego de Elite para Afiliados [MTE] - Thiago Boeira"}
+          - {id: 2292557799, nome: "#A2 Vivendo de Commissions-Rafael Pires-2023"}
+          - {id: 2520571941, nome: "#A02 MAG - Método Afiliado na Gringa - Bruno Santos"}
+          - {id: 1917752099, nome: "Formula Top Afiliado - Camila Barbosa - Copia"}
+          - {id: 3880760499, nome: "Afiliado Expert - Rafaele Monteiro"}
+          - {id: 1547473808, nome: "Google_Ads_Para_Afiliados-Joba-2022"}
+          - {id: 2811974359, nome: "CTA: Código das Top Afiliadas - Julia Lazari"}
+      copywriting:
+        canais:
+          - {id: 2257943587, nome: "#A03 Formação Em Copywriting 2024 - TURMA 3 - Icaro de Carvalho"}
+          - {id: 2369765308, nome: "#A03 Formação Copy Pro 2025 - Tiago Filemon"}
+          - {id: 3062051404, nome: "#A00 HardCopy PRO"}
+          - {id: 1900290322, nome: "Formação Copywriter 12k-Alexandre Viveiros"}
+          - {id: 1902472272, nome: "Copfy Club: Aumente seu engajamento"}
+          - {id: 2040927332, nome: "Open Your Head Clientes Infinitos-Copy Que Pariu-2023"}
+          - {id: 1872008884, nome: "Light Copy Stories 10x-Leandro Ladeira-2023"}
+      dark_faceless:
+        canais:
+          - {id: 3983170192, nome: "Autodark 2026 – Jeff Programador"}
+          - {id: 3896534688, nome: "Autodark 2026 - Jeff Programador"}
+          - {id: 2475111871, nome: "#A1 Comunidade Dark Channels - Rhaj Teixeira"}
+          - {id: 2560995743, nome: "#A03 Comunidade DarkCreator - Peurex"}
+          - {id: 2600807564, nome: "#A03 Método Giovanni Dotti 2025"}
+          - {id: 2385063865, nome: "#A03 Perfis Anônimos Automatizados"}
+          - {id: 2525604333, nome: "#A03 AutoDark - John Heine"}
+          - {id: 2631416143, nome: "#A02 Dan Lok - YouTube Secrets"}
+          - {id: 2725027206, nome: "#A01 Comunidade Youtube Dark IA - Jeff"}
+          - {id: 2845991364, nome: "#A00 Channels Club Legacy - Cassiano"}
+          - {id: 3047519606, nome: "#A00 Mentoria em Grupo - Giovanni Dotti"}
+          - {id: 3031688542, nome: "#A00 AutoYoutubeDark (Comunidade Dark) - Jeff"}
+          - {id: 3175856656, nome: "##A00 Instagram Dark PREMIUM - BELFADA"}
+          - {id: 2770941116, nome: "Faturando no TikTok Dark - Leonardo Macedo"}
+          - {id: 2361919294, nome: "Darky Prayer - Webdark"}
+          - {id: 3002247404, nome: "Matt Par - Tube AI System"}
+          - {id: 1715993419, nome: "YouTube Cash Doll"}
+          - {id: 2303181189, nome: "Comunidade Dark Million – Rafael Silva, Silas Dark"}
+      funis_lancamento:
+        canais:
+          - {id: 3065594047, nome: "Maquina Automatica de Vendas - Icaro de Carvalho"}
+          - {id: 2482356492, nome: "Easy Funnels - Jose Junior"}
+          - {id: 2519255200, nome: "#A2 (MAV) - MÁQUINA AUTOMÁTICA DE VENDAS (O Novo Mercado) - ÍCARO DE CARVALHO 2025"}
+          - {id: 3068106930, nome: "#A00 Fórmula de Lançamento (2024) - Érico Rocha"}
+          - {id: 2605521637, nome: "#A02 Funil Gamificado - Instaluan"}
+          - {id: 2856605030, nome: "#A01 Lançamento Meteorico 6"}
+          - {id: 2747295157, nome: "#A00 Workshop Leads Milionárias A Nova Onda de Leads"}
+          - {id: 3500760143, nome: "##1 Escola do Perpetuo - Micha Menezes"}
+          - {id: 3111665402, nome: "#A00 O Método Russell Brunson - Funis que geram milhões no piloto automático!"}
+          - {id: 1805916608, nome: "EscoladoPerpetuo"}
+          - {id: 3192680384, nome: "Jocelyn Panton - The High-Converting Funnel Collection"}
+          - {id: 2415029012, nome: "15K Em 30 Dias Com Quiz Interativo – Klaudesom Santos"}
+          - {id: 2263798043, nome: "Lançamento Automático: Nossa estrutura completa de lançamentos (Scripts, Automações e Relatórios) – Dericson Calari"}
+          - {id: 1711420359, nome: "Mentoria Lancamento Possuido-Bruno Gimenez Jose Vinagre-2021"}
+      geral:
+        canais:
+          - {id: 2141101210, nome: "ARSENAL DIGITAL 2.0 & MARKETING"}
+          - {id: 2159547318, nome: "Clube do Gerador 2023"}
+          - {id: 2177955643, nome: "Criadores do Futuro - Hanna"}
+          - {id: 2291954554, nome: "Método LTV - Matheus"}
+          - {id: 2162589457, nome: "#n4 Treinamentos Caio Martins"}
+          - {id: 2218799125, nome: "#n1 Criador Zen - Abraham"}
+          - {id: 2380515641, nome: "#n4 MapaLX - Paulo"}
+          - {id: 2357907121, nome: "#n4 Tiktok Shop Million"}
+          - {id: 3997662063, nome: "## #1 Comunidade Growth Hackers 2026 - Allan Tracker"}
+          - {id: 2011396964, nome: "MENTORIA OURO DIGITAL - Higor Neves - Copia"}
+          - {id: 1985177995, nome: "Grant Cardone - 10X Marketing"}
+          - {id: 3844246747, nome: "#10 Venda Todo Santo Dia 2026 - Leandro Ladeira"}
+          - {id: 3867623627, nome: "#10 Método Polvo 4x1 (Vitalício) - Ricieri Rosset"}
+          - {id: 3833209830, nome: "#10 Método Primo Studio - Kaique Torres"}
+          - {id: 3660968968, nome: "🔥 Efeito Di - Diandra Santos"}
+          - {id: 3900222786, nome: "## #1 Criador do Futuro - Gab Mazzei"}
+          - {id: 3196619414, nome: "##A00 Formacao Criador Criativo"}
+          - {id: 2645909598, nome: "#A03 MVM - Mentoria Viral Milionário - KOBATA"}
+          - {id: 2285143104, nome: "#A1 Comunidade NOD - Dericson Calari"}
+          - {id: 2183825047, nome: "#A2 Growth Advisor - Lucas Felix"}
+          - {id: 2628646207, nome: "#A00 Formação - Promova Web"}
+          - {id: 2333406715, nome: "#A2 ELITE BUYERS - DENIS PEREIRA"}
+          - {id: 2435075465, nome: "#A1 Stefan Georgi - TikTok Shop Sales Machine"}
+          - {id: 2669253392, nome: "#A2 Brazilian Wave - Bife"}
+          - {id: 2436704675, nome: "#A03 COMUNIDADE ELEVAR 369 - DANIEL (CRXZY 244)"}
+          - {id: 2688602891, nome: "#A2 Mecanismo de Vendas Automáticas 2025 - Ana Neves"}
+          - {id: 2578467015, nome: "#A02 Protocol Mass - Laercio Refundini"}
+          - {id: 2288042135, nome: "#A03 DSA - Augusto Galego"}
+          - {id: 2631847226, nome: "#A02 WGMI Academy – All Courses"}
+          - {id: 2511964846, nome: "#A02 Método Newton - Grecos - Mentoria Newton Greco"}
+          - {id: 2493899565, nome: "#A01 LOWTICKET X1 ( Comunidade Rataria do Digital ) - ADAILTON [ZDMPRIME"}
+          - {id: 2584076982, nome: "#A02 TREINAMENTO ESCALA GLOBAL - CARLOS AZEVEDO"}
+          - {id: 2843600368, nome: "#A02 Método Russo - A Nova Era do Mercado Digital"}
+          - {id: 2670606086, nome: "#A01 Mentoria Viral Milionário (MVM) - Kobata"}
+          - {id: 2804444516, nome: "#A01 Mentoria DOTTS Dominando TikTok Shop - Fátima Maria"}
+          - {id: 2657456262, nome: "#A01 CashCow Accelerator by Wanner Aarts"}
+          - {id: 2741696741, nome: "#A00 Formação MarTech - Promova Web"}
+          - {id: 3122894004, nome: "#A00 Like Land Pro - Comunidade LLPRO - Pedro Noronha"}
+          - {id: 3046928590, nome: "#A00 〄 Cash.Doc - Doug Demarco"}
+          - {id: 2892243217, nome: "#A00 Freedom Achievers By Jesper Hensgens"}
+          - {id: 3137299870, nome: "##A00 Romayroh & Views For Income"}
+          - {id: 2693056481, nome: "##A00 MÉTODO RENDA OCULTA - LETO VENTURA"}
+          - {id: 3220454813, nome: "##A00 Máquina Milionária - Outlier"}
+          - {id: 3334164355, nome: "🔥 Manual do Milhão - RUIT"}
+          - {id: 3289291825, nome: "##A00 John Vi - Social Media Business"}
+          - {id: 3182905572, nome: "##A00 💖 Sam Barnes – Publish For Profit Mastery"}
+          - {id: 3805925810, nome: "##1 Método Andromeda"}
+          - {id: 3518694090, nome: "##1 Código do produto viral - Jéssica Freire"}
+          - {id: 3325545892, nome: "##1 Anunciando Imóveis - David Rocha"}
+          - {id: 1969583062, nome: "Bettina Rudolph - Do zero ao digital (ZD) - Copia"}
+          - {id: 1926778191, nome: "Whatsapp Sem Bloqueios - Guilherme Ferrão"}
+          - {id: 2445743320, nome: "Mentoria Elite 6D - Silvio Roberto"}
+          - {id: 2318023606, nome: "NEXUS - Marcelo Kimura, Ruan Braz"}
+          - {id: 2940576206, nome: "BrandsDecoded: Criação de Conteúdo com IA − Leonardo Varricchio"}
+          - {id: 2666711385, nome: "ALL IN - Eduardo Mulkson"}
+          - {id: 1979433436, nome: "Bettina_Rudolph_Do_Zero_ao_Digital"}
+          - {id: 1982174025, nome: "Hotmart_3DFLIX_Mercado_Com_Digital"}
+          - {id: 2280789581, nome: "Musa Select Academy - Ruth Goncalves"}
+          - {id: 2384988422, nome: "Aguia Marketing Digital - Gabriel Ximenes"}
+          - {id: 3602908972, nome: "Tiktok Dinheiro no Bolso – Lucas Bitencourt"}
+          - {id: 3504005330, nome: "Manual do Milhão - Ruyter Poubel"}
+          - {id: 3358879731, nome: "Curso Ruyter milionário rápido / Manual"}
+          - {id: 3395681637, nome: "TITANIUM-Euro_Junior-2023"}
+          - {id: 3202145249, nome: "Fabrica de Cortes_Hyeser_2024"}
+          - {id: 3061458722, nome: "Sean Anthony – PDF Profits Protocol"}
+          - {id: 2990236298, nome: "Adam McInnes - GHL Mastery VIP"}
+          - {id: 1564814788, nome: "Programa APS 100%-Daniel Forjaz-2021"}
+          - {id: 1675700530, nome: "Transformando Leads em Clientes"}
+          - {id: 1771014969, nome: "Fórmula Sou Milionária"}
+          - {id: 1962036434, nome: "Mentoria Conversão Extrema 2022 - Tiago Tessmann"}
+          - {id: 2851141032, nome: "YouTube estrategias de sucesso para o seu negocio"}
+          - {id: 2853599754, nome: "That Icelandic Guy - YouTube Studio Masterclass"}
+          - {id: 2709589099, nome: "ID Essential - Mattheus Moura"}
+          - {id: 2618199363, nome: "Formação Novos Milionários"}
+          - {id: 2640318187, nome: "Faça Sua Primeira Venda em 24 Horas – Brunna Siqueira"}
+          - {id: 2434195784, nome: "MDU: Mapa do Dinheiro Urgente 3.0 – Brunna Siqueira"}
+          - {id: 2286312182, nome: "Low Ticket Milionário – Rafael Metring"}
+          - {id: 2341339550, nome: "Formação Novos Milionários – Iagor Gonçalves"}
+          - {id: 2266158415, nome: "Projeto 30K – Sidney JR"}
+          - {id: 2372958403, nome: "Aquecimento Execução Digital - Luana Carolina"}
+          - {id: 2183712490, nome: "Baú de Insights – Luana Carolina"}
+          - {id: 2408298434, nome: "Storytelling para Criadores de Conteúdo – Mateus Ferreira"}
+          - {id: 2481304806, nome: "Método Marketing Secreto – Tejota"}
+          - {id: 2473690998, nome: "Alcance de Milhões - Filipe Penoni"}
+          - {id: 2158639889, nome: "Execução Digital 3.0 – Luana Carolina"}
+          - {id: 2335035053, nome: "Comunidade A Nova Ordem do Digital – Dericson Calari"}
+          - {id: 1789570336, nome: "Cientista do Marketing Digital-V4 Company"}
+          - {id: 2458568055, nome: "Nova Profissão 1.0 – Murilo Henrique"}
+          - {id: 2009444772, nome: "Academia Start Blog - Cris Franklin"}
+          - {id: 2072590930, nome: "LCA - Thiago Vidotto"}
+          - {id: 2005350515, nome: "Direção Digital 2024"}
+          - {id: 2127218038, nome: "A Última Jogada – João Marcus"}
+          - {id: 1883642407, nome: "Curso Maquina de Vendas Online"}
+          - {id: 1987371379, nome: "Nômade Milionário-Thiago Finch"}
+          - {id: 1710933975, nome: "Como medir e melhorar resultados de vídeo nas Redes Sociais"}
+      gringa_dolar:
+        canais:
+          - {id: 2183721056, nome: "#n1 Milionário Sem Fronteiras - Fellipe Ferini"}
+          - {id: 2253619695, nome: "#n3 Projeto Milionário - Daiane Cavalcante 2024"}
+          - {id: 2284185026, nome: "#A1 🔻CLUBE SEM FRONTEIRA 2024 - Fellipe Ferini"}
+          - {id: 2399752584, nome: "#A2 Bora Vender Em Dolar (BVD) - Maria Franco"}
+          - {id: 2400717286, nome: "#A2 Mentoria Mecanismo Dólar - Daiane Calvacante"}
+          - {id: 2656945170, nome: "#A2 Meta Dolar 2"}
+          - {id: 2296063084, nome: "#A2 Renda em Dólar no Automático"}
+          - {id: 2608852536, nome: "#A03 AutoDolar - Jeffprogramador"}
+          - {id: 2800152570, nome: "#A01 SMART DOLLAR - Natan"}
+          - {id: 3162617540, nome: "#A00 Formação Dólar - Gustavo Delomo"}
+          - {id: 2855878389, nome: "#A00 Comunidade Faturando em Dolar com TikTok - Ronaldo tavares"}
+          - {id: 3075158936, nome: "#A00 Do Zero aos 1000 USD - Matheus Bessan"}
+          - {id: 2307371327, nome: "TikTok (Vender Na Gringa) - Vitor Chieza"}
+          - {id: 2322168136, nome: "Mentoria Viver de Dólar: Turmas 02 e 03 – Thiago dos Santos"}
+          - {id: 2190983654, nome: "Maquina de Vender em Dolar-Caio Calderaro-2024"}
+      organico_social:
+        canais:
+          - {id: 3628854059, nome: "100 passos para vender no Instagram 3"}
+          - {id: 2233724861, nome: "Stories para enriquecer - Luana Carolina"}
+          - {id: 2429874200, nome: "#n2 Gestão de Tráfego Orgânico (GTO) - Pedro"}
+          - {id: 2435147298, nome: "#A1 Talia Datt Foundr - Social Media Monetization"}
+          - {id: 2711730578, nome: "#A00 Instagram Content Creation Dojo - Hrabren Lindfors"}
+          - {id: 2731749094, nome: "#A01 Influencer Milionário Legacy - Tio Sam"}
+          - {id: 2634457404, nome: "#A03 Engaje&Venda+ no Instagram - Rafael Kiso"}
+          - {id: 2717498291, nome: "#A00 The Reels, Tik tok, & Shorts Course by ContentCreator"}
+          - {id: 3553420492, nome: "##1 CÓDIGO PEV - posta, engaja e vende"}
+          - {id: 2033873413, nome: "Fórmula das Redes - 2"}
+          - {id: 1553670852, nome: "Insta Lucro - Experiuns"}
+          - {id: 1627371931, nome: "Segredos do Instagram - GKAY"}
+          - {id: 1700602569, nome: "Twitter uma ferramenta para ganhar visibilidade profissional"}
+          - {id: 1723996863, nome: "Reels Superpoderoso | Paulo Cuenca"}
+          - {id: 1769513589, nome: "Stories 50k - Ladeira'baixo"}
+          - {id: 2347361219, nome: "Sistema SDV - Stories de Vendas - Mari Baraldi"}
+          - {id: 2221889844, nome: "Efeito Viral – Bianca Freitas"}
+          - {id: 2345237167, nome: "MSL: Mapa Stories Lucrativos – Mag Cristiany"}
+          - {id: 2342308986, nome: "DVO: Destravando Vendas No Orgânico – Maiara Porto"}
+          - {id: 2186402377, nome: "Seguidor Viral - Oney Araujo"}
+          - {id: 2045035043, nome: "A Revolução do Conteúdo - Hyeser Souza"}
+          - {id: 2029537480, nome: "Código Viral - Oney Araujo"}
+          - {id: 2141021349, nome: "Instagram Descomplicado: Como Ter Um Perfil de Sucesso – Paula Mordente"}
+          - {id: 1294898142, nome: "Social Media 3L's [Completo] - Keila Neves"}
+      seo_gmn:
+        canais:
+          - {id: 2854104351, nome: "#A01 Matteo Barletta - GMB Crush - 2025 The GBP Ranking Catalyst Mastermind Reload"}
+          - {id: 3083373135, nome: "##A00 Guia Prático GMN - Thiago de Almeida"}
+          - {id: 3076653928, nome: "#A00 Especialista em Google Meu Negocio 2025 - Jünior Mafra"}
+          - {id: 1702411333, nome: "Formação em Consultor de Google Meu Negócio - Anderson Melo"}
+          - {id: 2707294055, nome: "Craig Campbell - SEO Course"}
+      trafego_pago:
+        canais:
+          - {id: 3923684019, nome: "Sobral de Tráfego (cst 2026) – Sobral"}
+          - {id: 3971409756, nome: "Formação Gestor Dr 2.0"}
+          - {id: 2348020311, nome: "IMERSAO ADS PRO - TIAGO FILEMON"}
+          - {id: 1837331805, nome: "Milionario com Facebook - Giorgio Barone"}
+          - {id: 3689542597, nome: "#10 #Comunidade Sobral de Tráfego (CST 2026) - Sobral"}
+          - {id: 3923848904, nome: "MÁQUINA DE TRÁFEGO E CONVERSÃO - ADRIANO GIANINI"}
+          - {id: 3921309619, nome: "Google Adwords na Pratica - Adriano Gianini"}
+          - {id: 3960215525, nome: "TRAFEGO DE ESCALA - Lucio Artes"}
+          - {id: 2447570101, nome: "#A1 GTM Pro - O Traqueamento Perfeito - Danilo Borguetti"}
+          - {id: 2275527726, nome: "#A1 Profissão Tracker 2025 - Cadu Parisoto Vitalício"}
+          - {id: 2369946732, nome: "#A1 Curso Panfletagem Digital Start - Golzão - O Panfleteiro do Tráfego"}
+          - {id: 2290074395, nome: "#A1 Curso Anuncios Online - Para Encontrar Clientes [ZDMPRIME"}
+          - {id: 2348455175, nome: "#A2 ADS 100X - Imersão Kobata"}
+          - {id: 2695930514, nome: "#A02 Shlomo Genchin Boring Products Fun Ads Course SLENDE"}
+          - {id: 2945962769, nome: "#A00 Workshop Ads I.A - Abraão Sterling"}
+          - {id: 3387362255, nome: "##A00 💖 A Seleta Comunidade de Tráfego Pago - 1Kevones"}
+          - {id: 3365486847, nome: "##1 Balaclava Ads Pro"}
+          - {id: 3680489065, nome: "Subido PRO - Pedro Sobral"}
+          - {id: 3787433367, nome: "TikTok Ads - Diretor Borges"}
+          - {id: 3003852141, nome: "Mr. Paid Social Ad Alchemists - ADS, AI & Automation"}
+          - {id: 1747796364, nome: "Google Ads Youtube Ads Basico ao Avancado-Helder Brito-2022"}
+          - {id: 1707614948, nome: "Conteúdo_Fechado_3.0-Pai_do_trafego"}
+          - {id: 2440150432, nome: "Rocket Imob Ads – Felipe Cardozo"}
+          - {id: 2205478462, nome: "TikTok Ads – Caio Dlugosz"}
+          - {id: 2216603639, nome: "Google Ads - Do Zero a Escala – Gabriel Barberino"}
+          - {id: 2287724751, nome: "MTC - Mentoria Tráfego Certo (Primeira Turma) – Thiago Alves"}
+          - {id: 2468516237, nome: "Google Ads Para Ecommerce - Tráfego Pago - Thiago Garavelo"}
+          - {id: 2053679600, nome: "Fórmula Google Ads"}
+
+  vendas_negociacao:
+    prioridade: 13
+    motivo: "TIER 2 — categoria 10, 34 canais, nenhum com subarea fina atribuida ainda (fica tudo em 'geral' ate a ementa refinar, igual foi feito no Tier 1 na Fase 0)."
+    subareas:
+      geral:
+        canais:
+          - {id: 2534471785, nome: "Eixo de Vendas - Instituto Tania Zambom"}
+          - {id: 2155697413, nome: "Vendas - Thiago Concer"}
+          - {id: 3406954378, nome: "##A00 Aceleração de Vendas 2.0 [2024] - G4 Educação"}
+          - {id: 2284480359, nome: "#A1 Demanda Infinita - Thiago Reis"}
+          - {id: 2318372056, nome: "#A1 Método Pulse - Agende 3-6 reuniões por dia - Itamar IrfAds"}
+          - {id: 2510003380, nome: "#A03 [A.GENTE] VENDE - Quezia Demetrio"}
+          - {id: 2871852223, nome: "#A01 Negócio Fechado - Othon Ciparoni"}
+          - {id: 2527361095, nome: "#A02 A ciência e a estratégia das vendas - Escola Conquer"}
+          - {id: 2661047206, nome: "#A00 Scripts e Abordagens de Vendas para WHATSAPP"}
+          - {id: 2902787764, nome: "#A00 Mentoria Rush - A Braba da Prospecção"}
+          - {id: 3253384863, nome: "##1 Outbox Club (ATUALIZADO) - Luiggi Stecca"}
+          - {id: 2972333853, nome: "##1 Andy Elliott – 100K To 400K"}
+          - {id: 1904522196, nome: "Mestres das Vendas"}
+          - {id: 1644840197, nome: "Maquina_de_Prospectar_Luide_Moraes"}
+          - {id: 2757963487, nome: "Venda Sempre com IA"}
+          - {id: 3322722338, nome: "Jornada do Vendedor de Automóveis - Alessandro Bechelin"}
+          - {id: 2294657578, nome: "Vendas de Baixo Valor de Pequena Escala Os Desafios nao Contados!_Afonso Lopes_2023"}
+          - {id: 2764021303, nome: "Formação em negociação avançada - Giovanne Saraiva"}
+          - {id: 1617267967, nome: "Conquer - Como Negociar Melhor e Vender Mais"}
+          - {id: 1656754345, nome: "Dr. Vendas - Elimine o Medo de Vender"}
+          - {id: 1692440867, nome: "Vende-C | Programa de Vendas PRO"}
+          - {id: 1912934729, nome: "Straight_Line_Sales_Certification_4_0_Jordan_Belfort-LEGENDADO"}
+          - {id: 2598250327, nome: "Grant Cardone Mastering the Cold Call"}
+          - {id: 2550243793, nome: "Vendedor Automático – Fabiola Casanova e Camila Oliveira"}
+          - {id: 2687059425, nome: "Robô Turbo Vendas Automáticas - Mari Baraldi"}
+          - {id: 2364129519, nome: "Ethical Influence Practitioner Program Robert Cialdini"}
+          - {id: 2437143356, nome: "Kenrick Cleveland-Pack"}
+          - {id: 2129736216, nome: "Grant Cardone University - Training Center-SUB-PTBR"}
+          - {id: 2066824946, nome: "Chase Hughes-PACK-SUB-PTBR"}
+          - {id: 2087791447, nome: "Straight Line Certification 4-Jordan Belfort-SUB-PTBR"}
+          - {id: 2126198263, nome: "Imersão: Manual de Caça ao Cliente - Thiago Rodrigues"}
+          - {id: 2088165732, nome: "Máquina de Prospecção - Giovanni Saraiva"}
+          - {id: 1898587536, nome: "Treinamento Alem da Prospeccao 2 0-Caroline Almeida-2022"}
+          - {id: 1768393883, nome: "Especialista_em_Vendas_Online-Joao_Castanheira-2019"}
+
+  gestao_empreendedorismo:
+    prioridade: 14
+    motivo: "TIER 2 — categoria 11, 45 canais. 'branding' ja veio com subarea; resto cai em 'geral' ate a ementa refinar."
+    subareas:
+      branding:
+        canais:
+          - {id: 2865496699, nome: "#A00 Marca Pessoal - Tay Dantas"}
+          - {id: 3117644397, nome: "##A00 Viver de Marca 2"}
+          - {id: 2379449360, nome: "MARCA IRRESISTÍVEL® - Clara do Vale"}
+          - {id: 2783042705, nome: "Brand School - Matheus Gomes"}
+          - {id: 1662527927, nome: "Branding S A-Yasmin Corbo Paula Graziani-2021"}
+          - {id: 2458878866, nome: "Como Criar uma Marca Própria do Zero – Rafael Wencel"}
+          - {id: 2079700887, nome: "Viver de Marca-Josue Tome-2023"}
+          - {id: 1896642991, nome: "Estratégia e Pesquisa p/ Marcas e Projetos Pessoais − Carolina Zakrajsek"}
+      geral:
+        canais:
+          - {id: 2163950273, nome: "Pack - Saint Paul"}
+          - {id: 2237368855, nome: "#n1 Programa GFE"}
+          - {id: 2204665266, nome: "Viver de Mentoria - Jonas Kaz"}
+          - {id: 2408754745, nome: "[PACK] Cursos Gestão de Negócios Processos Finanças para empresas - Cefis 2020"}
+          - {id: 2398518309, nome: "#n5 Fórmula High Ticket - ER"}
+          - {id: 1928596637, nome: "A Nova Elite"}
+          - {id: 2084795087, nome: "UpInside Agencia de Valor-Robson Leite-2024"}
+          - {id: 3714821559, nome: "#10 O Mapa do Arquiteto - Renato Augusto"}
+          - {id: 2465157614, nome: "#A1 Agência na Gringa - Lucas Neves"}
+          - {id: 2345514425, nome: "#A1 Como fazer seu cliente ter sucesso - Pedro Saldanha"}
+          - {id: 2421925439, nome: "#A2 Mentoria Evoluwill - Will arnhold"}
+          - {id: 2845876679, nome: "#A00 〄 Serviços produtizados - DOUG Demarco"}
+          - {id: 2363950123, nome: "#A00 〄 Protocolo High Ticket - DOUG Demarco"}
+          - {id: 2766601593, nome: "#A00 Agency Owner s Growth Toolkit"}
+          - {id: 2989084414, nome: "#A00 SMMA Agency Secrets"}
+          - {id: 3134047547, nome: "##A00 Formação G4 - G4 Educação"}
+          - {id: 3188378463, nome: "##A00 🔥CURSO MICROSAAS MILIONÁRIO"}
+          - {id: 3411822870, nome: "Agência Organizada 2025 - Don Comunicação Digital (Agência)"}
+          - {id: 3254711211, nome: "##A00 Matt C Milne - The Savvy SAAS System"}
+          - {id: 3217255685, nome: "##1 ACQ Scale Advisory - Alex Hormozi"}
+          - {id: 3353923326, nome: "##1 💋Liderança de Alta Performance - G4 Educação"}
+          - {id: 3337650545, nome: "## #1 Programa - Mentoria Agencia de Valor"}
+          - {id: 1932437503, nome: "Meu Sucesso: Escola de Insights - Flavio Augusto"}
+          - {id: 1907901120, nome: "#n3 [PACK] Conquer Business School"}
+          - {id: 3347229904, nome: "PM3 - Curso de Product Management"}
+          - {id: 3679991524, nome: "Daniel Fazio — Client Ascension Course"}
+          - {id: 3391641721, nome: "Agência na Gringa - Lucas Neves"}
+          - {id: 3481848050, nome: "Demand Curve - Your Startup s Growth Operating System"}
+          - {id: 3143591851, nome: "Rob Goyette - Fast Revenue Coaching 2"}
+          - {id: 2821819496, nome: "Ryan Lee - The playbook"}
+          - {id: 3066130502, nome: "Certificação em T&D da Gestão de Desempenho à Universidade Corporativa - Qulture"}
+          - {id: 2874413489, nome: "Masterclass 2025 - O melhor ano da sua Empresa - Ingresso VIP - Hunter Black"}
+          - {id: 1672130139, nome: "Liderança Aprenda a ser um(a) Líder de Verdade!"}
+          - {id: 1903419290, nome: "Programa Acelerador Empresarial-Marcus Marques"}
+          - {id: 2728893431, nome: "Rob Lennon - The 1M Offer Engine"}
+          - {id: 1994424286, nome: "Comunidade Domus-Leonardo Ribeiro-2023"}
+          - {id: 2103189094, nome: "Gestão de tempo para agências – Rodrigo RD, Antonio Carlos"}
+
+  producao_midia_ferramentas:
+    prioridade: 15
+    motivo: "TIER 2 — categoria 13, 69 canais (CapCut/Premiere/Canva/OBS/fotografia/no-code/automacao). Colocado no Tier 2 porque e instrumental ao canal BIT42 do Luiz (producao de conteudo + lives), nao hobby."
+    subareas:
+      geral:
+        canais:
+          - {id: 2359569166, nome: "Formacao Mestres da Automacao - Luciana Papini"}
+          - {id: 2793650639, nome: "Treinamento Designer I.A - Wanrley Souza"}
+          - {id: 2153965019, nome: "Escola da Automação - Thales"}
+          - {id: 2408400205, nome: "ADAPTA - Max Peters"}
+          - {id: 2304244490, nome: "HardAds Edição Completa - DIGITAL EXPRESS"}
+          - {id: 2364020066, nome: "#auto N8N Setup-Autotic-2023"}
+          - {id: 2313275212, nome: "#n5 Formação Mestres da Automação - Luciana Papini"}
+          - {id: 2401671940, nome: "#n4 Automação Sem Limites 2024 - Maicon Ramos"}
+          - {id: 2298290314, nome: "#n5 TREINAMENTO GESTOR DE AUTOMAÇÃO"}
+          - {id: 2113540626, nome: "Automações.sem.limites - Maicon"}
+          - {id: 1917882851, nome: "#n4 CapCut Pro - Jefe Vilanova"}
+          - {id: 2626963798, nome: "#A02 Content Creator - 14 Day Smartphone Filmmaker"}
+          - {id: 3090099878, nome: "#A00 LovablePRO - Rafa Voss"}
+          - {id: 2323053144, nome: "#A1 Formação NocodeIA - Matheus Castelo e Neto Camarano"}
+          - {id: 2357715323, nome: "#A1 Pense Academy Black Automação - Pedro Emanuel"}
+          - {id: 2442396365, nome: "#A1 Formação Mago das Automações"}
+          - {id: 2473592851, nome: "#A03 Automações Inteligentes - Vitor Albuquerque"}
+          - {id: 2348902045, nome: "#A03 Produção de Vídeo - Filmando a partir do celular"}
+          - {id: 2865528542, nome: "#A01 Caixa rápido com automações - Luciana Papini"}
+          - {id: 3064032670, nome: "#A00 Video Creators Academy"}
+          - {id: 3079241994, nome: "#A00 Business Automation Course"}
+          - {id: 3581163773, nome: "##1 Formacao NoCode SaaS IA - NoCode StartUp"}
+          - {id: 2449303279, nome: "CAPCUT HACKER"}
+          - {id: 3611199798, nome: "Automatik Pro - Rafael Melgaço"}
+          - {id: 3745998548, nome: "CapCut Pro Edição de Vídeo para Celular [2023]"}
+          - {id: 3181014693, nome: "FigLayer - Luis Felipe"}
+          - {id: 2724207586, nome: "IAUX Lab 1ª edição - Leandro Rezende"}
+          - {id: 2448421150, nome: "Celular VFX - Adrian Sacomani"}
+          - {id: 3930589508, nome: "Unreal Engine 5 - Neriverso"}
+          - {id: 2825231148, nome: "NoCode StartUp - Formacao NoCode SaaS IA"}
+          - {id: 3599112688, nome: "Start Web - Paulo Borges"}
+          - {id: 3221657068, nome: "Growth School - Automate Your Job Flow"}
+          - {id: 2561393925, nome: "Canva Completo 2024 - Paulo Andrade"}
+          - {id: 2691376086, nome: "Expert em Fotografia Fine Art - Mykaella Carbonera"}
+          - {id: 3010622632, nome: "Ryan Hayward – Ultimate Framer Career Accelerator Course"}
+          - {id: 3076977687, nome: "Expert em Cortes Avançados - Renato Fuzz"}
+          - {id: 2416951309, nome: "Mobile Next: Domine a Arte dos Vídeos Verticais - Tallyson Follman"}
+          - {id: 2638633156, nome: "Fotografia Documental_SAIBALA_2016"}
+          - {id: 2755006557, nome: "Destrave sua Câmera - Midtrack"}
+          - {id: 1735050054, nome: "Vídeos Animados para Anúncios - O Brabo dos Vídeos"}
+          - {id: 1796735137, nome: "Thumbnails Que Vendem – Crie uma Thumbnail Profissional Em 5 MINUTOS"}
+          - {id: 2128685040, nome: "Guia de Poses em Video Robison Kunz-Mauricio Raddi-2022"}
+          - {id: 2634790192, nome: "Nathan Aston – Integromat Automation Course"}
+          - {id: 2737186467, nome: "Design ux - .NET - Alura"}
+          - {id: 2819111439, nome: "Editando Conteúdo para Redes Sociais - Mateus Ferreira"}
+          - {id: 2652422079, nome: "Fotografia – Henrique Volpi (HV Academy)"}
+          - {id: 2588353390, nome: "Formação em Gestor de automação – Sidnei Aparecido"}
+          - {id: 2122110554, nome: "Escola de Automação"}
+          - {id: 2303792588, nome: "FotoGrana – Thiago Misan"}
+          - {id: 2356170593, nome: "Designer I.A – Wanrley Souza"}
+          - {id: 2343410660, nome: "PhoneMaker – José Marinho"}
+          - {id: 2377104125, nome: "Método Criativar – Eva e Karina"}
+          - {id: 2454517854, nome: "ZAPTurboMAX:Automação WhatsApp – Pulse Softwares"}
+          - {id: 2354153275, nome: "Fotografia na Prática – Agencia Brandify LDTA"}
+          - {id: 2465304368, nome: "Quero ser Fotógrafo – Jaison Sampaio"}
+          - {id: 2271701764, nome: "Gênio do Celular – Richard Clayton, Sarah Brito"}
+          - {id: 2200760514, nome: "Um Estúdio no Bolso – Eduardo Gaurink"}
+          - {id: 2249076083, nome: "Foto Mobile 4 0-Fabiano Martins-2023"}
+          - {id: 2012328516, nome: "Dominando o Celular - Fill Rocha"}
+          - {id: 2056991970, nome: "Gravação Mobile - Jefe Vilanova"}
+          - {id: 1835248978, nome: "eduK - Câmeras e Objetivas sem Complicação - Daniel Farjoun"}
+          - {id: 2087451715, nome: "Masterclass: Lives com OBS Studio na Prática – Áureo Souza"}
+          - {id: 2008720067, nome: "Ent Fotografia de Produto-Lucas Ismael Guilherme Martins-2022"}
+          - {id: 1902182057, nome: "Click: Fotografia do Zero – Terra Adentro"}
+          - {id: 1949355725, nome: "Edição & Negócios: Prospecção para Editores – Mateus Ferreira"}
+          - {id: 1985799468, nome: "Eleven: 11 Táticas p/ Vender Seus Vídeos − Mateus Ferreira, Daniel Cajal"}
+          - {id: 1947842442, nome: "Purple Sunset [Dominando o Por do Sol] − Jack Usephot"}
+          - {id: 3140776213, nome: "The Complete Sora 2 Course - Learn AI Video Creation"}
+          - {id: 2699709397, nome: "Sora AI Master Viral Videos, Ads & Profitable Content"}
+  patrimonio_renda:
+    prioridade: 10
+    motivo: "AREA NOVA (2026-10-05) — extraida/promovida da categoria 12 (Financas) e de um cluster da categoria 19 (Hobby) a pedido explicito do Luiz: tudo com potencial real de renda ativa/passiva (leiloes de imoveis, renda fixa/FIIs, reforma/construcao para flip de imovel). A area 'financas' generica (financas_pessoais, milhas, matematica_financeira) CONTINUA no Tier 3 (menos rigor) - so o que e negocio/investimento de verdade subiu para ca, no mesmo rigor do Tier 2."
+    subareas:
+      imoveis_leiloes:
+        descricao: "Compra de imoveis em leilao/judicial para reforma e revenda/aluguel - negocio, nao financa pessoal."
+        canais:
+          - {id: 2002294164, nome: "Mentoria Viver de Aluguel - Cesar Barroso"}
+          - {id: 3201585078, nome: "##1 Dominando Imóveis Caixa - Jorge Kodama"}
+          - {id: 3435738339, nome: "##A00 Leilões de Alta Lucratividade 2"}
+          - {id: 2136190435, nome: "Curso Método Corretor de Elite - Ricardo Martins"}
+          - {id: 1870328988, nome: "Registre Imoveis 2 0-Luana Stein-2022"}
+          - {id: 2112660210, nome: "Registro de Imoveis Descomplicado-Salomao-2023"}
+          - {id: 2006887536, nome: "Registro de Imóveis Descomplicado - Professor Salomão"}
+          - {id: 2107102807, nome: "Metodo de Construcoes Financiadas-Johnis Pastori da Silva-2023"}
+          - {id: 1778205677, nome: "Construindo Riqueza com Imóveis | Empiricus"}
+      investimentos_renda:
+        descricao: "Renda fixa, FIIs, fundos imobiliarios - geracao de renda passiva real, nao educacao financeira generica."
+        canais:
+          - {id: 4450346035, nome: "Auvp Escola"}
+          - {id: 3102745730, nome: "CFP(r) 60 dias - Rafael Toro"}
+          - {id: 3741930838, nome: "AUVP Escola"}
+          - {id: 2433353467, nome: "#A2 Macroeconomia Para Investidores"}
+          - {id: 2664348914, nome: "#A02 CFP® 60 dias - Rafael Toro"}
+          - {id: 1656859633, nome: "Renda Inteligente com FIIs - Clube do Valor"}
+          - {id: 1904681574, nome: "Geração de Renda com Fundos Imobiliários"}
+          - {id: 1774569166, nome: "Eu me banco - CPA 20 | Fabio Louzada"}
+          - {id: 1508660836, nome: "Tio Huli"}
+          - {id: 2676284052, nome: "Renda Fixa - Marilia Fontes"}
+          - {id: 2692494998, nome: "Fundos de Investimento - Luciana Seabra"}
+          - {id: 2575144626, nome: "Reserva de valor - Bruno Perini"}
+          - {id: 2494508082, nome: "Investimentos Internacionais - Felipe Arrais"}
+          - {id: 2524389588, nome: "Bolsa de Valores - Beatriz Aguillar"}
+          - {id: 2254176253, nome: "Fundos Imobiliários de Papel - Ricardo Figueiredo"}
+          - {id: 2305459466, nome: "Monte sua carteira - Guia para começar a investir – Finclass Grupo Primo"}
+          - {id: 2662867909, nome: "Guia do Tesouro - Guilherme Cadonhotto"}
+          - {id: 1972392633, nome: "O Jeito Barsi de Investir-AGF-2019"}
+      reforma_construcao:
+        descricao: "Promovido da categoria 19 (Hobby) em 2026-10-05 - obra/reforma/construcao de baixo custo, sinergia direta com imoveis_leiloes (reformar o imovel arrematado para revender/alugar)."
+        canais:
+          - {id: 2574622143, nome: "#A02 Orçamento de Obras de Reforma - Daniel Pagano"}
+          - {id: 2637371535, nome: "##1 🔥Construção Baixo Custo Sustentável - Acervo"}
+          - {id: 2176458939, nome: "Curso de Pedreiro - Mãos à Obra"}
+          - {id: 2020549011, nome: "Planejamento de obras (MS project aplicado)"}
+          - {id: 3953295851, nome: "Laudo Técnico de Reforma - Avance Engenharia"}
+          - {id: 2144650437, nome: "Construcao Baixo Custo-Amanda Alves e Fernando Ribeiro-2022"}
 descartados_triagem:
 
   monetizacao_com_ia:
@@ -745,3 +1259,21 @@ oreilly_livros_completos:
     - "Engenharia de Dados"
     - "Cloud"
     - "IA Maths (calculo/algebra linear/matematica discreta) - confirmado na Fase 0: corpus Telegram nao cobre"
+
+# ==========================================================================================
+# REALINHAMENTO 2026-10-05 — assinatura Claude encerra em 30/10/2026
+# Pedido do Luiz: manter prioridade existente (Tier 1 continua primeiro), mas:
+#   1) remover o cap/janela de modulos na transcricao (ver contrato_unificacao acima,
+#      agora obsoleto nesse ponto - transcrever cursos inteiros, sem cap, ate o prazo).
+#   2) abrir o Tier 2 do corpus (ecommerce/marketing/vendas/gestao/producao de midia,
+#      ja estava planejado em `tiers_do_corpus` acima mas nunca virou `areas:` de verdade).
+#   3) rescan pontual por conteudo de renda ativa/passiva fora do radar - achado:
+#      categoria 12 (Financas) tinha leiloes de imoveis e renda fixa/FIIs misturados com
+#      financa pessoal generica; categoria 19 (Hobby) tinha curso de reforma/construcao
+#      (sinergia direta com leilao de imovel). Os dois clusters viraram a area nova
+#      `patrimonio_renda` abaixo, no mesmo rigor do Tier 2. O resto de financas pessoal
+#      (milhas, financas_pessoais, matematica_financeira) e TODO o resto do hobby (cat 19)
+#      continuam fora/baixa prioridade - nao tem prioridade nenhuma, so entram se sobrar
+#      tempo depois de tudo o resto.
+# Fonte: data/canais_classificados.json, categorias 08/09/10/11/12/13/19.
+

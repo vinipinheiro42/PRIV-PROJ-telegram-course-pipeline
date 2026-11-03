@@ -62,7 +62,7 @@ CURSOS = [
     },
     {
         "canal_id": 1583635425,
-        "nome": "Python 3 do Basico Ao Avancado, com projetos reais - Luiz Otavio Miranda-2022",
+        "nome": "Python 3 do Basico Ao Avancado, com PROJETOS reais - Luiz Otavio Miranda-2022",
         "pasta": REPO / "TRANSCRICOES" / "LINGUAGENS" / "CURSO_09_Python_Basico_Avancado_LuizOtavioMiranda",
         "max_reais": 1,
     },

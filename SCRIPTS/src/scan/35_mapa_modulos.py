@@ -66,6 +66,21 @@ REGRAS_EXCEL = [
     # regra geral do cap 05 -> M2 (formatacao + formatacao condicional)
     ("I", 5, None, [2]),
 
+    # cap 06 Funcoes Basicas -> M4, exceto Trancamento Total e Auditoria de Formulas -> M5
+    ("I", 6, ["trancamento total"], [5]),
+    ("I", 6, ["auditoria de formulas"], [5]),
+    ("I", 6, None, [4]),
+
+    # cap 07 Classificar e Filtrar -> M6 inteiro
+    ("I", 7, None, [6]),
+
+    # cap 08 Ferramentas de Dados: so o video de Intervalos Nomeados serve o M5 por enquanto
+    # (o resto do capitulo e Texto p/ Colunas / Validacao / Remover Duplicadas -> M8, futuro)
+    ("I", 8, ["intervalos nomeados"], [5]),
+
+    # cap 19 Truques e Ferramentas: so Formulas 3D serve o M5 por enquanto
+    ("I", 19, ["formulas 3d"], [5]),
+
     # ---------------- CURSO COMPLETO (canal 1914583658) ----------------
     # cap 01 Introducao -> M1 (menos "Quem serao seus instrutores", que nao e conteudo)
     ("C", 1, ["quem serao seus instrutores"], []),          # descarta
@@ -89,6 +104,12 @@ REGRAS_EXCEL = [
     ("C", 4, ["impressao"], [19]),
     # regra geral do cap 04 -> M2 (imagens, formas, hiperlink, form. condicional, comentarios)
     ("C", 4, None, [2]),
+
+    # cap 05 Primeiras formulas -> M4 (texto, data/hora, logicas, matematicas/estatisticas)
+    ("C", 5, None, [4]),
+
+    # cap 06 Tabelas e filtros -> M6 (classificacao e filtros)
+    ("C", 6, None, [6]),
 
     # ---------------- JOAO PAULO (canal 1399686813) ----------------
     # 1 video = 1 capitulo inteiro. Um video serve varios modulos de uma vez.
@@ -167,6 +188,186 @@ def parse_ementa(caminho: Path, padrao_cap: str):
     return itens
 
 
+# ==========================================================================================
+# REGRAS DE ATRIBUICAO — SQL
+# Fonte da verdade pedagogica: TRANSCRICOES/LINGUAGENS/UNIFICADO/GRADE_sql.md
+# Espinha dorsal = track [MySQL] do Impressionador (caps. 32-45). SQL Server/PostgreSQL/Oracle
+# do mesmo curso ficam de fora por enquanto (viram modulo 15, apendice de sintaxe, mais tarde).
+# ==========================================================================================
+REGRAS_SQL = [
+    # ---------------- IMPRESSIONADOR — track [MySQL] (canal 2144844308) ----------------
+    ("I", 32, None, [1]),   # Introducao
+    ("I", 33, None, [1]),   # Instalacao e Importacao do BD
+    ("I", 34, None, [1]),   # Consultas Basicas (SELECT, AS, LIMIT/OFFSET, DISTINCT, ORDER BY)
+    ("I", 35, None, [2]),   # Filtros (WHERE, AND/OR/NOT, IS NULL, LIKE, IN, BETWEEN)
+    ("I", 36, None, [3]),   # Operacoes Basicas e Funcoes de Agregacao
+    ("I", 37, None, [3]),   # Agrupamentos (GROUP BY, WHERE, HAVING)
+    ("I", 43, None, [2]),   # CRUD (tipos de dados, CREATE/SHOW/DROP TABLE, constraints, DML)
+
+    # ---------------- IFPB (canal 1871064487) ----------------
+    ("IFPB", 1, None, [1]),  # Conceitos Basicos (dado, SGBD, DBA etc)
+    # cap 8 "A linguagem SQL" mistura Introducao/Manipulando Dados/Consultas — via titulo
+    ("IFPB", 8, ["introducao", "tipos de dados sql", "baixando e utilizando"], [1]),
+    ("IFPB", 8, ["manipulando dados", "insercao", "atualizacao", "exclusao"], [2]),
+    ("IFPB", 8, ["consultas basicas", "valores nulos", "ordenando o resultado"], [2]),
+    ("IFPB", 8, ["funcoes agregadas", "agrupamento"], [3]),
+
+    # ---------------- MASTER MODERN SQL (canal 3612618267) ----------------
+    ("M", 2, ["introduction to rdbms", "master sql commands"], [1]),
+    ("M", 2, ["postgresql installation"], [1]),
+    ("M", 2, ["create our first table", "insert records", "sql update query",
+              "sql delete query", "drop vs truncate", "sql alter keyword"], [2]),
+    ("M", 3, ["what is group by"], [3]),
+
+    # ---------------- BOOTCAMP SQL + POWER BI (canal 3601747280) ----------------
+    ("B", 1, None, [1]),  # Getting Started with SQL MySQL
+    ("B", 2, ["installing mysql", "creating your first database"], [1]),
+    ("B", 2, ["crud operations"], [2]),
+    ("B", 3, None, [2]),  # Module 3 Constraints in SQL
+    ("B", 4, ["filtering with where"], [2]),
+    ("B", 4, ["sorting with order by", "using limit"], [1]),
+    ("B", 4, ["aggregate functions", "group by clause", "having clause",
+              "common mistakes"], [3]),
+
+    # ---------------- PYTHON AND SQL ESSENTIALS (canal 3281734446) ----------------
+    # so o capitulo 1 e SQL - o resto do curso (cap 2+) e Python puro, fora do escopo sql.
+    ("E", 1, ["sql introduction", "client & server setup", "database objects theory",
+              "hands-on  database objects"], [1]),
+    ("E", 1, ["hands-on  crud operations", "sql dml - update delete truncate"], [2]),
+    ("E", 1, ["having clause"], [3]),
+
+    # ==================== MODULOS 4-6 (2026-09-09) ====================
+    # Fonte: GRADE_sql.md, secao "Esqueleto dos modulos seguintes".
+
+    # ---------------- IMPRESSIONADOR - track [MySQL] (canal 2144844308) ----------------
+    ("I", 38, None, [4]),  # Variaveis no MySQL (Introducao, User-Defined Variables, CAST)
+    ("I", 39, None, [4]),  # Funcoes de Texto e Data no MySQL
+    ("I", 40, None, [5]),  # Joins (PK/FK, tabela fato/dimensao, INNER/LEFT/RIGHT/CROSS, UNION)
+    ("I", 41, None, [6]),  # Funcoes Condicionais (IF, IFNULL/ISNULL/NULLIF, CASE-THEN)
+
+    # ---------------- IFPB (canal 1871064487) ----------------
+    # cap 7 "Algebra Relacional" mistura operacoes basicas/de conjunto com juncao - so a parte
+    # de juncao entra no modulo 5.
+    ("IFPB", 7, ["juncao", "equijuncao", "divisao"], [5]),
+    # cap 8 "A linguagem SQL" (Consultas): os itens de juncao dentro desse capitulo guarda-chuva.
+    ("IFPB", 8, ["equijuncao", "juncao natural", "juncao externa"], [5]),
+
+    # ---------------- MASTER MODERN SQL (canal 3612618267) ----------------
+    ("M", 3, ["sql joins explained"], [5]),
+
+    # ---------------- BOOTCAMP SQL + POWER BI (canal 3601747280) ----------------
+    ("B", 5, None, [5]),  # Relationships Joins (practical queries + types of joins)
+
+    # ---------------- PYTHON AND SQL ESSENTIALS (canal 3281734446) ----------------
+    ("E", 1, ["various date functions"], [4]),
+    ("E", 1, ["sql joins"], [5]),
+    ("E", 1, ["case & coalesce"], [6]),
+
+    # ==================== MODULOS 7-13 (2026-10-06) ====================
+    # Fonte: ementa real de cada curso (nao o esqueleto de GRADE_sql.md, que e DRAFT e
+    # tinha erro - ex: IFPB nao tem subqueries/transactions do jeito que o esqueleto supunha,
+    # confirmado so apos ler a ementa de verdade). Curso "B" (Bootcamp SQL+PowerBI) excluido
+    # de proposito - removido como fonte em 2026-09-24 (feedback_excluir_cursos_bi).
+
+    # ---- MODULO 7: Views e Views Materializadas ----
+    ("I", 42, None, [7]),                                    # [MySQL] Views
+    ("IFPB", 8, ["visoes"], [7]),                             # 18. Visoes (msg 105)
+    ("M", 3, ["mastering views", "materialized views"], [7]),
+    ("E", 1, ["union, intersect functions & views", "materialized view"], [7]),
+
+    # ---- MODULO 8: Subqueries (escalar, lista, EXISTS/NOT EXISTS, CTEs) ----
+    ("I", 45, None, [8]),                                     # [MySQL] Subqueries
+    ("IFPB", 8, ["consultas aninhadas"], [8]),                 # cobre as 2 (normal + correlacionada)
+    ("M", 3, ["understanding subqueries"], [8]),
+    ("E", 1, ["common table expressions"], [8]),
+
+    # ---- MODULO 9: Window Functions ----
+    # I (MySQL track) e IFPB NAO cobrem - confirmado, nao fabricar.
+    ("M", 3, ["mastering window functions"], [9]),
+    ("E", 1, ["analytics using window functions"], [9]),
+
+    # ---- MODULO 10: Functions e Stored Procedures ----
+    ("I", 44, None, [10]),                                     # [MySQL] Functions e Stored Procedures
+    # cap 9 "Integridade de Bancos de Dados" tem 3 subsecoes (Assertivas/Gatilhos/Procedimentos
+    # Armazenados) mas o titulo individual de cada video NAO carrega o nome da subsecao (so
+    # Impressionador preserva isso) - por isso keywords especificas de cada item, nao o nome
+    # da subsecao. "Introducao" e "Primeiros Exemplos" ficam de fora por serem ambiguos (podem
+    # ser de Gatilhos tambem) - 2 dos 13 videos da subsecao ficam sem mapear, aceitavel (melhor
+    # que incluir Gatilhos por engano).
+    ("IFPB", 9, ["plpgsql", "declaracao de parametros", "declaracao de variaveis",
+                 "atribuicao de valores", "desvios condicionais", "comandos de repeticao",
+                 "comando for", "tipo cursor", "exemplo de utilizacao de cursor"], [10]),
+    ("M", 3, ["mastering stored procedures"], [10]),
+
+    # ---- MODULO 11: Transactions, Concorrencia, ACID ----
+    # IFPB nao tem capitulo de transacoes/ACID - confirmado, nao fabricar (so M cobre).
+    ("M", 3, ["concurrency in sql", "understanding acid properties"], [11]),
+
+    # ---- MODULO 12: Modelagem (MER, Modelo Relacional, Normalizacao, Algebra Relacional) ----
+    # IFPB exclusivo - confirmado pela ementa (caps 2-7, ~70 videos de teoria pura).
+    ("IFPB", 2, None, [12]),   # O modelo entidade-relacionamento
+    ("IFPB", 3, None, [12]),   # O modelo entidade-relacionamento estendido
+    ("IFPB", 4, None, [12]),   # O modelo relacional
+    ("IFPB", 5, None, [12]),   # Mapeamento MER-Relacional
+    ("IFPB", 6, None, [12]),   # Dependencia Funcional e Normalizacao
+    ("IFPB", 7, None, [12]),   # Algebra Relacional (resto do capitulo, fora dos itens de juncao ja mapeados p/ modulo 5)
+
+    # ---- MODULO 13: Projetos aplicados (estudos de caso end-to-end) ----
+    # RW (Real-World SQL Projects) - curso inteiro E exatamente isso, os 5 case studies.
+    ("RW", 2, None, [13]),  # Case Study 1 - IPL Teams Analysis
+    ("RW", 3, None, [13]),  # Case Study 2 - T20I Cricket Matches Analysis
+    ("RW", 4, None, [13]),  # Case Study 3 - Flight Data Analysis
+    ("RW", 5, None, [13]),  # Case Study 4 - Hospital Data Analysis
+    ("RW", 6, None, [13]),  # Case Study 5 - Superstore Data Analysis
+    ("RW", 7, None, [13]),  # Summary
+]
+
+CURSOS_SQL = {
+    "I": {
+        "canal_id": 2144844308,
+        "nome": "SQL Impressionador-Hashtag-2023",
+        "ementa": "2144844308_SQL_Impressionador_Hashtag_2023.md",
+        "pasta": "CURSO_SQL_01_Impressionador_MySQL",
+        "padrao_cap": r"^(\d{1,2})\.\s+(.+?)(?:\s+-\s+Indexado.*)?$",
+    },
+    "IFPB": {
+        "canal_id": 1871064487,
+        "nome": "Banco de Dados Relacional SQL-IFPB-2020",
+        "ementa": "1871064487_Banco_de_Dados_Relacional_SQL_IFPB_2020.md",
+        "pasta": "CURSO_SQL_02_IFPB",
+        "padrao_cap": r"^(\d{1,2})\.\s+(.+)$",
+    },
+    "M": {
+        "canal_id": 3612618267,
+        "nome": "Master Modern SQL and PostgreSQL with Vibe Coding and AI",
+        "ementa": "3612618267_Master_Modern_SQL_and_PostgreSQL_with_Vibe_Coding_and_AI.md",
+        "pasta": "CURSO_SQL_03_Master_Modern_SQL",
+        "padrao_cap": r"^(\d{1,2})\s*-\s*(.+)$",
+    },
+    "RW": {
+        "canal_id": 3545157609,
+        "nome": "Real-World SQL Projects - 5 Case Studies",
+        "ementa": "3545157609_Real_World_SQL_Projects_5_Case_Studies.md",
+        "pasta": "CURSO_SQL_04_Real_World_Projects",
+        "padrao_cap": r"^(\d{1,2})\s*-\s*(.+)$",
+    },
+    "E": {
+        "canal_id": 3281734446,
+        "nome": "Python and SQL Essentials for Data, AI - ML",
+        "ementa": "3281734446_Python_and_SQL_Essentials_for_Data_AI_ML.md",
+        "pasta": "CURSO_SQL_05_Python_SQL_Essentials",
+        "padrao_cap": r"^(\d{1,2})\s*-\s*(.+)$",
+    },
+    "B": {
+        "canal_id": 3601747280,
+        "nome": "The Complete SQL and Power BI Bootcamp",
+        "ementa": "3601747280_The_Complete_SQL_and_Power_BI_Bootcamp.md",
+        "pasta": "CURSO_SQL_06_Bootcamp_Power_BI",
+        "padrao_cap": r"^(\d{1,2})\s*-\s*(.+)$",
+    },
+}
+
+
 def aplicar_regras(curso_sigla, cap_num, titulo, regras):
     t = norm(titulo)
     for sigla, cap, chaves, modulos in regras:
@@ -181,13 +382,16 @@ def aplicar_regras(curso_sigla, cap_num, titulo, regras):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("subarea", choices=["excel"])
+    ap.add_argument("subarea", choices=["excel", "sql"])
     ap.add_argument("--modulos", required=True, help="ex: 1,2,3")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
     alvo = {int(x) for x in args.modulos.split(",")}
-    cursos, regras = CURSOS_EXCEL, REGRAS_EXCEL
+    cursos, regras = {
+        "excel": (CURSOS_EXCEL, REGRAS_EXCEL),
+        "sql": (CURSOS_SQL, REGRAS_SQL),
+    }[args.subarea]
     ementas_dir = TRANSCRICOES / "LINGUAGENS" / "EMENTAS"
 
     videos = OrderedDict()   # (sigla, msg_id) -> registro
@@ -255,7 +459,7 @@ def main():
         "subarea": args.subarea,
         "modulos_mapeados": sorted(alvo),
         "gerado_por": "src/scan/35_mapa_modulos.py",
-        "fonte_pedagogica": "TRANSCRICOES/LINGUAGENS/UNIFICADO/GRADE_excel.md",
+        "fonte_pedagogica": f"TRANSCRICOES/LINGUAGENS/UNIFICADO/GRADE_{args.subarea}.md",
         "total_videos": len(videos),
         "cursos": {s: {"canal_id": c["canal_id"], "nome": c["nome"], "pasta": c["pasta"]} for s, c in cursos.items()},
         "videos": list(videos.values()),
